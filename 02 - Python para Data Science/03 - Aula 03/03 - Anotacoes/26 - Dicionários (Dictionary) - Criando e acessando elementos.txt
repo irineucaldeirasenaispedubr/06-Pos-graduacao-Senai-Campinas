@@ -1,0 +1,25 @@
+'26 - Dicionários (Dictionary) - Criando e acessando elementos.txt'
+
+Um dicionário permite armazenar informações organizadas em pares de chaves (key) e valores (value).
+
+Exemplo visual (produto):
+- codigo -> 101
+- nome -> Notebook
+- preco -> 3500.00
+- estoque -> 15
+
+Código:
+# Criando dicionários em Python
+produto = {
+    "codigo": 101,
+    "nome": "Notebook",
+    "preco": 3500.00,
+    "estoque": 15
+}
+
+print(produto)
+
+# Acessando elementos do dicionário
+print(produto["nome"])
+print(produto["preco"])
+print(produto["estoque"])

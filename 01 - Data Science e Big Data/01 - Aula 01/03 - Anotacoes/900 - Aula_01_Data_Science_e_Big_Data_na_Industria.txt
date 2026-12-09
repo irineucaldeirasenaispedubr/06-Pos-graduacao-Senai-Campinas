@@ -1,0 +1,184 @@
+================================================================================
+          PÓS-GRADUAÇÃO DATA SCIENCE E BIG DATA NA INDÚSTRIA - UNISENAI
+================================================================================
+Disciplina : Data Science e Big Data na Indústria
+Aula       : 01
+Professor  : Me. Daniel Vieira
+E-mail     : danielvieira2006@gmail.com
+LinkedIn   : Daniel Vieira
+Instagram  : @prof.daniel.vieira95
+================================================================================
+
+--------------------------------------------------------------------------------
+1. APRESENTAÇÃO E PERFIL DO PROFESSOR
+--------------------------------------------------------------------------------
+- Doutorando e Mestre em Engenharia Elétrica (FEEC / Unicamp)
+- Engenheiro Eletricista (UniMetrocamp Wyden)
+- Técnico em Mecatrônica (SENAI Roberto Mange)
+- Áreas de Atuação:
+  * Projetos eletrônicos, Hardware e Firmware
+  * Desenvolvimento de aplicativos (C++, C#, Python, Mobile)
+  * Análise de dados
+  * Pesquisa com IA multimodal, Machine Learning, Lógica Fuzzy
+
+- Projetos Desenvolvidos Destacados:
+  * Escola 4.0 / BitDogLabIA (Assistente de programação com IA alinhado à BNCC)
+  * Monitoramento de pessoas e telemetria por GPS (embarque de passageiros)
+  * Dashboards com Plotly (Análise de vendas e detecção de fraudes com cartão)
+
+--------------------------------------------------------------------------------
+2. ESTRUTURA E MATRIZ CURRICULAR DO CURSO
+--------------------------------------------------------------------------------
+Módulo / Semestre | Unidade Curricular                            | Carga Horária
+------------------+-----------------------------------------------+--------------
+1º Semestre       | Data Science e BIG DATA                       | 30h
+Fundamentos       | Linguagem R para Data Science                 | 30h
+                  | Linguagem Python para Data Science            | 30h
+                  | Inteligência Artificial para Data Science     | 30h
+------------------+-----------------------------------------------+--------------
+2º Semestre       | Aprendizagem Estatística                      | 30h
+Aplicações        | IIOT (Industrial Internet of Things)          | 30h
+                  | Machine Learning com Aplicações Industriais   | 30h
+                  | Computação em Nuvem                           | 30h
+------------------+-----------------------------------------------+--------------
+3º Semestre       | Deep Learning aplicado na indústria           | 30h
+Avançado          | Business Analytics Aplicado na Indústria      | 30h
+                  | Visual Analytics Aplicado na Indústria        | 30h
+                  | Metodologia do Trabalho Científico            | 30h
+
+--------------------------------------------------------------------------------
+3. INFORMAÇÕES DA DISCIPLINA E METODOLOGIA
+--------------------------------------------------------------------------------
+- Horário das Aulas : 09:30 às 16:30
+  * Intervalo 1 : 11:00 às 11:15
+  * Almoço      : 12:00 às 13:00
+  * Intervalo 2 : 15:15 às 15:30
+- Metodologia       : Aulas expositivas, projetos práticos, estudos de caso.
+- Nota Mínima       : 70
+- Objetivo Geral    : Desenvolver competências para aplicação de técnicas modernas
+                      de Big Data, Mineração de Dados e Aprendizagem de Máquina
+                      em ambientes industriais.
+
+--------------------------------------------------------------------------------
+4. EMENTA / CONTEÚDO PROGRAMÁTICO
+--------------------------------------------------------------------------------
+1. Big Data e Data Science no contexto da indústria.
+2. Dados estruturados e não estruturados: geração, armazenamento e recuperação.
+3. Softwares e ecossistemas (Spark, Hadoop, Python, Jupyter, SQL, NoSQL).
+4. Mineração de Dados (Data Mining) industrial.
+5. Descoberta de Conhecimento em Bases de Dados (KDD - Knowledge Discovery in Databases).
+6. Aprendizagem de Máquina (Machine Learning): técnicas e aplicações industriais.
+
+--------------------------------------------------------------------------------
+5. REFERÊNCIAS BIBLIOGRÁFICAS
+--------------------------------------------------------------------------------
+Básicas:
+- HURWITZ, J. et al. Big Data Para Leigos. Rio de Janeiro: Alta Books, 2016.
+- TAN, P.; STEINBACH, M.; KUMAR, V. Introdução ao Data Mining. Rio de Janeiro: Ciência Moderna, 2009.
+- PIERSON, L. Data Science Para Leigos. Rio de Janeiro: Alta Books, 2019.
+
+Complementares:
+- GRUS, J. Data Science do Zero. Rio de Janeiro: Alta Books, 2016.
+- FAWCETT, T.; PROVOST, F. Data Science para Negócios. Rio de Janeiro: Alta Books, 2016.
+- FOREMAN, J. W. Data Smart. Rio de Janeiro: Alta Books, 2016.
+- AMARAL, F. Introdução à Ciência de Dados. Rio de Janeiro: Alta Books, 2016.
+
+--------------------------------------------------------------------------------
+6. FONTES DE DADOS NA INDÚSTRIA
+--------------------------------------------------------------------------------
+- Máquinas e Equipamentos : Temperatura, vibração, pressão, corrente, falhas.
+- Sensores IoT             : Umidade, nível, presença, vazão, localização.
+- Linha de Produção        : Peças produzidas, tempo de ciclo, paradas, OEE.
+- Controle de Qualidade    : Inspeções, medições, taxa de defeitos, câmeras.
+- Manutenção               : Ordens de serviço, histórico de quebras, peças.
+- Outros                   : ERP/MES/SCADA, estoque, logística, utilities (energia, água).
+
+--------------------------------------------------------------------------------
+7. CONCEITOS E PROCESSO KDD (KNOWLEDGE DISCOVERY IN DATABASES)
+--------------------------------------------------------------------------------
+Fases do Processo KDD:
+1. Seleção dos Dados   : Extração de fontes relacionais (SQL) e não-relacionais (NoSQL/IoT).
+2. Pré-processamento   : Limpeza de dados nulos (NaN), correção de ruídos e duplicatas.
+3. Transformação       : Normalização, criação de atributos e adequação para algoritmos.
+4. Mineração de Dados  : Aplicação de algoritmos de Machine Learning (Classificação,
+                         Regressão, Agrupamento/Clustering, Detecção de Anomalias).
+5. Interpretação/Aval  : Avaliação de padrões e geração de conhecimento aplicável ao negócio.
+
+--------------------------------------------------------------------------------
+8. FERRAMENTAS E BIBLIOTECAS PYTHON UTILIZADAS
+--------------------------------------------------------------------------------
+- IDE/Ambientes       : Visual Studio Code, Jupyter Notebook / Lab.
+- Manipulação de Dados: Pandas, NumPy.
+- Visualização        : Matplotlib, Seaborn, Plotly.
+- Machine Learning    : Scikit-Learn.
+
+--------------------------------------------------------------------------------
+9. RESUMO DOS COMANDOS PANDAS APRESENTADOS NA AULA
+--------------------------------------------------------------------------------
+Função                | Descrição / Finalidade
+----------------------+---------------------------------------------------------
+pd.DataFrame()        | Cria um DataFrame a partir de dicionários/listas.
+pd.read_csv()         | Lê arquivo no formato CSV.
+df.head() / df.tail() | Mostra as primeiras / últimas linhas.
+df.shape              | Retorna a quantidade de linhas e colunas (tupla).
+df.info()             | Exibe tipos de dados e contagem de não-nulos.
+df.describe()         | Gera estatísticas descritivas básicas.
+df['coluna']          | Seleciona uma coluna (Series).
+df[['c1', 'c2']]      | Seleciona múltiplas colunas (DataFrame).
+df[df['col'] > x]     | Filtro condicional de linhas.
+df.sort_values()      | Ordena o DataFrame por uma ou mais colunas.
+df.groupby()          | Agrupa os dados por categorias.
+df.mean() / df.sum()  | Calcula a média / soma das colunas numéricas.
+df.min() / df.max()   | Retorna valor mínimo / máximo.
+df.corr()             | Calcula a matriz de correlação de Pearson.
+
+--------------------------------------------------------------------------------
+10. EXERCÍCIO GUIADO 1 (RELAÇÃO ENTRE DEFEITOS E TEMPERATURA)
+--------------------------------------------------------------------------------
+Tabela de Dados:
+produto   | producao | defeitos | temperatura
+----------+----------+----------+------------
+Motor A   | 100      | 5        | 70
+Motor B   | 120      | 12       | 82
+Motor A   | 110      | 6        | 73
+Motor C   | 90       | 3        | 68
+Motor B   | 130      | 15       | 85
+
+Código Python de Exemplo:
+-------------------------
+import pandas as pd
+
+dados = {
+    "produto": ["Motor A", "Motor B", "Motor A", "Motor C", "Motor B"],
+    "producao": [100, 120, 110, 90, 130],
+    "defeitos": [5, 12, 6, 3, 15],
+    "temperatura": [70, 82, 73, 68, 85]
+}
+
+df = pd.DataFrame(dados)
+
+# Cálculo de Taxa de Defeitos (%) e Correlação
+df["taxa_defeitos"] = (df["defeitos"] / df["producao"]) * 100
+matriz_corr = df[["producao", "defeitos", "temperatura"]].corr()
+
+--------------------------------------------------------------------------------
+11. EXERCÍCIO PROPOSTO 2 (PRODUÇÃO X ENERGIA POR MÁQUINA)
+--------------------------------------------------------------------------------
+Tabela de Dados:
+Máquina   | Produção (peças/turno) | Energia (kWh/turno)
+----------+------------------------+--------------------
+Máquina A | 1250                   | 420
+Máquina B | 1380                   | 465
+Máquina C | 1190                   | 390
+Máquina D | 1450                   | 510
+Máquina E | 1320                   | 405
+
+Questões do Exercício 2:
+a) Qual máquina produziu mais?
+b) Qual máquina consome menos energia?
+c) Qual foi a produção média das máquinas?
+d) Qual foi o consumo médio de energia?
+e) Ordene as máquinas da maior para a menor produção.
+f) Crie uma nova coluna chamada eficiencia (producao / energia).
+g) Qual máquina apresentou a melhor relação entre produção e consumo de energia?
+================================================================================

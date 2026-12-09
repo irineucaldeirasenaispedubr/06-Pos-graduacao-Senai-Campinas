@@ -1,0 +1,73 @@
+'26 - Plotly Express - Gráfico de Barras (Vertical e Horizontal).txt'
+
+1. Gráfico de barras vertical - px.bar()
+Objetivo: identificar quais produtos geram maior faturamento para a empresa.
+
+dados = df.groupby("produto", as_index=False)["faturamento_rs"].sum()
+
+fig = px.bar(
+    dados,
+    x="produto",
+    y="faturamento_rs",
+    color="produto",
+    title="Faturamento total por produto",
+    text_auto=True
+)
+fig.show()
+
+Explicação dos parâmetros:
+- dados     : DataFrame utilizado
+- x         : Coluna do eixo horizontal
+- y         : Coluna do eixo vertical
+- color     : Diferencia as categorias por cores
+- title     : Título do gráfico
+- text_auto : Exibe os valores nas barras
+
+2. Gráfico de barras horizontal (orientation="h")
+Objetivo: Comparar a quantidade total de unidades vendidas por produto.
+
+fig = px.bar(
+    dados,
+    x="unidades_vendidas",
+    y="produto",
+    color="produto",
+    orientation="h",
+    title="Quantidade vendida por produto",
+    text_auto=True
+)
+fig.show()
+
+3. Personalização de cores (color_discrete_sequence e color_discrete_map):
+# Usando sequência única:
+fig = px.bar(
+    dados,
+    x="unidades_vendidas",
+    y="produto",
+    orientation="h",
+    title="Quantidade vendida por produto",
+    color_discrete_sequence=["blue"],
+    text_auto=True
+)
+fig.show()
+
+# Criando um dicionário de cores:
+cores_produtos = {
+    "CLP": "#2563EB",
+    "Inversor de frequência": "#14B8A6",
+    "Motor elétrico": "#F59E0B",
+    "Produto A": "#8B5CF6",
+    "Sensor indutivo": "#EF4444"
+}
+
+fig = px.bar(
+    dados,
+    x="unidades_vendidas",
+    y="produto",
+    color="produto",
+    orientation="h",
+    title="Quantidade vendida por produto",
+    color_discrete_map=cores_produtos,
+    text_auto=True
+)
+fig.show()
+

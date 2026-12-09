@@ -1,0 +1,9 @@
+'02 - Fluxo de trabalho de Data Science.txt'
+
+Fluxo de trabalho de Data Science
+
+1. Arquivos CSV e JSON -> Fontes de dados
+2. Python + Pandas -> Leitura e tratamento dos dados
+3. Plotly -> Visualização interativa
+4. Scikit-learn + K-Means -> Agrupamento inteligente
+5. Streamlit -> Dashboard interativo

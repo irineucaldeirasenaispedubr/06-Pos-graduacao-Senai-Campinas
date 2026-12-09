@@ -1,0 +1,43 @@
+'04 - Projeto integrador - S&M Industry Tech.txt'
+
+--------------------------------------------------------------------------------
+4. PROJETO INTEGRADOR - S&M INDUSTRY TECH
+--------------------------------------------------------------------------------
+CENÁRIO:
+Empresa de manufatura industrial enfrenta paradas não planejadas em 5 máquinas.
+Decisão atual é corretiva. Objetivo é migrar para manutenção preditiva/data-driven.
+
+DATASET (`Dados de Manutenção`):
+Campos: timestamp, maquina_id (M01-M05), temperatura_c, vibracao_mm_s,
+        pressao_bar, corrente_a, horas_operacao, falha (0 = sem falha, 1 = falha).
+
+ETAPAS DE DESENVOLVIMENTO NO GOOGLE COLAB / TERMINAL:
+--------------------------------------------------------------------------------
+Etapa 1 - Análise Exploratória (Pandas)
+  - Quantidade de registros/atributos, tipos de dados e estatísticas.
+  - Frequência de falhas global e taxa de falha por equipamento (M01 a M05).
+
+Etapa 2 - Preparação e Mineração de Dados
+  - Limpeza (nulos, duplicatas, outliers) e justificativa do tratamento.
+  - Análise de correlação (Temperatura, Vibração, Corrente, Horas) x Falha.
+
+Etapa 3 - Machine Learning Supervisionado
+  - Algoritmos: Árvore de Decisão, Random Forest, Regressão Logística.
+  - Métricas: Acurácia, Precisão, Recall, F1-Score, Matriz de Confusão.
+  - Avaliação do impacto financeiro/operacional de Falsos Positivos vs. Falsos Negativos.
+
+Etapa 4 - Machine Learning Não Supervisionado
+  - Algoritmo K-Means para agrupamento de perfis operacionais.
+  - Definição de K (método Elbow), análise de centroides e identificação dos clusters com alta taxa de falha.
+
+Etapa 5 - Big Data com PySpark & Tomada de Decisão
+  - Processamento distribuído no PySpark (filtros, seleção, agregações).
+  - Comparativo entre Pandas x PySpark em grande escala.
+  - Recomendações técnicas finais para a equipe de manutenção.
+
+CRITÉRIOS DE AVALIAÇÃO (TOTAL: 100 PTS):
+--------------------------------------------------------------------------------
+- Exploratória: 15 pts | Preparação: 15 pts | Mineração: 15 pts
+- ML Supervisionado: 25 pts | ML Não Supervisionado: 10 pts
+- PySpark: 10 pts | Recomendações: 10 pts
+================================================================================

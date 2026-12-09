@@ -1,0 +1,35 @@
+'12 - Versionamento com Git e Github.txt'
+
+--- VERSIONAMENTO COM GIT E GITHUB ---
+
+Site oficial Git: https://git-scm.com/
+Plataforma GitHub: https://github.com/
+
+Fluxo de trabalho:
+Working Directory -> (git add) -> Staging Area -> (git commit) -> Repositório Local -> (git push) -> GitHub
+
+Comandos básicos de Git:
+- git --version
+- git config --global user.name "Seu Nome"
+- git config --global user.email "seu@email.com"
+- git init
+- git clone <url>
+- git status
+- git add <arquivo> (ou git add .)
+- git commit -m "mensagem"
+- git log
+- git diff
+- git restore <arquivo>
+- git rm <arquivo>
+- git remote add origin <url>
+- git push -u origin main
+- git pull
+- git branch
+- git branch <nome>
+- git checkout <nome>
+- git merge <nome>
+
+Arquivos importantes de configuração:
+- .gitignore : Informa ao Git quais arquivos/pastas ignorar (ex: venv/, .venv/, __pycache__/).
+- README.md  : Arquivo de documentação do projeto.
+

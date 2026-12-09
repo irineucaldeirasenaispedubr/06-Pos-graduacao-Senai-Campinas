@@ -1,0 +1,30 @@
+'50 - Exemplos de Funções e Diferença entre print e return.txt'
+
+Exemplo 1 - Função sem parâmetros:
+def mensagem():
+    print("Sistema de análise de vendas") # Exibe a mensagem no terminal
+
+mensagem() # Chama a função mensagem() para exibir a mensagem no terminal
+
+Exemplo 2 - Função com parâmetros:
+def exibir_produto(nome, preco):
+    print(f"Produto: {nome}") # Exibe o nome do produto no terminal
+    print(f"Preço: R$ {preco:.2f}") # Exibe o preço do produto no terminal com duas casas decimais
+
+exibir_produto("Notebook", 3500)
+
+Exemplo 3 - Função com retorno (return):
+def calcular_venda(quantidade, preco): # parâmetros quantidade e preço são passados para a função calcular_venda()
+    total = quantidade * preco # calcula o total da venda multiplicando a quantidade pelo preço
+    return total # retorna o valor total da venda para a função calcular_venda() e encerra a execução da função
+
+resultado = calcular_venda(5, 150)
+print(f"Total: R$ {resultado:.2f}") # Exibe o total da venda no terminal com duas casas decimais
+
+Diferença entre print e return:
+print()                               | return
+--------------------------------------|--------------------------------------
+Exibe uma informação                  | Retorna uma informação
+Apresenta o resultado no terminal     | Permite reutilizar o resultado
+Utilizado para comunicação            | Utilizado para processamento
+

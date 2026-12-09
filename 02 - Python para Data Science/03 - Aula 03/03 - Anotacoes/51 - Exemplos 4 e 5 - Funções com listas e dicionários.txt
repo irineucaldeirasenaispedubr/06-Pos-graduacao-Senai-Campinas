@@ -1,0 +1,31 @@
+'51 - Exemplos 4 e 5 - Funções com listas e dicionários.txt'
+
+Exemplo 4 - Função recebendo lista como parâmetros:
+def calcular_total(vendas): # cria a função calcular_total() que recebe uma lista de vendas como parâmetro
+    return sum(vendas) # retorna a soma de todos os elementos da lista de vendas
+
+def calcular_media(vendas): # cria a função calcular_media() que recebe uma lista de vendas como parâmetro
+    return sum(vendas) / len(vendas) # retorna a média das vendas
+
+vendas = [150, 280, 350, 120, 500] # cria a lista chamada vendas com os valores das vendas
+
+print(calcular_total(vendas)) # exibe o total das vendas no terminal
+print(calcular_media(vendas)) # exibe a média das vendas no terminal
+
+Exemplo 5 - Função recebendo lista de dicionários:
+def calcular_faturamento(vendas):
+    total = 0 # Inicializa a variável total com o valor 0
+    for venda in vendas: # Laço de repetição para percorrer a lista de dicionários
+        total += venda["quantidade"] * venda["preco"]
+    return total
+
+vendas = [
+    {"produto": "Sensor de temperatura", "quantidade": 10, "preco": 85.00},
+    {"produto": "Sensor de vibração", "quantidade": 5, "preco": 250.00},
+    {"produto": "CLP", "quantidade": 3, "preco": 1800.00},
+    {"produto": "Motor elétrico", "quantidade": 4, "preco": 950.00},
+    {"produto": "Inversor de frequência", "quantidade": 2, "preco": 1500.00}
+]
+
+resultado = calcular_faturamento(vendas)
+print(f"Faturamento: R$ {resultado:.2f}")

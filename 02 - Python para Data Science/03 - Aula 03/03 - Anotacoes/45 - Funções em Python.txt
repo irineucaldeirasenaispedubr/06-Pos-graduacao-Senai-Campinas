@@ -1,0 +1,18 @@
+'45 - Funções em Python.txt'
+
+Uma função é um bloco de código reutilizável, desenvolvido para executar uma determinada tarefa. As funções permitem organizar o programa, reduzir a repetição de código e facilitar sua manutenção.
+
+Exemplo conceitual:
+Entrada: Quantidade = 5, Preço = 150 -> Função: quantidade * preco -> Retorno: R$ 750
+
+Estrutura de uma função em Python:
+def nome_da_funcao(parametros_opcionais):
+    acao_a_ser_realizada
+
+Elementos da sintaxe:
+- def            : Palavra reservada utilizada para definir uma função (do inglês define).
+- nome_da_funcao : Identificador utilizado para chamar a função.
+- ()             : Local onde são definidos os parâmetros, quando necessários.
+- :              : Indica o início do bloco de instruções.
+- Indentação     : Identifica quais instruções pertencem à função. Recomenda-se utilizar quatro espaços.
+- Corpo da função: Conjunto de instruções que serão executadas.

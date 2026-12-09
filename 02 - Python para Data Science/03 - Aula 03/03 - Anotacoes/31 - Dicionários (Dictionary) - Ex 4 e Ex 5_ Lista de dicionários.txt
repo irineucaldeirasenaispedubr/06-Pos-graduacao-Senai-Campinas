@@ -1,0 +1,32 @@
+'31 - Dicionários (Dictionary) - Ex 4 e Ex 5: Lista de dicionários.txt'
+
+# Ex 4: Lista de dicionários com produtos, quantidade e preço
+vendas = [
+    {
+        "produto": "Notebook",
+        "quantidade": 2,
+        "preco": 3500.00
+    },
+    {
+        "produto": "Mouse",
+        "quantidade": 10,
+        "preco": 150.00
+    },
+    {
+        "produto": "Monitor",
+        "quantidade": 3,
+        "preco": 1200.00
+    }
+]
+
+print(vendas) # Exibe a lista de dicionários no terminal
+
+# Ex 5: Processando a lista de dicionários para calcular o faturamento total
+faturamento = 0 # Inicializa a variável faturamento com o valor 0
+
+for venda in vendas: # Laço de repetição para percorrer a lista de dicionários
+    total = venda["quantidade"] * venda["preco"] # Calcula o total de cada venda multiplicando a quantidade pelo preço
+    faturamento += total # Acumula o total de cada venda na variável faturamento
+    print(venda["produto"], total) # Exibe o nome do produto e o total da venda no terminal
+
+print(f"Faturamento: R$ {faturamento:.2f}") # Exibe o faturamento total no terminal com duas casas decimais

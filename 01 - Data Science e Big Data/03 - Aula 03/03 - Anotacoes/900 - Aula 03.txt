@@ -1,0 +1,133 @@
+================================================================================
+          PÓS-GRADUAÇÃO DATA SCIENCE E BIG DATA NA INDÚSTRIA - UNISENAI
+================================================================================
+Disciplina : Data Science e Big Data na Indústria
+Aula       : 03 - Pré-Processamento, Limpeza de Dados e Feature Engineering
+Professor  : Me. Daniel Vieira
+================================================================================
+
+--------------------------------------------------------------------------------
+1. CONTEXTO E OBJETIVOS DA AULA 03
+--------------------------------------------------------------------------------
+No Ciclo KDD (Knowledge Discovery in Databases), a fase de Pré-processamento e
+Transformação consome cerca de 70% a 80% do tempo de um projeto de Data Science.
+
+Objetivos Práticos:
+1. Identificar e tratar dados ausentes (NaN / null) vindos de sensores e ERP.
+2. Tratar registros duplicados e dados inconsistentes de telemetria.
+3. Detectar e tratar Outliers (valores discrepantes) em dados de máquinas.
+4. Realizar Feature Engineering (criação e transformação de variáveis).
+5. Normalização e Padronização de dados para Machine Learning.
+
+--------------------------------------------------------------------------------
+2. TRATAMENTO DE DADOS AUSENTES (MISSING DATA)
+--------------------------------------------------------------------------------
+Na indústria, falhas de sensores, perda de conexão IoT ou paradas de sistema 
+geram valores ausentes (NaN).
+
+Estratégias de Tratamento no Pandas:
+- Verificação  : df.isnull().sum()
+- Remoção      : df.dropna() (usar com cautela para não perder histórico)
+- Imputação    : df.fillna()
+  * Média / Mediana : Indicado para variáveis numéricas contínuas.
+  * Moda            : Indicado para variáveis categóricas (ex: Turno).
+  * Interpolacao    : df['sensor'].interpolate(method='linear') 
+                      (Ideal para séries temporais de sensores industriais).
+
+--------------------------------------------------------------------------------
+3. DETECÇÃO E TRATAMENTO DE OUTLIERS
+--------------------------------------------------------------------------------
+Outliers em dados de máquinas podem indicar:
+a) Erro de medição (ruído do sensor).
+b) Condição crítica de operação pré-falha (pico real de vibração ou corrente).
+
+Métodos de Detecção:
+1. Regra do Intervalo Interquartil (IQR):
+   - Q1 = df['vibracao'].quantile(0.25)
+   - Q3 = df['vibracao'].quantile(0.75)
+   - IQR = Q3 - Q1
+   - Limite Inferior = Q1 - 1.5 * IQR
+   - Limite Superior = Q3 + 1.5 * IQR
+
+2. Z-Score (Desvios Padrão da Média):
+   - Z = (X - média) / desvio_padrão
+   - Valores com |Z| > 3 são considerados discrepantes.
+
+--------------------------------------------------------------------------------
+4. ENGENHARIA DE ATRIBUTOS (FEATURE ENGINEERING)
+--------------------------------------------------------------------------------
+Criação de novas colunas que ajudam os algoritmos a extrair melhores padrões.
+
+Exemplos Industriais:
+- Razão de Desempenho : taxa_defeitos = (pecas_defeituosas / pecas_produzidas) * 100
+- Eficiência Energética: eficiencia = producao_pecas / consumo_kwh
+- Variáveis Temporais  : Extração de hora, dia da semana ou mês da coluna timestamp.
+- Transformação Categórica (One-Hot Encoding):
+  * pd.get_dummies(df, columns=['turno', 'maquina_id'])
+
+--------------------------------------------------------------------------------
+5. ESCALONAMENTO DE RECURSOS (SCALING)
+--------------------------------------------------------------------------------
+Algoritmos de Machine Learning (K-Means, KNN, SVM, Redes Neurais) necessitam que
+os atributos estejam na mesma escala.
+
+1. Padronização (StandardScaler):
+   - Modifica os dados para Média = 0 e Desvio Padrão = 1.
+   - Ideal para dados com distribuição normal.
+
+2. Normalização (MinMaxScaler):
+   - Escala os dados para o intervalo [0, 1].
+   - Ideal quando os limites mínimo e máximo são bem definidos.
+
+--------------------------------------------------------------------------------
+6. EXERCÍCIO PRÁTICO EM PYTHON (PARA EXECUTAR NO TERMINAL / CLOUD SHELL)
+--------------------------------------------------------------------------------
+# Script: aula03_preprocessamento.py
+
+import pandas as pd
+import numpy as np
+from sklearn.preprocessing import StandardScaler, MinMaxScaler
+
+# 1. Simulação de Dataset Industrial com Ruídos e Nulos
+dados = {
+    'timestamp': pd.date_range(start='2026-03-01', periods=6, freq='h'),
+    'maquina_id': ['M01', 'M01', 'M01', 'M02', 'M02', 'M02'],
+    'temperatura_c': [65.2, np.nan, 68.0, 120.5, 71.0, 70.5], # 120.5 é Outlier
+    'vibracao_mm_s': [2.1, 2.3, np.nan, 5.8, 2.4, 2.2],
+    'corrente_a': [15.0, 15.2, 15.1, 28.0, 15.5, 15.3],
+    'falha': [0, 0, 0, 1, 0, 0]
+}
+
+df = pd.DataFrame(dados)
+
+print("--- 1. DATAFRAME ORIGINAL ---")
+print(df)
+
+# 2. Tratamento de Valores Ausentes (Interpolação / Preenchimento)
+df['temperatura_c'] = df['temperatura_c'].interpolate(method='linear')
+df['vibracao_mm_s'] = df['vibracao_mm_s'].fillna(df['vibracao_mm_s'].median())
+
+print("\n--- 2. APÓS TRATAMENTO DE NULOS ---")
+print(df[['temperatura_c', 'vibracao_mm_s']])
+
+# 3. Identificação de Outlier em Temperatura (Regra do IQR)
+Q1 = df['temperatura_c'].quantile(0.25)
+Q3 = df['temperatura_c'].quantile(0.75)
+IQR = Q3 - Q1
+limite_sup = Q3 + 1.5 * IQR
+
+outliers = df[df['temperatura_c'] > limite_sup]
+print(f"\n--- 3. OUTLIERS DETECTADOS (Temperatura > {limite_sup:.2f}°C) ---")
+print(outliers[['maquina_id', 'temperatura_c', 'falha']])
+
+# 4. Normalização MinMaxScaler (Escala 0 a 1)
+scaler = MinMaxScaler()
+atributos_numericos = ['temperatura_c', 'vibracao_mm_s', 'corrente_a']
+df_escalado = pd.DataFrame(
+    scaler.fit_transform(df[atributos_numericos]),
+    columns=[f"{col}_scaled" for col in atributos_numericos]
+)
+
+print("\n--- 4. ATRIBUTOS NORMALIZADOS (0 a 1) ---")
+print(df_escalado)
+================================================================================

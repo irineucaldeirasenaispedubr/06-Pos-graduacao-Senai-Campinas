@@ -1,0 +1,6 @@
+'02 - Estruturas de repetição.txt'
+
+As estruturas de repetição, também chamadas de laços ou loops, permitem executar um bloco de código várias vezes, sem precisar reescrever as mesmas instruções.
+
+- while: Repete um bloco enquanto uma condição for verdadeira.
+- for: Percorre elementos de uma sequência ou outro objeto iterável.

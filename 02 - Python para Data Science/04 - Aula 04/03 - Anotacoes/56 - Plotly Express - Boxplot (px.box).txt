@@ -1,0 +1,21 @@
+'55 - Plotly Express - Boxplot (px.box).txt'
+
+Objetivo: analisar a dispersão do faturamento de cada produto e identificar possíveis outliers.
+
+fig = px.box(
+    df,
+    x="produto",
+    y="faturamento_rs",
+    color="produto",
+    points="outliers",
+    title="Distribuição do faturamento por produto"
+)
+fig.show()
+
+Como interpretar um Boxplot (de cima para baixo):
+- Outlier (pontos fora dos limites)
+- Limite superior
+- 3º quartil (75%)
+- Mediana (50%)
+- 1º quartil (25%)
+- Limite inferior

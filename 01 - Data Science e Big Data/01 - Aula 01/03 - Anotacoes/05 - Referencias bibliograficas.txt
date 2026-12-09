@@ -1,0 +1,15 @@
+'05 - Referencias bibliograficas.txt'
+
+--------------------------------------------------------------------------------
+5. REFERÊNCIAS BIBLIOGRÁFICAS
+--------------------------------------------------------------------------------
+Básicas:
+- HURWITZ, J. et al. Big Data Para Leigos. Rio de Janeiro: Alta Books, 2016.
+- TAN, P.; STEINBACH, M.; KUMAR, V. Introdução ao Data Mining. Rio de Janeiro: Ciência Moderna, 2009.
+- PIERSON, L. Data Science Para Leigos. Rio de Janeiro: Alta Books, 2019.
+
+Complementares:
+- GRUS, J. Data Science do Zero. Rio de Janeiro: Alta Books, 2016.
+- FAWCETT, T.; PROVOST, F. Data Science para Negócios. Rio de Janeiro: Alta Books, 2016.
+- FOREMAN, J. W. Data Smart. Rio de Janeiro: Alta Books, 2016.
+- AMARAL, F. Introdução à Ciência de Dados. Rio de Janeiro: Alta Books, 2016.

@@ -1,0 +1,17 @@
+'02 - Metodologia.txt'
+
+--- METODOLOGIA ---
+
+
+
+Horário das aulas: 09:30 às 16:30
+
+Almoço: 12:00 - 13:00
+
+Intervalo 1: 11:00 - 11:15
+
+Intervalo 2: 15:15 - 15:30
+
+Metodologia: Aulas expositivas, projetos, exercícios
+
+Nota mínima: 70

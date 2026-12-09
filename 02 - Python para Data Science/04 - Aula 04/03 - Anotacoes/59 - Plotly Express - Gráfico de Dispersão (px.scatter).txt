@@ -1,0 +1,13 @@
+'58 - Plotly Express - Gráfico de Dispersão (px.scatter).txt'
+
+Objetivo: analisar a relação entre a quantidade vendida e o faturamento.
+Este será o gráfico mais importante para introduzir o K-Means.
+
+fig = px.scatter(
+    df,
+    x="unidades_vendidas",
+    y="faturamento_rs",
+    color="produto",
+    title="Quantidade vendida x Faturamento"
+)
+fig.show()

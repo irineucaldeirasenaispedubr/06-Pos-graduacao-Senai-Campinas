@@ -1,0 +1,483 @@
+'54 - Exercícios e Entrega.txt'
+
+Ex 1) A empresa precisa armazenar os valores das vendas realizadas durante o dia.
+Desenvolva um programa em Python que permita:
+- Solicitar ao usuário o valor de cinco vendas.
+- Armazenar os valores em uma lista.
+- Exibir todas as vendas cadastradas.
+- Exibir a quantidade de vendas realizadas.
+
+ex01_cadastro_vendas.py
+
+R: vendas = []
+
+for i in range(1, 6):
+    valor = float(input(f"Digite o valor da {i}ª venda: "))
+    vendas.append(valor)
+
+print("\nVendas cadastradas:")
+for indice, valor in enumerate(vendas, start=1):
+    print(f"Venda {indice}: R$ {valor:.2f}")
+
+print(f"\nQuantidade de vendas realizadas: {len(vendas)}")
+
+Como funciona:
+
+vendas = [] cria uma lista vazia para guardar os valores digitados.
+
+for i in range(1, 6): repete o pedido 5 vezes (1, 2, 3, 4 e 5).
+
+float(input(...)) lê o valor digitado pelo usuário e converte para número decimal (aceitando centavos, como 150.50).
+
+vendas.append(valor) adiciona cada venda ao final da lista.
+
+enumerate(vendas, start=1) percorre a lista exibindo cada venda formatada com duas casas decimais (:.2f).
+
+len(vendas) retorna a quantidade de itens armazenados na lista (5).
+
+Ex 2) Utilizando a lista de vendas desenvolvida na atividade anterior, implemente um programa que apresente os seguintes indicadores:
+- Valor total das vendas.
+- Valor médio das vendas.
+- Maior valor de venda.
+- Menor valor de venda.
+Exemplo de dados: vendas = [150, 350, 280, 500, 720]
+
+ex02_indicadores_vendas.py
+
+R: vendas = []
+
+for i in range(1, 6):
+    valor = float(input(f"Digite o valor da {i}ª venda: "))
+    vendas.append(valor)
+
+total_vendas = sum(vendas)
+media_vendas = total_vendas / len(vendas)
+maior_venda = max(vendas)
+menor_venda = min(vendas)
+
+print("\n--- Indicadores de Vendas ---")
+print(f"Valor total das vendas: R$ {total_vendas:.2f}")
+print(f"Valor médio das vendas: R$ {media_vendas:.2f}")
+print(f"Maior valor de venda: R$ {maior_venda:.2f}")
+print(f"Menor valor de venda: R$ {menor_venda:.2f}")
+
+Como funciona:
+
+sum(vendas) soma todos os valores contidos na lista.
+
+total_vendas / len(vendas) calcula a média dividindo o total pela quantidade de vendas (len(vendas)).
+
+max(vendas) retorna o maior valor registrado na lista.
+
+min(vendas) retorna o menor valor registrado na lista.
+
+(Dica: se quiser testar rapidamente com o exemplo [150, 350, 280, 500, 720] sem digitar no input, basta substituir o bloco do for por vendas = [150, 350, 280, 500, 720].)
+
+
+Ex 3) A empresa deseja identificar quais vendas atingiram a meta comercial estabelecida de R$ 500,00 por venda. Utilizando uma lista e estruturas de repetição e condicionais, desenvolva um programa que permita:
+- Exibir as vendas que atingiram a meta.
+- Exibir as vendas que não atingiram a meta.
+- Contabilizar quantas vendas atingiram a meta.
+- Calcular o percentual de vendas que atingiram a meta.
+
+ex03_meta_vendas.py
+
+R: vendas = []
+
+for i in range(1, 6):
+    valor = float(input(f"Digite o valor da {i}ª venda: "))
+    vendas.append(valor)
+
+meta = 500.0
+atingiram_meta = []
+nao_atingiram_meta = []
+
+for valor in vendas:
+    if valor >= meta:
+        atingiram_meta.append(valor)
+    else:
+        nao_atingiram_meta.append(valor)
+
+qtd_atingiram = len(atingiram_meta)
+percentual_meta = (qtd_atingiram / len(vendas)) * 100
+
+print("\n--- Análise de Meta (R$ 500,00) ---")
+
+print("Vendas que atingiram a meta:")
+if atingiram_meta:
+    for valor in atingiram_meta:
+        print(f"  - R$ {valor:.2f}")
+else:
+    print("  Nenhuma venda atingiu a meta.")
+
+print("\nVendas que não atingiram a meta:")
+if nao_atingiram_meta:
+    for valor in nao_atingiram_meta:
+        print(f"  - R$ {valor:.2f}")
+else:
+    print("  Todas as vendas atingiram a meta.")
+
+print(f"\nQuantidade de vendas que atingiram a meta: {qtd_atingiram}")
+print(f"Percentual de vendas que atingiram a meta: {percentual_meta:.2f}%")
+
+Como funciona:
+
+meta = 500.0 define o valor de referência da meta comercial.
+
+O laço for valor in vendas: percorre cada venda e usa if valor >= meta: para separar os valores em duas listas (atingiram_meta e nao_atingiram_meta).
+
+len(atingiram_meta) conta quantas vendas alcançaram ou superaram R$ 500,00.
+
+(qtd_atingiram / len(vendas)) * 100 calcula a porcentagem de vendas que atingiram a meta em relação ao total cadastrado.
+
+Ex 4) A empresa possui cinco categorias fixas de produtos: Sensores, Motores elétricos, Controladores industriais, Inversores de frequência, Equipamentos de automação.
+Desenvolva um programa que permita:
+- Armazenar as categorias em uma tupla.
+- Exibir todas as categorias disponíveis.
+- Solicitar ao usuário o índice de uma categoria.
+- Verificar se o índice informado é válido.
+- Exibir a categoria selecionada.
+
+ex04_categorias_tupla.py
+
+R: categorias = (
+    "Sensores",
+    "Motores elétricos",
+    "Controladores industriais",
+    "Inversores de frequência",
+    "Equipamentos de automação",
+)
+
+print("Categorias disponíveis:")
+for indice, categoria in enumerate(categorias):
+    print(f"[{indice}] - {categoria}")
+
+indice_escolhido = int(input("\nDigite o índice da categoria desejada: "))
+
+if 0 <= indice_escolhido < len(categorias):
+    print(f"\nCategoria selecionada: {categorias[indice_escolhido]}")
+else:
+    print("\nÍndice inválido! Escolha um número dentro do intervalo exibido.")
+    
+Como funciona:
+
+categorias = (...) armazena os itens em uma tupla (estrutura imutável, ideal para categorias fixas).
+
+enumerate(categorias) exibe cada item junto com o seu índice começando em 0 (padrão de indexação em Python).
+
+0 <= indice_escolhido < len(categorias) valida se o índice informado está dentro dos limites válidos da tupla (de 0 até len(categorias) - 1).
+
+categorias[indice_escolhido] acessa e exibe a categoria correspondente ao índice válido.
+
+Ex 5) A empresa necessita armazenar informações mais detalhadas sobre seus produtos.
+Desenvolva um programa que solicite ao usuário: Código do produto, Nome do produto, Categoria, Preço unitário, Quantidade em estoque.
+Armazene essas informações em um dicionário e, posteriormente, exiba os dados cadastrados.
+
+ex05_cadastro_produto.py
+
+R: produto = {
+    "codigo": input("Digite o código do produto: "),
+    "nome": input("Digite o nome do produto: "),
+    "categoria": input("Digite a categoria do produto: "),
+    "preco_unitario": float(input("Digite o preço unitário (R$): ")),
+    "quantidade_estoque": int(input("Digite a quantidade em estoque: ")),
+}
+
+print("\n--- Dados do Produto Cadastrado ---")
+print(f"Código do produto: {produto['codigo']}")
+print(f"Nome do produto: {produto['nome']}")
+print(f"Categoria: {produto['categoria']}")
+print(f"Preço unitário: R$ {produto['preco_unitario']:.2f}")
+print(f"Quantidade em estoque: {produto['quantidade_estoque']}")
+
+Como funciona:
+
+produto = {...} cria um dicionário associando cada chave ("codigo", "nome", "categoria", "preco_unitario", "quantidade_estoque") ao valor informado pelo usuário.
+
+float(...) garante que o preço unitário seja armazenado como número decimal, e int(...) garante que a quantidade em estoque seja um número inteiro.
+
+Para exibir os dados, acessamos cada valor pela sua chave (como produto["nome"]) e formatamos o preço com duas casas decimais (:.2f).
+
+Ex 6) A empresa precisa registrar diferentes vendas realizadas durante o dia.
+Desenvolva um programa que permita cadastrar três vendas, contendo as seguintes informações: Nome do produto, Quantidade vendida, Preço unitário.
+Cada venda deverá ser representada por um dicionário e armazenada em uma lista. Ao final, exiba todas as vendas cadastradas.
+
+ex06_lista_vendas.py
+
+R: vendas = []
+
+for i in range(1, 4):
+    print(f"\n--- Cadastro da {i}ª venda ---")
+    venda = {
+        "nome_produto": input("Nome do produto: "),
+        "quantidade": int(input("Quantidade vendida: ")),
+        "preco_unitario": float(input("Preço unitário (R$): ")),
+    }
+    vendas.append(venda)
+
+print("\n=== Vendas Cadastradas ===")
+for indice, venda in enumerate(vendas, start=1):
+    total_item = venda["quantidade"] * venda["preco_unitario"]
+    print(
+        f"{indice}. Produto: {venda['nome_produto']} | "
+        f"Qtd: {venda['quantidade']} | "
+        f"Preço unit.: R$ {venda['preco_unitario']:.2f} | "
+        f"Total: R$ {total_item:.2f}"
+    )
+    
+Como funciona:
+
+vendas = [] cria a lista principal que vai armazenar todas as vendas do dia.
+
+A cada repetição do for i in range(1, 4): (3 vezes), um novo dicionário venda é montado com "nome_produto", "quantidade" (int) e "preco_unitario" (float), e adicionado à lista com vendas.append(venda).
+
+No final, enumerate(vendas, start=1) percorre a lista de dicionários exibindo os dados de cada venda (e já calculando o subtotal daquela venda para facilitar a conferência).
+
+Ex 7) Utilizando a lista de dicionários desenvolvida na atividade anterior, calcule e exiba:
+- O valor total de cada venda, multiplicando a quantidade pelo preço unitário.
+- O faturamento total da empresa.
+- A quantidade total de produtos vendidos.
+
+ex07_totais_vendas.py
+
+R: vendas = []
+
+for i in range(1, 4):
+    print(f"\n--- Cadastro da {i}ª venda ---")
+    venda = {
+        "nome_produto": input("Nome do produto: "),
+        "quantidade": int(input("Quantidade vendida: ")),
+        "preco_unitario": float(input("Preço unitário (R$): ")),
+    }
+    vendas.append(venda)
+
+faturamento_total = 0.0
+total_produtos_vendidos = 0
+
+print("\n=== Resumo das Vendas ===")
+for indice, venda in enumerate(vendas, start=1):
+    valor_total_venda = venda["quantidade"] * venda["preco_unitario"]
+    faturamento_total += valor_total_venda
+    total_produtos_vendidos += venda["quantidade"]
+
+    print(
+        f"Venda {indice} ({venda['nome_produto']}): "
+        f"{venda['quantidade']} x R$ {venda['preco_unitario']:.2f} "
+        f"= R$ {valor_total_venda:.2f}"
+    )
+
+print("\n--- Totais Gerais ---")
+print(f"Faturamento total da empresa: R$ {faturamento_total:.2f}")
+print(f"Quantidade total de produtos vendidos: {total_produtos_vendidos}")
+
+Como funciona:
+
+A cada venda percorrida no for, valor_total_venda = venda["quantidade"] * venda["preco_unitario"] calcula o subtotal daquela venda.
+
+faturamento_total += valor_total_venda acumula o valor de todas as vendas para obter o faturamento total.
+
+total_produtos_vendidos += venda["quantidade"] soma as quantidades vendidas em cada registro.
+
+Ex 8) Para melhorar a organização e permitir a reutilização do código, implemente as seguintes funções:
+- calcular_faturamento(vendas): retorna o faturamento total.
+- calcular_quantidade(vendas): retorna a quantidade total de produtos vendidos.
+- calcular_ticket_medio(vendas): retorna o valor médio por registro de venda.
+As funções deverão receber a lista de vendas como parâmetro e retornar os resultados utilizando o comando return.
+
+ex08_funcoes_vendas.py
+
+R: def calcular_faturamento(vendas):
+    total = 0.0
+    for venda in vendas:
+        total += venda["quantidade"] * venda["preco_unitario"]
+    return total
+
+
+def calcular_quantidade(vendas):
+    quantidade_total = 0
+    for venda in vendas:
+        quantidade_total += venda["quantidade"]
+    return quantidade_total
+
+
+def calcular_ticket_medio(vendas):
+    if len(vendas) == 0:
+        return 0.0
+    return calcular_faturamento(vendas) / len(vendas)
+
+
+vendas = []
+
+for i in range(1, 4):
+    print(f"\n--- Cadastro da {i}ª venda ---")
+    venda = {
+        "nome_produto": input("Nome do produto: "),
+        "quantidade": int(input("Quantidade vendida: ")),
+        "preco_unitario": float(input("Preço unitário (R$): ")),
+    }
+    vendas.append(venda)
+
+faturamento = calcular_faturamento(vendas)
+quantidade = calcular_quantidade(vendas)
+ticket_medio = calcular_ticket_medio(vendas)
+
+print("\n--- Indicadores com Funções ---")
+print(f"Faturamento total: R$ {faturamento:.2f}")
+print(f"Quantidade total de produtos vendidos: {quantidade}")
+print(f"Ticket médio por venda: R$ {ticket_medio:.2f}")
+
+Como funciona:
+
+calcular_faturamento(vendas) percorre a lista de dicionários, soma quantidade * preco_unitario de cada item e devolve o total com return.
+
+calcular_quantidade(vendas) soma a quantidade de cada registro de venda e retorna o total.
+
+calcular_ticket_medio(vendas) reaproveita calcular_faturamento(vendas) e divide pela quantidade de registros (len(vendas)), tratando o caso de lista vazia para evitar divisão por zero.
+
+
+Ex 9) A empresa deseja identificar qual registro de venda apresentou o maior valor financeiro.
+Desenvolva uma função denominada identificar_maior_venda(vendas) que receba a lista de vendas e retorne:
+- O nome do produto associado à maior venda.
+- O valor total dessa venda.
+
+ex09_maior_venda.py
+
+R: def identificar_maior_venda(vendas):
+    if not vendas:
+        return None, 0.0
+
+    maior_produto = None
+    maior_valor = -1.0
+
+    for venda in vendas:
+        valor_total = venda["quantidade"] * venda["preco_unitario"]
+        if valor_total > maior_valor:
+            maior_valor = valor_total
+            maior_produto = venda["nome_produto"]
+
+    return maior_produto, maior_valor
+
+
+vendas = []
+
+for i in range(1, 4):
+    print(f"\n--- Cadastro da {i}ª venda ---")
+    venda = {
+        "nome_produto": input("Nome do produto: "),
+        "quantidade": int(input("Quantidade vendida: ")),
+        "preco_unitario": float(input("Preço unitário (R$): ")),
+    }
+    vendas.append(venda)
+
+produto_maior_venda, valor_maior_venda = identificar_maior_venda(vendas)
+
+print("\n--- Maior Venda Registrada ---")
+if produto_maior_venda is not None:
+    print(f"Produto: {produto_maior_venda}")
+    print(f"Valor total da venda: R$ {valor_maior_venda:.2f}")
+else:
+    print("Nenhuma venda cadastrada.")
+    
+Como funciona:
+
+identificar_maior_venda(vendas) percorre cada dicionário da lista e calcula o valor total daquele registro (quantidade * preco_unitario).
+
+A cada iteração, compara valor_total > maior_valor: quando encontra um valor maior, atualiza maior_valor e guarda venda["nome_produto"] em maior_produto.
+
+Ao final, return maior_produto, maior_valor devolve uma tupla com os dois valores solicitados, que são desempacotados em produto_maior_venda, valor_maior_venda.
+
+
+Ex 10) Utilizando as funções desenvolvidas nas atividades anteriores, implemente um relatório gerencial contendo:
+- Quantidade de vendas realizadas.
+- Quantidade total de produtos vendidos.
+- Faturamento total.
+- Ticket médio por registro de venda.
+- Produto associado à maior venda.
+- Valor da maior venda.
+
+ex10_relatorio_gerencial.py
+
+R: def calcular_faturamento(vendas):
+    total = 0.0
+    for venda in vendas:
+        total += venda["quantidade"] * venda["preco_unitario"]
+    return total
+
+
+def calcular_quantidade(vendas):
+    quantidade_total = 0
+    for venda in vendas:
+        quantidade_total += venda["quantidade"]
+    return quantidade_total
+
+
+def calcular_ticket_medio(vendas):
+    if len(vendas) == 0:
+        return 0.0
+    return calcular_faturamento(vendas) / len(vendas)
+
+
+def identificar_maior_venda(vendas):
+    if not vendas:
+        return None, 0.0
+
+    maior_produto = None
+    maior_valor = -1.0
+
+    for venda in vendas:
+        valor_total = venda["quantidade"] * venda["preco_unitario"]
+        if valor_total > maior_valor:
+            maior_valor = valor_total
+            maior_produto = venda["nome_produto"]
+
+    return maior_produto, maior_valor
+
+
+def gerar_relatorio_gerencial(vendas):
+    qtd_vendas = len(vendas)
+    qtd_produtos = calcular_quantidade(vendas)
+    faturamento = calcular_faturamento(vendas)
+    ticket_medio = calcular_ticket_medio(vendas)
+    produto_maior, valor_maior = identificar_maior_venda(vendas)
+
+    print("\n" + "=" * 42)
+    print("         RELATÓRIO GERENCIAL DE VENDAS")
+    print("=" * 42)
+    print(f"Quantidade de vendas realizadas : {qtd_vendas}")
+    print(f"Total de produtos vendidos      : {qtd_produtos}")
+    print(f"Faturamento total               : R$ {faturamento:.2f}")
+    print(f"Ticket médio por venda          : R$ {ticket_medio:.2f}")
+
+    if produto_maior is not None:
+        print(f"Produto da maior venda          : {produto_maior}")
+        print(f"Valor da maior venda            : R$ {valor_maior:.2f}")
+    else:
+        print("Produto da maior venda          : N/A")
+        print("Valor da maior venda            : R$ 0.00")
+    print("=" * 42)
+
+
+vendas = []
+
+for i in range(1, 4):
+    print(f"\n--- Cadastro da {i}ª venda ---")
+    venda = {
+        "nome_produto": input("Nome do produto: "),
+        "quantidade": int(input("Quantidade vendida: ")),
+        "preco_unitario": float(input("Preço unitário (R$): ")),
+    }
+    vendas.append(venda)
+
+gerar_relatorio_gerencial(vendas)
+
+Como funciona:
+
+Reaproveita diretamente as funções dos exercícios anteriores (calcular_quantidade, calcular_faturamento, calcular_ticket_medio e identificar_maior_venda) dentro de gerar_relatorio_gerencial(vendas), evitando duplicar lógica.
+
+Usa len(vendas) para informar a quantidade de registros de venda realizados.
+
+Centraliza toda a formatação do relatório em um único lugar, deixando o código limpo e fácil de manter.
+
+Entrega:
+
+Disponibilizar os códigos-fonte das atividades desenvolvidas em um repositório do GitHub, identificando cada atividade em um arquivo Python e entregar no Teams na atividade criada.

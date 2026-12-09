@@ -1,0 +1,3502 @@
+[
+  {
+    "mes":"2018-01",
+    "produto":"CLP",
+    "unidades_vendidas":28,
+    "preco_unitario_rs":3400.0,
+    "faturamento_rs":95200.0
+  },
+  {
+    "mes":"2018-01",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":30,
+    "preco_unitario_rs":2300.0,
+    "faturamento_rs":69000.0
+  },
+  {
+    "mes":"2018-01",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":58,
+    "preco_unitario_rs":1250.0,
+    "faturamento_rs":72500.0
+  },
+  {
+    "mes":"2018-01",
+    "produto":"Produto A",
+    "unidades_vendidas":195,
+    "preco_unitario_rs":39.9,
+    "faturamento_rs":7780.5
+  },
+  {
+    "mes":"2018-01",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":307,
+    "preco_unitario_rs":95.0,
+    "faturamento_rs":29165.0
+  },
+  {
+    "mes":"2018-02",
+    "produto":"CLP",
+    "unidades_vendidas":18,
+    "preco_unitario_rs":3411.9,
+    "faturamento_rs":61414.2
+  },
+  {
+    "mes":"2018-02",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":41,
+    "preco_unitario_rs":2308.05,
+    "faturamento_rs":94630.05
+  },
+  {
+    "mes":"2018-02",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":49,
+    "preco_unitario_rs":1254.38,
+    "faturamento_rs":61464.62
+  },
+  {
+    "mes":"2018-02",
+    "produto":"Produto A",
+    "unidades_vendidas":142,
+    "preco_unitario_rs":40.13,
+    "faturamento_rs":5698.46
+  },
+  {
+    "mes":"2018-02",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":379,
+    "preco_unitario_rs":95.33,
+    "faturamento_rs":36130.07
+  },
+  {
+    "mes":"2018-03",
+    "produto":"CLP",
+    "unidades_vendidas":28,
+    "preco_unitario_rs":3423.8,
+    "faturamento_rs":95866.4
+  },
+  {
+    "mes":"2018-03",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":34,
+    "preco_unitario_rs":2316.1,
+    "faturamento_rs":78747.4
+  },
+  {
+    "mes":"2018-03",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":69,
+    "preco_unitario_rs":1258.75,
+    "faturamento_rs":86853.75
+  },
+  {
+    "mes":"2018-03",
+    "produto":"Produto A",
+    "unidades_vendidas":186,
+    "preco_unitario_rs":40.36,
+    "faturamento_rs":7506.96
+  },
+  {
+    "mes":"2018-03",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":329,
+    "preco_unitario_rs":95.66,
+    "faturamento_rs":31472.14
+  },
+  {
+    "mes":"2018-04",
+    "produto":"CLP",
+    "unidades_vendidas":24,
+    "preco_unitario_rs":3435.7,
+    "faturamento_rs":82456.8
+  },
+  {
+    "mes":"2018-04",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":40,
+    "preco_unitario_rs":2324.15,
+    "faturamento_rs":92966.0
+  },
+  {
+    "mes":"2018-04",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":71,
+    "preco_unitario_rs":1263.12,
+    "faturamento_rs":89681.52
+  },
+  {
+    "mes":"2018-04",
+    "produto":"Produto A",
+    "unidades_vendidas":188,
+    "preco_unitario_rs":40.59,
+    "faturamento_rs":7630.92
+  },
+  {
+    "mes":"2018-04",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":362,
+    "preco_unitario_rs":96.0,
+    "faturamento_rs":34752.0
+  },
+  {
+    "mes":"2018-05",
+    "produto":"CLP",
+    "unidades_vendidas":25,
+    "preco_unitario_rs":3447.6,
+    "faturamento_rs":86190.0
+  },
+  {
+    "mes":"2018-05",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":31,
+    "preco_unitario_rs":2332.2,
+    "faturamento_rs":72298.2
+  },
+  {
+    "mes":"2018-05",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":44,
+    "preco_unitario_rs":1267.5,
+    "faturamento_rs":55770.0
+  },
+  {
+    "mes":"2018-05",
+    "produto":"Produto A",
+    "unidades_vendidas":180,
+    "preco_unitario_rs":40.82,
+    "faturamento_rs":7347.6
+  },
+  {
+    "mes":"2018-05",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":225,
+    "preco_unitario_rs":96.33,
+    "faturamento_rs":21674.25
+  },
+  {
+    "mes":"2018-06",
+    "produto":"CLP",
+    "unidades_vendidas":20,
+    "preco_unitario_rs":3459.5,
+    "faturamento_rs":69190.0
+  },
+  {
+    "mes":"2018-06",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":33,
+    "preco_unitario_rs":2340.25,
+    "faturamento_rs":77228.25
+  },
+  {
+    "mes":"2018-06",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":47,
+    "preco_unitario_rs":1271.88,
+    "faturamento_rs":59778.36
+  },
+  {
+    "mes":"2018-06",
+    "produto":"Produto A",
+    "unidades_vendidas":193,
+    "preco_unitario_rs":41.05,
+    "faturamento_rs":7922.65
+  },
+  {
+    "mes":"2018-06",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":311,
+    "preco_unitario_rs":96.66,
+    "faturamento_rs":30061.26
+  },
+  {
+    "mes":"2018-07",
+    "produto":"CLP",
+    "unidades_vendidas":21,
+    "preco_unitario_rs":3471.4,
+    "faturamento_rs":72899.4
+  },
+  {
+    "mes":"2018-07",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":27,
+    "preco_unitario_rs":2348.3,
+    "faturamento_rs":63404.1
+  },
+  {
+    "mes":"2018-07",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":57,
+    "preco_unitario_rs":1276.25,
+    "faturamento_rs":72746.25
+  },
+  {
+    "mes":"2018-07",
+    "produto":"Produto A",
+    "unidades_vendidas":175,
+    "preco_unitario_rs":41.28,
+    "faturamento_rs":7224.0
+  },
+  {
+    "mes":"2018-07",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":254,
+    "preco_unitario_rs":96.99,
+    "faturamento_rs":24635.46
+  },
+  {
+    "mes":"2018-08",
+    "produto":"CLP",
+    "unidades_vendidas":26,
+    "preco_unitario_rs":3483.3,
+    "faturamento_rs":90565.8
+  },
+  {
+    "mes":"2018-08",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":29,
+    "preco_unitario_rs":2356.35,
+    "faturamento_rs":68334.15
+  },
+  {
+    "mes":"2018-08",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":50,
+    "preco_unitario_rs":1280.62,
+    "faturamento_rs":64031.0
+  },
+  {
+    "mes":"2018-08",
+    "produto":"Produto A",
+    "unidades_vendidas":174,
+    "preco_unitario_rs":41.51,
+    "faturamento_rs":7222.74
+  },
+  {
+    "mes":"2018-08",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":217,
+    "preco_unitario_rs":97.33,
+    "faturamento_rs":21120.61
+  },
+  {
+    "mes":"2018-09",
+    "produto":"CLP",
+    "unidades_vendidas":22,
+    "preco_unitario_rs":3495.2,
+    "faturamento_rs":76894.4
+  },
+  {
+    "mes":"2018-09",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":34,
+    "preco_unitario_rs":2364.4,
+    "faturamento_rs":80389.6
+  },
+  {
+    "mes":"2018-09",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":50,
+    "preco_unitario_rs":1285.0,
+    "faturamento_rs":64250.0
+  },
+  {
+    "mes":"2018-09",
+    "produto":"Produto A",
+    "unidades_vendidas":192,
+    "preco_unitario_rs":41.74,
+    "faturamento_rs":8014.08
+  },
+  {
+    "mes":"2018-09",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":221,
+    "preco_unitario_rs":97.66,
+    "faturamento_rs":21582.86
+  },
+  {
+    "mes":"2018-10",
+    "produto":"CLP",
+    "unidades_vendidas":26,
+    "preco_unitario_rs":3507.1,
+    "faturamento_rs":91184.6
+  },
+  {
+    "mes":"2018-10",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":19,
+    "preco_unitario_rs":2372.45,
+    "faturamento_rs":45076.55
+  },
+  {
+    "mes":"2018-10",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":41,
+    "preco_unitario_rs":1289.38,
+    "faturamento_rs":52864.58
+  },
+  {
+    "mes":"2018-10",
+    "produto":"Produto A",
+    "unidades_vendidas":217,
+    "preco_unitario_rs":41.97,
+    "faturamento_rs":9107.49
+  },
+  {
+    "mes":"2018-10",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":244,
+    "preco_unitario_rs":97.99,
+    "faturamento_rs":23909.56
+  },
+  {
+    "mes":"2018-11",
+    "produto":"CLP",
+    "unidades_vendidas":25,
+    "preco_unitario_rs":3519.0,
+    "faturamento_rs":87975.0
+  },
+  {
+    "mes":"2018-11",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":32,
+    "preco_unitario_rs":2380.5,
+    "faturamento_rs":76176.0
+  },
+  {
+    "mes":"2018-11",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":59,
+    "preco_unitario_rs":1293.75,
+    "faturamento_rs":76331.25
+  },
+  {
+    "mes":"2018-11",
+    "produto":"Produto A",
+    "unidades_vendidas":254,
+    "preco_unitario_rs":42.2,
+    "faturamento_rs":10718.8
+  },
+  {
+    "mes":"2018-11",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":311,
+    "preco_unitario_rs":98.32,
+    "faturamento_rs":30577.52
+  },
+  {
+    "mes":"2018-12",
+    "produto":"CLP",
+    "unidades_vendidas":23,
+    "preco_unitario_rs":3530.9,
+    "faturamento_rs":81210.7
+  },
+  {
+    "mes":"2018-12",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":32,
+    "preco_unitario_rs":2388.55,
+    "faturamento_rs":76433.6
+  },
+  {
+    "mes":"2018-12",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":61,
+    "preco_unitario_rs":1298.12,
+    "faturamento_rs":79185.32
+  },
+  {
+    "mes":"2018-12",
+    "produto":"Produto A",
+    "unidades_vendidas":234,
+    "preco_unitario_rs":42.43,
+    "faturamento_rs":9928.62
+  },
+  {
+    "mes":"2018-12",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":215,
+    "preco_unitario_rs":98.66,
+    "faturamento_rs":21211.9
+  },
+  {
+    "mes":"2019-01",
+    "produto":"CLP",
+    "unidades_vendidas":29,
+    "preco_unitario_rs":3542.8,
+    "faturamento_rs":102741.2
+  },
+  {
+    "mes":"2019-01",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":30,
+    "preco_unitario_rs":2396.6,
+    "faturamento_rs":71898.0
+  },
+  {
+    "mes":"2019-01",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":58,
+    "preco_unitario_rs":1302.5,
+    "faturamento_rs":75545.0
+  },
+  {
+    "mes":"2019-01",
+    "produto":"Produto A",
+    "unidades_vendidas":195,
+    "preco_unitario_rs":42.66,
+    "faturamento_rs":8318.7
+  },
+  {
+    "mes":"2019-01",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":302,
+    "preco_unitario_rs":98.99,
+    "faturamento_rs":29894.98
+  },
+  {
+    "mes":"2019-02",
+    "produto":"CLP",
+    "unidades_vendidas":26,
+    "preco_unitario_rs":3554.7,
+    "faturamento_rs":92422.2
+  },
+  {
+    "mes":"2019-02",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":27,
+    "preco_unitario_rs":2404.65,
+    "faturamento_rs":64925.55
+  },
+  {
+    "mes":"2019-02",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":71,
+    "preco_unitario_rs":1306.88,
+    "faturamento_rs":92788.48
+  },
+  {
+    "mes":"2019-02",
+    "produto":"Produto A",
+    "unidades_vendidas":186,
+    "preco_unitario_rs":42.89,
+    "faturamento_rs":7977.54
+  },
+  {
+    "mes":"2019-02",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":296,
+    "preco_unitario_rs":99.32,
+    "faturamento_rs":29398.72
+  },
+  {
+    "mes":"2019-03",
+    "produto":"CLP",
+    "unidades_vendidas":28,
+    "preco_unitario_rs":3566.6,
+    "faturamento_rs":99864.8
+  },
+  {
+    "mes":"2019-03",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":37,
+    "preco_unitario_rs":2412.7,
+    "faturamento_rs":89269.9
+  },
+  {
+    "mes":"2019-03",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":68,
+    "preco_unitario_rs":1311.25,
+    "faturamento_rs":89165.0
+  },
+  {
+    "mes":"2019-03",
+    "produto":"Produto A",
+    "unidades_vendidas":206,
+    "preco_unitario_rs":43.12,
+    "faturamento_rs":8882.72
+  },
+  {
+    "mes":"2019-03",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":319,
+    "preco_unitario_rs":99.65,
+    "faturamento_rs":31788.35
+  },
+  {
+    "mes":"2019-04",
+    "produto":"CLP",
+    "unidades_vendidas":25,
+    "preco_unitario_rs":3578.5,
+    "faturamento_rs":89462.5
+  },
+  {
+    "mes":"2019-04",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":35,
+    "preco_unitario_rs":2420.75,
+    "faturamento_rs":84726.25
+  },
+  {
+    "mes":"2019-04",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":57,
+    "preco_unitario_rs":1315.62,
+    "faturamento_rs":74990.34
+  },
+  {
+    "mes":"2019-04",
+    "produto":"Produto A",
+    "unidades_vendidas":166,
+    "preco_unitario_rs":43.35,
+    "faturamento_rs":7196.1
+  },
+  {
+    "mes":"2019-04",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":390,
+    "preco_unitario_rs":99.99,
+    "faturamento_rs":38996.1
+  },
+  {
+    "mes":"2019-05",
+    "produto":"CLP",
+    "unidades_vendidas":26,
+    "preco_unitario_rs":3590.4,
+    "faturamento_rs":93350.4
+  },
+  {
+    "mes":"2019-05",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":38,
+    "preco_unitario_rs":2428.8,
+    "faturamento_rs":92294.4
+  },
+  {
+    "mes":"2019-05",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":67,
+    "preco_unitario_rs":1320.0,
+    "faturamento_rs":88440.0
+  },
+  {
+    "mes":"2019-05",
+    "produto":"Produto A",
+    "unidades_vendidas":199,
+    "preco_unitario_rs":43.58,
+    "faturamento_rs":8672.42
+  },
+  {
+    "mes":"2019-05",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":363,
+    "preco_unitario_rs":100.32,
+    "faturamento_rs":36416.16
+  },
+  {
+    "mes":"2019-06",
+    "produto":"CLP",
+    "unidades_vendidas":22,
+    "preco_unitario_rs":3602.3,
+    "faturamento_rs":79250.6
+  },
+  {
+    "mes":"2019-06",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":36,
+    "preco_unitario_rs":2436.85,
+    "faturamento_rs":87726.6
+  },
+  {
+    "mes":"2019-06",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":52,
+    "preco_unitario_rs":1324.38,
+    "faturamento_rs":68867.76
+  },
+  {
+    "mes":"2019-06",
+    "produto":"Produto A",
+    "unidades_vendidas":158,
+    "preco_unitario_rs":43.81,
+    "faturamento_rs":6921.98
+  },
+  {
+    "mes":"2019-06",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":390,
+    "preco_unitario_rs":100.65,
+    "faturamento_rs":39253.5
+  },
+  {
+    "mes":"2019-07",
+    "produto":"CLP",
+    "unidades_vendidas":27,
+    "preco_unitario_rs":3614.2,
+    "faturamento_rs":97583.4
+  },
+  {
+    "mes":"2019-07",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":42,
+    "preco_unitario_rs":2444.9,
+    "faturamento_rs":102685.8
+  },
+  {
+    "mes":"2019-07",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":66,
+    "preco_unitario_rs":1328.75,
+    "faturamento_rs":87697.5
+  },
+  {
+    "mes":"2019-07",
+    "produto":"Produto A",
+    "unidades_vendidas":187,
+    "preco_unitario_rs":44.04,
+    "faturamento_rs":8235.48
+  },
+  {
+    "mes":"2019-07",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":298,
+    "preco_unitario_rs":100.98,
+    "faturamento_rs":30092.04
+  },
+  {
+    "mes":"2019-08",
+    "produto":"CLP",
+    "unidades_vendidas":17,
+    "preco_unitario_rs":3626.1,
+    "faturamento_rs":61643.7
+  },
+  {
+    "mes":"2019-08",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":30,
+    "preco_unitario_rs":2452.95,
+    "faturamento_rs":73588.5
+  },
+  {
+    "mes":"2019-08",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":54,
+    "preco_unitario_rs":1333.12,
+    "faturamento_rs":71988.48
+  },
+  {
+    "mes":"2019-08",
+    "produto":"Produto A",
+    "unidades_vendidas":201,
+    "preco_unitario_rs":44.27,
+    "faturamento_rs":8898.27
+  },
+  {
+    "mes":"2019-08",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":253,
+    "preco_unitario_rs":101.32,
+    "faturamento_rs":25633.96
+  },
+  {
+    "mes":"2019-09",
+    "produto":"CLP",
+    "unidades_vendidas":24,
+    "preco_unitario_rs":3638.0,
+    "faturamento_rs":87312.0
+  },
+  {
+    "mes":"2019-09",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":25,
+    "preco_unitario_rs":2461.0,
+    "faturamento_rs":61525.0
+  },
+  {
+    "mes":"2019-09",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":50,
+    "preco_unitario_rs":1337.5,
+    "faturamento_rs":66875.0
+  },
+  {
+    "mes":"2019-09",
+    "produto":"Produto A",
+    "unidades_vendidas":202,
+    "preco_unitario_rs":44.5,
+    "faturamento_rs":8989.0
+  },
+  {
+    "mes":"2019-09",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":264,
+    "preco_unitario_rs":101.65,
+    "faturamento_rs":26835.6
+  },
+  {
+    "mes":"2019-10",
+    "produto":"CLP",
+    "unidades_vendidas":20,
+    "preco_unitario_rs":3649.9,
+    "faturamento_rs":72998.0
+  },
+  {
+    "mes":"2019-10",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":31,
+    "preco_unitario_rs":2469.05,
+    "faturamento_rs":76540.55
+  },
+  {
+    "mes":"2019-10",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":45,
+    "preco_unitario_rs":1341.87,
+    "faturamento_rs":60384.15
+  },
+  {
+    "mes":"2019-10",
+    "produto":"Produto A",
+    "unidades_vendidas":167,
+    "preco_unitario_rs":44.73,
+    "faturamento_rs":7469.91
+  },
+  {
+    "mes":"2019-10",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":283,
+    "preco_unitario_rs":101.98,
+    "faturamento_rs":28860.34
+  },
+  {
+    "mes":"2019-11",
+    "produto":"CLP",
+    "unidades_vendidas":25,
+    "preco_unitario_rs":3661.8,
+    "faturamento_rs":91545.0
+  },
+  {
+    "mes":"2019-11",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":32,
+    "preco_unitario_rs":2477.1,
+    "faturamento_rs":79267.2
+  },
+  {
+    "mes":"2019-11",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":64,
+    "preco_unitario_rs":1346.25,
+    "faturamento_rs":86160.0
+  },
+  {
+    "mes":"2019-11",
+    "produto":"Produto A",
+    "unidades_vendidas":228,
+    "preco_unitario_rs":44.96,
+    "faturamento_rs":10250.88
+  },
+  {
+    "mes":"2019-11",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":285,
+    "preco_unitario_rs":102.32,
+    "faturamento_rs":29161.2
+  },
+  {
+    "mes":"2019-12",
+    "produto":"CLP",
+    "unidades_vendidas":25,
+    "preco_unitario_rs":3673.7,
+    "faturamento_rs":91842.5
+  },
+  {
+    "mes":"2019-12",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":40,
+    "preco_unitario_rs":2485.15,
+    "faturamento_rs":99406.0
+  },
+  {
+    "mes":"2019-12",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":54,
+    "preco_unitario_rs":1350.62,
+    "faturamento_rs":72933.48
+  },
+  {
+    "mes":"2019-12",
+    "produto":"Produto A",
+    "unidades_vendidas":268,
+    "preco_unitario_rs":45.19,
+    "faturamento_rs":12110.92
+  },
+  {
+    "mes":"2019-12",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":238,
+    "preco_unitario_rs":102.65,
+    "faturamento_rs":24430.7
+  },
+  {
+    "mes":"2020-01",
+    "produto":"CLP",
+    "unidades_vendidas":30,
+    "preco_unitario_rs":3685.6,
+    "faturamento_rs":110568.0
+  },
+  {
+    "mes":"2020-01",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":39,
+    "preco_unitario_rs":2493.2,
+    "faturamento_rs":97234.8
+  },
+  {
+    "mes":"2020-01",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":55,
+    "preco_unitario_rs":1355.0,
+    "faturamento_rs":74525.0
+  },
+  {
+    "mes":"2020-01",
+    "produto":"Produto A",
+    "unidades_vendidas":213,
+    "preco_unitario_rs":45.42,
+    "faturamento_rs":9674.46
+  },
+  {
+    "mes":"2020-01",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":315,
+    "preco_unitario_rs":102.98,
+    "faturamento_rs":32438.7
+  },
+  {
+    "mes":"2020-02",
+    "produto":"CLP",
+    "unidades_vendidas":28,
+    "preco_unitario_rs":3697.5,
+    "faturamento_rs":103530.0
+  },
+  {
+    "mes":"2020-02",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":38,
+    "preco_unitario_rs":2501.25,
+    "faturamento_rs":95047.5
+  },
+  {
+    "mes":"2020-02",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":59,
+    "preco_unitario_rs":1359.38,
+    "faturamento_rs":80203.42
+  },
+  {
+    "mes":"2020-02",
+    "produto":"Produto A",
+    "unidades_vendidas":183,
+    "preco_unitario_rs":45.65,
+    "faturamento_rs":8353.95
+  },
+  {
+    "mes":"2020-02",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":342,
+    "preco_unitario_rs":103.31,
+    "faturamento_rs":35332.02
+  },
+  {
+    "mes":"2020-03",
+    "produto":"CLP",
+    "unidades_vendidas":20,
+    "preco_unitario_rs":3709.4,
+    "faturamento_rs":74188.0
+  },
+  {
+    "mes":"2020-03",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":46,
+    "preco_unitario_rs":2509.3,
+    "faturamento_rs":115427.8
+  },
+  {
+    "mes":"2020-03",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":70,
+    "preco_unitario_rs":1363.75,
+    "faturamento_rs":95462.5
+  },
+  {
+    "mes":"2020-03",
+    "produto":"Produto A",
+    "unidades_vendidas":191,
+    "preco_unitario_rs":45.88,
+    "faturamento_rs":8763.08
+  },
+  {
+    "mes":"2020-03",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":469,
+    "preco_unitario_rs":103.64,
+    "faturamento_rs":48607.16
+  },
+  {
+    "mes":"2020-04",
+    "produto":"CLP",
+    "unidades_vendidas":26,
+    "preco_unitario_rs":3721.3,
+    "faturamento_rs":96753.8
+  },
+  {
+    "mes":"2020-04",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":32,
+    "preco_unitario_rs":2517.35,
+    "faturamento_rs":80555.2
+  },
+  {
+    "mes":"2020-04",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":70,
+    "preco_unitario_rs":1368.12,
+    "faturamento_rs":95768.4
+  },
+  {
+    "mes":"2020-04",
+    "produto":"Produto A",
+    "unidades_vendidas":198,
+    "preco_unitario_rs":46.11,
+    "faturamento_rs":9129.78
+  },
+  {
+    "mes":"2020-04",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":444,
+    "preco_unitario_rs":103.98,
+    "faturamento_rs":46167.12
+  },
+  {
+    "mes":"2020-05",
+    "produto":"CLP",
+    "unidades_vendidas":22,
+    "preco_unitario_rs":3733.2,
+    "faturamento_rs":82130.4
+  },
+  {
+    "mes":"2020-05",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":35,
+    "preco_unitario_rs":2525.4,
+    "faturamento_rs":88389.0
+  },
+  {
+    "mes":"2020-05",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":70,
+    "preco_unitario_rs":1372.5,
+    "faturamento_rs":96075.0
+  },
+  {
+    "mes":"2020-05",
+    "produto":"Produto A",
+    "unidades_vendidas":220,
+    "preco_unitario_rs":46.34,
+    "faturamento_rs":10194.8
+  },
+  {
+    "mes":"2020-05",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":305,
+    "preco_unitario_rs":104.31,
+    "faturamento_rs":31814.55
+  },
+  {
+    "mes":"2020-06",
+    "produto":"CLP",
+    "unidades_vendidas":23,
+    "preco_unitario_rs":3745.1,
+    "faturamento_rs":86137.3
+  },
+  {
+    "mes":"2020-06",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":32,
+    "preco_unitario_rs":2533.45,
+    "faturamento_rs":81070.4
+  },
+  {
+    "mes":"2020-06",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":67,
+    "preco_unitario_rs":1376.88,
+    "faturamento_rs":92250.96
+  },
+  {
+    "mes":"2020-06",
+    "produto":"Produto A",
+    "unidades_vendidas":205,
+    "preco_unitario_rs":46.57,
+    "faturamento_rs":9546.85
+  },
+  {
+    "mes":"2020-06",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":320,
+    "preco_unitario_rs":104.64,
+    "faturamento_rs":33484.8
+  },
+  {
+    "mes":"2020-07",
+    "produto":"CLP",
+    "unidades_vendidas":30,
+    "preco_unitario_rs":3757.0,
+    "faturamento_rs":112710.0
+  },
+  {
+    "mes":"2020-07",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":33,
+    "preco_unitario_rs":2541.5,
+    "faturamento_rs":83869.5
+  },
+  {
+    "mes":"2020-07",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":80,
+    "preco_unitario_rs":1381.25,
+    "faturamento_rs":110500.0
+  },
+  {
+    "mes":"2020-07",
+    "produto":"Produto A",
+    "unidades_vendidas":180,
+    "preco_unitario_rs":46.8,
+    "faturamento_rs":8424.0
+  },
+  {
+    "mes":"2020-07",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":244,
+    "preco_unitario_rs":104.98,
+    "faturamento_rs":25615.12
+  },
+  {
+    "mes":"2020-08",
+    "produto":"CLP",
+    "unidades_vendidas":25,
+    "preco_unitario_rs":3768.9,
+    "faturamento_rs":94222.5
+  },
+  {
+    "mes":"2020-08",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":25,
+    "preco_unitario_rs":2549.55,
+    "faturamento_rs":63738.75
+  },
+  {
+    "mes":"2020-08",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":53,
+    "preco_unitario_rs":1385.62,
+    "faturamento_rs":73437.86
+  },
+  {
+    "mes":"2020-08",
+    "produto":"Produto A",
+    "unidades_vendidas":212,
+    "preco_unitario_rs":47.03,
+    "faturamento_rs":9970.36
+  },
+  {
+    "mes":"2020-08",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":269,
+    "preco_unitario_rs":105.31,
+    "faturamento_rs":28328.39
+  },
+  {
+    "mes":"2020-09",
+    "produto":"CLP",
+    "unidades_vendidas":19,
+    "preco_unitario_rs":3780.8,
+    "faturamento_rs":71835.2
+  },
+  {
+    "mes":"2020-09",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":35,
+    "preco_unitario_rs":2557.6,
+    "faturamento_rs":89516.0
+  },
+  {
+    "mes":"2020-09",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":49,
+    "preco_unitario_rs":1390.0,
+    "faturamento_rs":68110.0
+  },
+  {
+    "mes":"2020-09",
+    "produto":"Produto A",
+    "unidades_vendidas":219,
+    "preco_unitario_rs":47.26,
+    "faturamento_rs":10349.94
+  },
+  {
+    "mes":"2020-09",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":301,
+    "preco_unitario_rs":105.64,
+    "faturamento_rs":31797.64
+  },
+  {
+    "mes":"2020-10",
+    "produto":"CLP",
+    "unidades_vendidas":18,
+    "preco_unitario_rs":3792.7,
+    "faturamento_rs":68268.6
+  },
+  {
+    "mes":"2020-10",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":30,
+    "preco_unitario_rs":2565.65,
+    "faturamento_rs":76969.5
+  },
+  {
+    "mes":"2020-10",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":46,
+    "preco_unitario_rs":1394.38,
+    "faturamento_rs":64141.48
+  },
+  {
+    "mes":"2020-10",
+    "produto":"Produto A",
+    "unidades_vendidas":214,
+    "preco_unitario_rs":47.49,
+    "faturamento_rs":10162.86
+  },
+  {
+    "mes":"2020-10",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":340,
+    "preco_unitario_rs":105.97,
+    "faturamento_rs":36029.8
+  },
+  {
+    "mes":"2020-11",
+    "produto":"CLP",
+    "unidades_vendidas":22,
+    "preco_unitario_rs":3804.6,
+    "faturamento_rs":83701.2
+  },
+  {
+    "mes":"2020-11",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":24,
+    "preco_unitario_rs":2573.7,
+    "faturamento_rs":61768.8
+  },
+  {
+    "mes":"2020-11",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":60,
+    "preco_unitario_rs":1398.75,
+    "faturamento_rs":83925.0
+  },
+  {
+    "mes":"2020-11",
+    "produto":"Produto A",
+    "unidades_vendidas":286,
+    "preco_unitario_rs":47.72,
+    "faturamento_rs":13647.92
+  },
+  {
+    "mes":"2020-11",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":251,
+    "preco_unitario_rs":106.3,
+    "faturamento_rs":26681.3
+  },
+  {
+    "mes":"2020-12",
+    "produto":"CLP",
+    "unidades_vendidas":18,
+    "preco_unitario_rs":3816.5,
+    "faturamento_rs":68697.0
+  },
+  {
+    "mes":"2020-12",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":28,
+    "preco_unitario_rs":2581.75,
+    "faturamento_rs":72289.0
+  },
+  {
+    "mes":"2020-12",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":68,
+    "preco_unitario_rs":1403.12,
+    "faturamento_rs":95412.16
+  },
+  {
+    "mes":"2020-12",
+    "produto":"Produto A",
+    "unidades_vendidas":279,
+    "preco_unitario_rs":47.95,
+    "faturamento_rs":13378.05
+  },
+  {
+    "mes":"2020-12",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":269,
+    "preco_unitario_rs":106.64,
+    "faturamento_rs":28686.16
+  },
+  {
+    "mes":"2021-01",
+    "produto":"CLP",
+    "unidades_vendidas":22,
+    "preco_unitario_rs":3828.4,
+    "faturamento_rs":84224.8
+  },
+  {
+    "mes":"2021-01",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":37,
+    "preco_unitario_rs":2589.8,
+    "faturamento_rs":95822.6
+  },
+  {
+    "mes":"2021-01",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":60,
+    "preco_unitario_rs":1407.5,
+    "faturamento_rs":84450.0
+  },
+  {
+    "mes":"2021-01",
+    "produto":"Produto A",
+    "unidades_vendidas":203,
+    "preco_unitario_rs":48.18,
+    "faturamento_rs":9780.54
+  },
+  {
+    "mes":"2021-01",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":215,
+    "preco_unitario_rs":106.97,
+    "faturamento_rs":22998.55
+  },
+  {
+    "mes":"2021-02",
+    "produto":"CLP",
+    "unidades_vendidas":27,
+    "preco_unitario_rs":3840.3,
+    "faturamento_rs":103688.1
+  },
+  {
+    "mes":"2021-02",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":42,
+    "preco_unitario_rs":2597.85,
+    "faturamento_rs":109109.7
+  },
+  {
+    "mes":"2021-02",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":57,
+    "preco_unitario_rs":1411.88,
+    "faturamento_rs":80477.16
+  },
+  {
+    "mes":"2021-02",
+    "produto":"Produto A",
+    "unidades_vendidas":214,
+    "preco_unitario_rs":48.41,
+    "faturamento_rs":10359.74
+  },
+  {
+    "mes":"2021-02",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":333,
+    "preco_unitario_rs":107.3,
+    "faturamento_rs":35730.9
+  },
+  {
+    "mes":"2021-03",
+    "produto":"CLP",
+    "unidades_vendidas":31,
+    "preco_unitario_rs":3852.2,
+    "faturamento_rs":119418.2
+  },
+  {
+    "mes":"2021-03",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":50,
+    "preco_unitario_rs":2605.9,
+    "faturamento_rs":130295.0
+  },
+  {
+    "mes":"2021-03",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":60,
+    "preco_unitario_rs":1416.25,
+    "faturamento_rs":84975.0
+  },
+  {
+    "mes":"2021-03",
+    "produto":"Produto A",
+    "unidades_vendidas":249,
+    "preco_unitario_rs":48.64,
+    "faturamento_rs":12111.36
+  },
+  {
+    "mes":"2021-03",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":303,
+    "preco_unitario_rs":107.64,
+    "faturamento_rs":32614.92
+  },
+  {
+    "mes":"2021-04",
+    "produto":"CLP",
+    "unidades_vendidas":30,
+    "preco_unitario_rs":3864.1,
+    "faturamento_rs":115923.0
+  },
+  {
+    "mes":"2021-04",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":56,
+    "preco_unitario_rs":2613.95,
+    "faturamento_rs":146381.2
+  },
+  {
+    "mes":"2021-04",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":75,
+    "preco_unitario_rs":1420.62,
+    "faturamento_rs":106546.5
+  },
+  {
+    "mes":"2021-04",
+    "produto":"Produto A",
+    "unidades_vendidas":188,
+    "preco_unitario_rs":48.87,
+    "faturamento_rs":9187.56
+  },
+  {
+    "mes":"2021-04",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":336,
+    "preco_unitario_rs":107.97,
+    "faturamento_rs":36277.92
+  },
+  {
+    "mes":"2021-05",
+    "produto":"CLP",
+    "unidades_vendidas":19,
+    "preco_unitario_rs":3876.0,
+    "faturamento_rs":73644.0
+  },
+  {
+    "mes":"2021-05",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":42,
+    "preco_unitario_rs":2622.0,
+    "faturamento_rs":110124.0
+  },
+  {
+    "mes":"2021-05",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":75,
+    "preco_unitario_rs":1425.0,
+    "faturamento_rs":106875.0
+  },
+  {
+    "mes":"2021-05",
+    "produto":"Produto A",
+    "unidades_vendidas":220,
+    "preco_unitario_rs":49.1,
+    "faturamento_rs":10802.0
+  },
+  {
+    "mes":"2021-05",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":314,
+    "preco_unitario_rs":108.3,
+    "faturamento_rs":34006.2
+  },
+  {
+    "mes":"2021-06",
+    "produto":"CLP",
+    "unidades_vendidas":27,
+    "preco_unitario_rs":3887.9,
+    "faturamento_rs":104973.3
+  },
+  {
+    "mes":"2021-06",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":33,
+    "preco_unitario_rs":2630.05,
+    "faturamento_rs":86791.65
+  },
+  {
+    "mes":"2021-06",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":70,
+    "preco_unitario_rs":1429.38,
+    "faturamento_rs":100056.6
+  },
+  {
+    "mes":"2021-06",
+    "produto":"Produto A",
+    "unidades_vendidas":233,
+    "preco_unitario_rs":49.33,
+    "faturamento_rs":11493.89
+  },
+  {
+    "mes":"2021-06",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":340,
+    "preco_unitario_rs":108.63,
+    "faturamento_rs":36934.2
+  },
+  {
+    "mes":"2021-07",
+    "produto":"CLP",
+    "unidades_vendidas":25,
+    "preco_unitario_rs":3899.8,
+    "faturamento_rs":97495.0
+  },
+  {
+    "mes":"2021-07",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":24,
+    "preco_unitario_rs":2638.1,
+    "faturamento_rs":63314.4
+  },
+  {
+    "mes":"2021-07",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":56,
+    "preco_unitario_rs":1433.75,
+    "faturamento_rs":80290.0
+  },
+  {
+    "mes":"2021-07",
+    "produto":"Produto A",
+    "unidades_vendidas":206,
+    "preco_unitario_rs":49.56,
+    "faturamento_rs":10209.36
+  },
+  {
+    "mes":"2021-07",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":240,
+    "preco_unitario_rs":108.96,
+    "faturamento_rs":26150.4
+  },
+  {
+    "mes":"2021-08",
+    "produto":"CLP",
+    "unidades_vendidas":25,
+    "preco_unitario_rs":3911.7,
+    "faturamento_rs":97792.5
+  },
+  {
+    "mes":"2021-08",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":36,
+    "preco_unitario_rs":2646.15,
+    "faturamento_rs":95261.4
+  },
+  {
+    "mes":"2021-08",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":61,
+    "preco_unitario_rs":1438.12,
+    "faturamento_rs":87725.32
+  },
+  {
+    "mes":"2021-08",
+    "produto":"Produto A",
+    "unidades_vendidas":226,
+    "preco_unitario_rs":49.79,
+    "faturamento_rs":11252.54
+  },
+  {
+    "mes":"2021-08",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":236,
+    "preco_unitario_rs":109.3,
+    "faturamento_rs":25794.8
+  },
+  {
+    "mes":"2021-09",
+    "produto":"CLP",
+    "unidades_vendidas":28,
+    "preco_unitario_rs":3923.6,
+    "faturamento_rs":109860.8
+  },
+  {
+    "mes":"2021-09",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":28,
+    "preco_unitario_rs":2654.2,
+    "faturamento_rs":74317.6
+  },
+  {
+    "mes":"2021-09",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":57,
+    "preco_unitario_rs":1442.5,
+    "faturamento_rs":82222.5
+  },
+  {
+    "mes":"2021-09",
+    "produto":"Produto A",
+    "unidades_vendidas":231,
+    "preco_unitario_rs":50.02,
+    "faturamento_rs":11554.62
+  },
+  {
+    "mes":"2021-09",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":401,
+    "preco_unitario_rs":109.63,
+    "faturamento_rs":43961.63
+  },
+  {
+    "mes":"2021-10",
+    "produto":"CLP",
+    "unidades_vendidas":14,
+    "preco_unitario_rs":3935.5,
+    "faturamento_rs":55097.0
+  },
+  {
+    "mes":"2021-10",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":30,
+    "preco_unitario_rs":2662.25,
+    "faturamento_rs":79867.5
+  },
+  {
+    "mes":"2021-10",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":57,
+    "preco_unitario_rs":1446.88,
+    "faturamento_rs":82472.16
+  },
+  {
+    "mes":"2021-10",
+    "produto":"Produto A",
+    "unidades_vendidas":218,
+    "preco_unitario_rs":50.25,
+    "faturamento_rs":10954.5
+  },
+  {
+    "mes":"2021-10",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":228,
+    "preco_unitario_rs":109.96,
+    "faturamento_rs":25070.88
+  },
+  {
+    "mes":"2021-11",
+    "produto":"CLP",
+    "unidades_vendidas":20,
+    "preco_unitario_rs":3947.4,
+    "faturamento_rs":78948.0
+  },
+  {
+    "mes":"2021-11",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":29,
+    "preco_unitario_rs":2670.3,
+    "faturamento_rs":77438.7
+  },
+  {
+    "mes":"2021-11",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":65,
+    "preco_unitario_rs":1451.25,
+    "faturamento_rs":94331.25
+  },
+  {
+    "mes":"2021-11",
+    "produto":"Produto A",
+    "unidades_vendidas":300,
+    "preco_unitario_rs":50.48,
+    "faturamento_rs":15144.0
+  },
+  {
+    "mes":"2021-11",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":243,
+    "preco_unitario_rs":110.3,
+    "faturamento_rs":26802.9
+  },
+  {
+    "mes":"2021-12",
+    "produto":"CLP",
+    "unidades_vendidas":26,
+    "preco_unitario_rs":3959.3,
+    "faturamento_rs":102941.8
+  },
+  {
+    "mes":"2021-12",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":34,
+    "preco_unitario_rs":2678.35,
+    "faturamento_rs":91063.9
+  },
+  {
+    "mes":"2021-12",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":61,
+    "preco_unitario_rs":1455.62,
+    "faturamento_rs":88792.82
+  },
+  {
+    "mes":"2021-12",
+    "produto":"Produto A",
+    "unidades_vendidas":312,
+    "preco_unitario_rs":50.71,
+    "faturamento_rs":15821.52
+  },
+  {
+    "mes":"2021-12",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":403,
+    "preco_unitario_rs":110.63,
+    "faturamento_rs":44583.89
+  },
+  {
+    "mes":"2022-01",
+    "produto":"CLP",
+    "unidades_vendidas":19,
+    "preco_unitario_rs":3971.2,
+    "faturamento_rs":75452.8
+  },
+  {
+    "mes":"2022-01",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":42,
+    "preco_unitario_rs":2686.4,
+    "faturamento_rs":112828.8
+  },
+  {
+    "mes":"2022-01",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":69,
+    "preco_unitario_rs":1460.0,
+    "faturamento_rs":100740.0
+  },
+  {
+    "mes":"2022-01",
+    "produto":"Produto A",
+    "unidades_vendidas":219,
+    "preco_unitario_rs":50.94,
+    "faturamento_rs":11155.86
+  },
+  {
+    "mes":"2022-01",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":475,
+    "preco_unitario_rs":110.96,
+    "faturamento_rs":52706.0
+  },
+  {
+    "mes":"2022-02",
+    "produto":"CLP",
+    "unidades_vendidas":32,
+    "preco_unitario_rs":3983.1,
+    "faturamento_rs":127459.2
+  },
+  {
+    "mes":"2022-02",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":40,
+    "preco_unitario_rs":2694.45,
+    "faturamento_rs":107778.0
+  },
+  {
+    "mes":"2022-02",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":67,
+    "preco_unitario_rs":1464.38,
+    "faturamento_rs":98113.46
+  },
+  {
+    "mes":"2022-02",
+    "produto":"Produto A",
+    "unidades_vendidas":211,
+    "preco_unitario_rs":51.17,
+    "faturamento_rs":10796.87
+  },
+  {
+    "mes":"2022-02",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":294,
+    "preco_unitario_rs":111.29,
+    "faturamento_rs":32719.26
+  },
+  {
+    "mes":"2022-03",
+    "produto":"CLP",
+    "unidades_vendidas":29,
+    "preco_unitario_rs":3995.0,
+    "faturamento_rs":115855.0
+  },
+  {
+    "mes":"2022-03",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":40,
+    "preco_unitario_rs":2702.5,
+    "faturamento_rs":108100.0
+  },
+  {
+    "mes":"2022-03",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":72,
+    "preco_unitario_rs":1468.75,
+    "faturamento_rs":105750.0
+  },
+  {
+    "mes":"2022-03",
+    "produto":"Produto A",
+    "unidades_vendidas":261,
+    "preco_unitario_rs":51.4,
+    "faturamento_rs":13415.4
+  },
+  {
+    "mes":"2022-03",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":348,
+    "preco_unitario_rs":111.62,
+    "faturamento_rs":38843.76
+  },
+  {
+    "mes":"2022-04",
+    "produto":"CLP",
+    "unidades_vendidas":31,
+    "preco_unitario_rs":4006.9,
+    "faturamento_rs":124213.9
+  },
+  {
+    "mes":"2022-04",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":35,
+    "preco_unitario_rs":2710.55,
+    "faturamento_rs":94869.25
+  },
+  {
+    "mes":"2022-04",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":76,
+    "preco_unitario_rs":1473.13,
+    "faturamento_rs":111957.88
+  },
+  {
+    "mes":"2022-04",
+    "produto":"Produto A",
+    "unidades_vendidas":222,
+    "preco_unitario_rs":51.63,
+    "faturamento_rs":11461.86
+  },
+  {
+    "mes":"2022-04",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":389,
+    "preco_unitario_rs":111.96,
+    "faturamento_rs":43552.44
+  },
+  {
+    "mes":"2022-05",
+    "produto":"CLP",
+    "unidades_vendidas":26,
+    "preco_unitario_rs":4018.8,
+    "faturamento_rs":104488.8
+  },
+  {
+    "mes":"2022-05",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":31,
+    "preco_unitario_rs":2718.6,
+    "faturamento_rs":84276.6
+  },
+  {
+    "mes":"2022-05",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":56,
+    "preco_unitario_rs":1477.5,
+    "faturamento_rs":82740.0
+  },
+  {
+    "mes":"2022-05",
+    "produto":"Produto A",
+    "unidades_vendidas":251,
+    "preco_unitario_rs":51.86,
+    "faturamento_rs":13016.86
+  },
+  {
+    "mes":"2022-05",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":453,
+    "preco_unitario_rs":112.29,
+    "faturamento_rs":50867.37
+  },
+  {
+    "mes":"2022-06",
+    "produto":"CLP",
+    "unidades_vendidas":30,
+    "preco_unitario_rs":4030.7,
+    "faturamento_rs":120921.0
+  },
+  {
+    "mes":"2022-06",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":37,
+    "preco_unitario_rs":2726.65,
+    "faturamento_rs":100886.05
+  },
+  {
+    "mes":"2022-06",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":64,
+    "preco_unitario_rs":1481.88,
+    "faturamento_rs":94840.32
+  },
+  {
+    "mes":"2022-06",
+    "produto":"Produto A",
+    "unidades_vendidas":255,
+    "preco_unitario_rs":52.09,
+    "faturamento_rs":13282.95
+  },
+  {
+    "mes":"2022-06",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":306,
+    "preco_unitario_rs":112.62,
+    "faturamento_rs":34461.72
+  },
+  {
+    "mes":"2022-07",
+    "produto":"CLP",
+    "unidades_vendidas":30,
+    "preco_unitario_rs":4042.6,
+    "faturamento_rs":121278.0
+  },
+  {
+    "mes":"2022-07",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":37,
+    "preco_unitario_rs":2734.7,
+    "faturamento_rs":101183.9
+  },
+  {
+    "mes":"2022-07",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":60,
+    "preco_unitario_rs":1486.25,
+    "faturamento_rs":89175.0
+  },
+  {
+    "mes":"2022-07",
+    "produto":"Produto A",
+    "unidades_vendidas":236,
+    "preco_unitario_rs":52.32,
+    "faturamento_rs":12347.52
+  },
+  {
+    "mes":"2022-07",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":325,
+    "preco_unitario_rs":112.96,
+    "faturamento_rs":36712.0
+  },
+  {
+    "mes":"2022-08",
+    "produto":"CLP",
+    "unidades_vendidas":25,
+    "preco_unitario_rs":4054.5,
+    "faturamento_rs":101362.5
+  },
+  {
+    "mes":"2022-08",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":45,
+    "preco_unitario_rs":2742.75,
+    "faturamento_rs":123423.75
+  },
+  {
+    "mes":"2022-08",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":55,
+    "preco_unitario_rs":1490.62,
+    "faturamento_rs":81984.1
+  },
+  {
+    "mes":"2022-08",
+    "produto":"Produto A",
+    "unidades_vendidas":267,
+    "preco_unitario_rs":52.55,
+    "faturamento_rs":14030.85
+  },
+  {
+    "mes":"2022-08",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":357,
+    "preco_unitario_rs":113.29,
+    "faturamento_rs":40444.53
+  },
+  {
+    "mes":"2022-09",
+    "produto":"CLP",
+    "unidades_vendidas":24,
+    "preco_unitario_rs":4066.4,
+    "faturamento_rs":97593.6
+  },
+  {
+    "mes":"2022-09",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":34,
+    "preco_unitario_rs":2750.8,
+    "faturamento_rs":93527.2
+  },
+  {
+    "mes":"2022-09",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":55,
+    "preco_unitario_rs":1495.0,
+    "faturamento_rs":82225.0
+  },
+  {
+    "mes":"2022-09",
+    "produto":"Produto A",
+    "unidades_vendidas":243,
+    "preco_unitario_rs":52.78,
+    "faturamento_rs":12825.54
+  },
+  {
+    "mes":"2022-09",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":328,
+    "preco_unitario_rs":113.62,
+    "faturamento_rs":37267.36
+  },
+  {
+    "mes":"2022-10",
+    "produto":"CLP",
+    "unidades_vendidas":24,
+    "preco_unitario_rs":4078.3,
+    "faturamento_rs":97879.2
+  },
+  {
+    "mes":"2022-10",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":39,
+    "preco_unitario_rs":2758.85,
+    "faturamento_rs":107595.15
+  },
+  {
+    "mes":"2022-10",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":71,
+    "preco_unitario_rs":1499.38,
+    "faturamento_rs":106455.98
+  },
+  {
+    "mes":"2022-10",
+    "produto":"Produto A",
+    "unidades_vendidas":264,
+    "preco_unitario_rs":53.01,
+    "faturamento_rs":13994.64
+  },
+  {
+    "mes":"2022-10",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":283,
+    "preco_unitario_rs":113.95,
+    "faturamento_rs":32247.85
+  },
+  {
+    "mes":"2022-11",
+    "produto":"CLP",
+    "unidades_vendidas":20,
+    "preco_unitario_rs":4090.2,
+    "faturamento_rs":81804.0
+  },
+  {
+    "mes":"2022-11",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":31,
+    "preco_unitario_rs":2766.9,
+    "faturamento_rs":85773.9
+  },
+  {
+    "mes":"2022-11",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":50,
+    "preco_unitario_rs":1503.75,
+    "faturamento_rs":75187.5
+  },
+  {
+    "mes":"2022-11",
+    "produto":"Produto A",
+    "unidades_vendidas":347,
+    "preco_unitario_rs":53.24,
+    "faturamento_rs":18474.28
+  },
+  {
+    "mes":"2022-11",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":301,
+    "preco_unitario_rs":114.29,
+    "faturamento_rs":34401.29
+  },
+  {
+    "mes":"2022-12",
+    "produto":"CLP",
+    "unidades_vendidas":24,
+    "preco_unitario_rs":4102.1,
+    "faturamento_rs":98450.4
+  },
+  {
+    "mes":"2022-12",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":29,
+    "preco_unitario_rs":2774.95,
+    "faturamento_rs":80473.55
+  },
+  {
+    "mes":"2022-12",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":70,
+    "preco_unitario_rs":1508.13,
+    "faturamento_rs":105569.1
+  },
+  {
+    "mes":"2022-12",
+    "produto":"Produto A",
+    "unidades_vendidas":326,
+    "preco_unitario_rs":53.47,
+    "faturamento_rs":17431.22
+  },
+  {
+    "mes":"2022-12",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":255,
+    "preco_unitario_rs":114.62,
+    "faturamento_rs":29228.1
+  },
+  {
+    "mes":"2023-01",
+    "produto":"CLP",
+    "unidades_vendidas":25,
+    "preco_unitario_rs":4114.0,
+    "faturamento_rs":102850.0
+  },
+  {
+    "mes":"2023-01",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":33,
+    "preco_unitario_rs":2783.0,
+    "faturamento_rs":91839.0
+  },
+  {
+    "mes":"2023-01",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":49,
+    "preco_unitario_rs":1512.5,
+    "faturamento_rs":74112.5
+  },
+  {
+    "mes":"2023-01",
+    "produto":"Produto A",
+    "unidades_vendidas":229,
+    "preco_unitario_rs":53.7,
+    "faturamento_rs":12297.3
+  },
+  {
+    "mes":"2023-01",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":330,
+    "preco_unitario_rs":114.95,
+    "faturamento_rs":37933.5
+  },
+  {
+    "mes":"2023-02",
+    "produto":"CLP",
+    "unidades_vendidas":29,
+    "preco_unitario_rs":4125.9,
+    "faturamento_rs":119651.1
+  },
+  {
+    "mes":"2023-02",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":36,
+    "preco_unitario_rs":2791.05,
+    "faturamento_rs":100477.8
+  },
+  {
+    "mes":"2023-02",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":66,
+    "preco_unitario_rs":1516.88,
+    "faturamento_rs":100114.08
+  },
+  {
+    "mes":"2023-02",
+    "produto":"Produto A",
+    "unidades_vendidas":230,
+    "preco_unitario_rs":53.93,
+    "faturamento_rs":12403.9
+  },
+  {
+    "mes":"2023-02",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":349,
+    "preco_unitario_rs":115.28,
+    "faturamento_rs":40232.72
+  },
+  {
+    "mes":"2023-03",
+    "produto":"CLP",
+    "unidades_vendidas":32,
+    "preco_unitario_rs":4137.8,
+    "faturamento_rs":132409.6
+  },
+  {
+    "mes":"2023-03",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":53,
+    "preco_unitario_rs":2799.1,
+    "faturamento_rs":148352.3
+  },
+  {
+    "mes":"2023-03",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":73,
+    "preco_unitario_rs":1521.25,
+    "faturamento_rs":111051.25
+  },
+  {
+    "mes":"2023-03",
+    "produto":"Produto A",
+    "unidades_vendidas":263,
+    "preco_unitario_rs":54.16,
+    "faturamento_rs":14244.08
+  },
+  {
+    "mes":"2023-03",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":388,
+    "preco_unitario_rs":115.62,
+    "faturamento_rs":44860.56
+  },
+  {
+    "mes":"2023-04",
+    "produto":"CLP",
+    "unidades_vendidas":25,
+    "preco_unitario_rs":4149.7,
+    "faturamento_rs":103742.5
+  },
+  {
+    "mes":"2023-04",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":38,
+    "preco_unitario_rs":2807.15,
+    "faturamento_rs":106671.7
+  },
+  {
+    "mes":"2023-04",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":78,
+    "preco_unitario_rs":1525.62,
+    "faturamento_rs":118998.36
+  },
+  {
+    "mes":"2023-04",
+    "produto":"Produto A",
+    "unidades_vendidas":260,
+    "preco_unitario_rs":54.39,
+    "faturamento_rs":14141.4
+  },
+  {
+    "mes":"2023-04",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":355,
+    "preco_unitario_rs":115.95,
+    "faturamento_rs":41162.25
+  },
+  {
+    "mes":"2023-05",
+    "produto":"CLP",
+    "unidades_vendidas":28,
+    "preco_unitario_rs":4161.6,
+    "faturamento_rs":116524.8
+  },
+  {
+    "mes":"2023-05",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":46,
+    "preco_unitario_rs":2815.2,
+    "faturamento_rs":129499.2
+  },
+  {
+    "mes":"2023-05",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":78,
+    "preco_unitario_rs":1530.0,
+    "faturamento_rs":119340.0
+  },
+  {
+    "mes":"2023-05",
+    "produto":"Produto A",
+    "unidades_vendidas":258,
+    "preco_unitario_rs":54.62,
+    "faturamento_rs":14091.96
+  },
+  {
+    "mes":"2023-05",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":402,
+    "preco_unitario_rs":116.28,
+    "faturamento_rs":46744.56
+  },
+  {
+    "mes":"2023-06",
+    "produto":"CLP",
+    "unidades_vendidas":33,
+    "preco_unitario_rs":4173.5,
+    "faturamento_rs":137725.5
+  },
+  {
+    "mes":"2023-06",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":35,
+    "preco_unitario_rs":2823.25,
+    "faturamento_rs":98813.75
+  },
+  {
+    "mes":"2023-06",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":77,
+    "preco_unitario_rs":1534.38,
+    "faturamento_rs":118147.26
+  },
+  {
+    "mes":"2023-06",
+    "produto":"Produto A",
+    "unidades_vendidas":262,
+    "preco_unitario_rs":54.85,
+    "faturamento_rs":14370.7
+  },
+  {
+    "mes":"2023-06",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":415,
+    "preco_unitario_rs":116.61,
+    "faturamento_rs":48393.15
+  },
+  {
+    "mes":"2023-07",
+    "produto":"CLP",
+    "unidades_vendidas":24,
+    "preco_unitario_rs":4185.4,
+    "faturamento_rs":100449.6
+  },
+  {
+    "mes":"2023-07",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":43,
+    "preco_unitario_rs":2831.3,
+    "faturamento_rs":121745.9
+  },
+  {
+    "mes":"2023-07",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":63,
+    "preco_unitario_rs":1538.75,
+    "faturamento_rs":96941.25
+  },
+  {
+    "mes":"2023-07",
+    "produto":"Produto A",
+    "unidades_vendidas":268,
+    "preco_unitario_rs":55.08,
+    "faturamento_rs":14761.44
+  },
+  {
+    "mes":"2023-07",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":355,
+    "preco_unitario_rs":116.94,
+    "faturamento_rs":41513.7
+  },
+  {
+    "mes":"2023-08",
+    "produto":"CLP",
+    "unidades_vendidas":22,
+    "preco_unitario_rs":4197.3,
+    "faturamento_rs":92340.6
+  },
+  {
+    "mes":"2023-08",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":38,
+    "preco_unitario_rs":2839.35,
+    "faturamento_rs":107895.3
+  },
+  {
+    "mes":"2023-08",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":58,
+    "preco_unitario_rs":1543.12,
+    "faturamento_rs":89500.96
+  },
+  {
+    "mes":"2023-08",
+    "produto":"Produto A",
+    "unidades_vendidas":276,
+    "preco_unitario_rs":55.31,
+    "faturamento_rs":15265.56
+  },
+  {
+    "mes":"2023-08",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":347,
+    "preco_unitario_rs":117.28,
+    "faturamento_rs":40696.16
+  },
+  {
+    "mes":"2023-09",
+    "produto":"CLP",
+    "unidades_vendidas":25,
+    "preco_unitario_rs":4209.2,
+    "faturamento_rs":105230.0
+  },
+  {
+    "mes":"2023-09",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":34,
+    "preco_unitario_rs":2847.4,
+    "faturamento_rs":96811.6
+  },
+  {
+    "mes":"2023-09",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":68,
+    "preco_unitario_rs":1547.5,
+    "faturamento_rs":105230.0
+  },
+  {
+    "mes":"2023-09",
+    "produto":"Produto A",
+    "unidades_vendidas":286,
+    "preco_unitario_rs":55.54,
+    "faturamento_rs":15884.44
+  },
+  {
+    "mes":"2023-09",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":319,
+    "preco_unitario_rs":117.61,
+    "faturamento_rs":37517.59
+  },
+  {
+    "mes":"2023-10",
+    "produto":"CLP",
+    "unidades_vendidas":27,
+    "preco_unitario_rs":4221.1,
+    "faturamento_rs":113969.7
+  },
+  {
+    "mes":"2023-10",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":34,
+    "preco_unitario_rs":2855.45,
+    "faturamento_rs":97085.3
+  },
+  {
+    "mes":"2023-10",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":57,
+    "preco_unitario_rs":1551.88,
+    "faturamento_rs":88457.16
+  },
+  {
+    "mes":"2023-10",
+    "produto":"Produto A",
+    "unidades_vendidas":284,
+    "preco_unitario_rs":55.77,
+    "faturamento_rs":15838.68
+  },
+  {
+    "mes":"2023-10",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":312,
+    "preco_unitario_rs":117.94,
+    "faturamento_rs":36797.28
+  },
+  {
+    "mes":"2023-11",
+    "produto":"CLP",
+    "unidades_vendidas":24,
+    "preco_unitario_rs":4233.0,
+    "faturamento_rs":101592.0
+  },
+  {
+    "mes":"2023-11",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":32,
+    "preco_unitario_rs":2863.5,
+    "faturamento_rs":91632.0
+  },
+  {
+    "mes":"2023-11",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":48,
+    "preco_unitario_rs":1556.25,
+    "faturamento_rs":74700.0
+  },
+  {
+    "mes":"2023-11",
+    "produto":"Produto A",
+    "unidades_vendidas":345,
+    "preco_unitario_rs":56.0,
+    "faturamento_rs":19320.0
+  },
+  {
+    "mes":"2023-11",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":283,
+    "preco_unitario_rs":118.28,
+    "faturamento_rs":33473.24
+  },
+  {
+    "mes":"2023-12",
+    "produto":"CLP",
+    "unidades_vendidas":30,
+    "preco_unitario_rs":4244.9,
+    "faturamento_rs":127347.0
+  },
+  {
+    "mes":"2023-12",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":39,
+    "preco_unitario_rs":2871.55,
+    "faturamento_rs":111990.45
+  },
+  {
+    "mes":"2023-12",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":53,
+    "preco_unitario_rs":1560.62,
+    "faturamento_rs":82712.86
+  },
+  {
+    "mes":"2023-12",
+    "produto":"Produto A",
+    "unidades_vendidas":319,
+    "preco_unitario_rs":56.23,
+    "faturamento_rs":17937.37
+  },
+  {
+    "mes":"2023-12",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":349,
+    "preco_unitario_rs":118.61,
+    "faturamento_rs":41394.89
+  },
+  {
+    "mes":"2024-01",
+    "produto":"CLP",
+    "unidades_vendidas":30,
+    "preco_unitario_rs":4256.8,
+    "faturamento_rs":127704.0
+  },
+  {
+    "mes":"2024-01",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":36,
+    "preco_unitario_rs":2879.6,
+    "faturamento_rs":103665.6
+  },
+  {
+    "mes":"2024-01",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":58,
+    "preco_unitario_rs":1565.0,
+    "faturamento_rs":90770.0
+  },
+  {
+    "mes":"2024-01",
+    "produto":"Produto A",
+    "unidades_vendidas":218,
+    "preco_unitario_rs":56.46,
+    "faturamento_rs":12308.28
+  },
+  {
+    "mes":"2024-01",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":348,
+    "preco_unitario_rs":118.94,
+    "faturamento_rs":41391.12
+  },
+  {
+    "mes":"2024-02",
+    "produto":"CLP",
+    "unidades_vendidas":31,
+    "preco_unitario_rs":4268.7,
+    "faturamento_rs":132329.7
+  },
+  {
+    "mes":"2024-02",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":34,
+    "preco_unitario_rs":2887.65,
+    "faturamento_rs":98180.1
+  },
+  {
+    "mes":"2024-02",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":75,
+    "preco_unitario_rs":1569.38,
+    "faturamento_rs":117703.5
+  },
+  {
+    "mes":"2024-02",
+    "produto":"Produto A",
+    "unidades_vendidas":259,
+    "preco_unitario_rs":56.69,
+    "faturamento_rs":14682.71
+  },
+  {
+    "mes":"2024-02",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":476,
+    "preco_unitario_rs":119.27,
+    "faturamento_rs":56772.52
+  },
+  {
+    "mes":"2024-03",
+    "produto":"CLP",
+    "unidades_vendidas":31,
+    "preco_unitario_rs":4280.6,
+    "faturamento_rs":132698.6
+  },
+  {
+    "mes":"2024-03",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":36,
+    "preco_unitario_rs":2895.7,
+    "faturamento_rs":104245.2
+  },
+  {
+    "mes":"2024-03",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":75,
+    "preco_unitario_rs":1573.75,
+    "faturamento_rs":118031.25
+  },
+  {
+    "mes":"2024-03",
+    "produto":"Produto A",
+    "unidades_vendidas":262,
+    "preco_unitario_rs":56.92,
+    "faturamento_rs":14913.04
+  },
+  {
+    "mes":"2024-03",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":465,
+    "preco_unitario_rs":119.6,
+    "faturamento_rs":55614.0
+  },
+  {
+    "mes":"2024-04",
+    "produto":"CLP",
+    "unidades_vendidas":39,
+    "preco_unitario_rs":4292.5,
+    "faturamento_rs":167407.5
+  },
+  {
+    "mes":"2024-04",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":44,
+    "preco_unitario_rs":2903.75,
+    "faturamento_rs":127765.0
+  },
+  {
+    "mes":"2024-04",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":81,
+    "preco_unitario_rs":1578.12,
+    "faturamento_rs":127827.72
+  },
+  {
+    "mes":"2024-04",
+    "produto":"Produto A",
+    "unidades_vendidas":318,
+    "preco_unitario_rs":57.15,
+    "faturamento_rs":18173.7
+  },
+  {
+    "mes":"2024-04",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":412,
+    "preco_unitario_rs":119.94,
+    "faturamento_rs":49415.28
+  },
+  {
+    "mes":"2024-05",
+    "produto":"CLP",
+    "unidades_vendidas":29,
+    "preco_unitario_rs":4304.4,
+    "faturamento_rs":124827.6
+  },
+  {
+    "mes":"2024-05",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":51,
+    "preco_unitario_rs":2911.8,
+    "faturamento_rs":148501.8
+  },
+  {
+    "mes":"2024-05",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":70,
+    "preco_unitario_rs":1582.5,
+    "faturamento_rs":110775.0
+  },
+  {
+    "mes":"2024-05",
+    "produto":"Produto A",
+    "unidades_vendidas":251,
+    "preco_unitario_rs":57.38,
+    "faturamento_rs":14402.38
+  },
+  {
+    "mes":"2024-05",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":351,
+    "preco_unitario_rs":120.27,
+    "faturamento_rs":42214.77
+  },
+  {
+    "mes":"2024-06",
+    "produto":"CLP",
+    "unidades_vendidas":21,
+    "preco_unitario_rs":4316.3,
+    "faturamento_rs":90642.3
+  },
+  {
+    "mes":"2024-06",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":42,
+    "preco_unitario_rs":2919.85,
+    "faturamento_rs":122633.7
+  },
+  {
+    "mes":"2024-06",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":73,
+    "preco_unitario_rs":1586.88,
+    "faturamento_rs":115842.24
+  },
+  {
+    "mes":"2024-06",
+    "produto":"Produto A",
+    "unidades_vendidas":280,
+    "preco_unitario_rs":57.61,
+    "faturamento_rs":16130.8
+  },
+  {
+    "mes":"2024-06",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":321,
+    "preco_unitario_rs":120.6,
+    "faturamento_rs":38712.6
+  },
+  {
+    "mes":"2024-07",
+    "produto":"CLP",
+    "unidades_vendidas":33,
+    "preco_unitario_rs":4328.2,
+    "faturamento_rs":142830.6
+  },
+  {
+    "mes":"2024-07",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":39,
+    "preco_unitario_rs":2927.9,
+    "faturamento_rs":114188.1
+  },
+  {
+    "mes":"2024-07",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":74,
+    "preco_unitario_rs":1591.25,
+    "faturamento_rs":117752.5
+  },
+  {
+    "mes":"2024-07",
+    "produto":"Produto A",
+    "unidades_vendidas":259,
+    "preco_unitario_rs":57.84,
+    "faturamento_rs":14980.56
+  },
+  {
+    "mes":"2024-07",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":417,
+    "preco_unitario_rs":120.94,
+    "faturamento_rs":50431.98
+  },
+  {
+    "mes":"2024-08",
+    "produto":"CLP",
+    "unidades_vendidas":24,
+    "preco_unitario_rs":4340.1,
+    "faturamento_rs":104162.4
+  },
+  {
+    "mes":"2024-08",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":39,
+    "preco_unitario_rs":2935.95,
+    "faturamento_rs":114502.05
+  },
+  {
+    "mes":"2024-08",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":62,
+    "preco_unitario_rs":1595.62,
+    "faturamento_rs":98928.44
+  },
+  {
+    "mes":"2024-08",
+    "produto":"Produto A",
+    "unidades_vendidas":272,
+    "preco_unitario_rs":58.07,
+    "faturamento_rs":15795.04
+  },
+  {
+    "mes":"2024-08",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":353,
+    "preco_unitario_rs":121.27,
+    "faturamento_rs":42808.31
+  },
+  {
+    "mes":"2024-09",
+    "produto":"CLP",
+    "unidades_vendidas":25,
+    "preco_unitario_rs":4352.0,
+    "faturamento_rs":108800.0
+  },
+  {
+    "mes":"2024-09",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":43,
+    "preco_unitario_rs":2944.0,
+    "faturamento_rs":126592.0
+  },
+  {
+    "mes":"2024-09",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":66,
+    "preco_unitario_rs":1600.0,
+    "faturamento_rs":105600.0
+  },
+  {
+    "mes":"2024-09",
+    "produto":"Produto A",
+    "unidades_vendidas":273,
+    "preco_unitario_rs":58.3,
+    "faturamento_rs":15915.9
+  },
+  {
+    "mes":"2024-09",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":351,
+    "preco_unitario_rs":121.6,
+    "faturamento_rs":42681.6
+  },
+  {
+    "mes":"2024-10",
+    "produto":"CLP",
+    "unidades_vendidas":29,
+    "preco_unitario_rs":4363.9,
+    "faturamento_rs":126553.1
+  },
+  {
+    "mes":"2024-10",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":37,
+    "preco_unitario_rs":2952.05,
+    "faturamento_rs":109225.85
+  },
+  {
+    "mes":"2024-10",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":55,
+    "preco_unitario_rs":1604.38,
+    "faturamento_rs":88240.9
+  },
+  {
+    "mes":"2024-10",
+    "produto":"Produto A",
+    "unidades_vendidas":269,
+    "preco_unitario_rs":58.53,
+    "faturamento_rs":15744.57
+  },
+  {
+    "mes":"2024-10",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":237,
+    "preco_unitario_rs":121.93,
+    "faturamento_rs":28897.41
+  },
+  {
+    "mes":"2024-11",
+    "produto":"CLP",
+    "unidades_vendidas":19,
+    "preco_unitario_rs":4375.8,
+    "faturamento_rs":83140.2
+  },
+  {
+    "mes":"2024-11",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":34,
+    "preco_unitario_rs":2960.1,
+    "faturamento_rs":100643.4
+  },
+  {
+    "mes":"2024-11",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":59,
+    "preco_unitario_rs":1608.75,
+    "faturamento_rs":94916.25
+  },
+  {
+    "mes":"2024-11",
+    "produto":"Produto A",
+    "unidades_vendidas":352,
+    "preco_unitario_rs":58.76,
+    "faturamento_rs":20683.52
+  },
+  {
+    "mes":"2024-11",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":374,
+    "preco_unitario_rs":122.26,
+    "faturamento_rs":45725.24
+  },
+  {
+    "mes":"2024-12",
+    "produto":"CLP",
+    "unidades_vendidas":21,
+    "preco_unitario_rs":4387.7,
+    "faturamento_rs":92141.7
+  },
+  {
+    "mes":"2024-12",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":44,
+    "preco_unitario_rs":2968.15,
+    "faturamento_rs":130598.6
+  },
+  {
+    "mes":"2024-12",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":62,
+    "preco_unitario_rs":1613.12,
+    "faturamento_rs":100013.44
+  },
+  {
+    "mes":"2024-12",
+    "produto":"Produto A",
+    "unidades_vendidas":357,
+    "preco_unitario_rs":58.99,
+    "faturamento_rs":21059.43
+  },
+  {
+    "mes":"2024-12",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":366,
+    "preco_unitario_rs":122.6,
+    "faturamento_rs":44871.6
+  },
+  {
+    "mes":"2025-01",
+    "produto":"CLP",
+    "unidades_vendidas":22,
+    "preco_unitario_rs":4399.6,
+    "faturamento_rs":96791.2
+  },
+  {
+    "mes":"2025-01",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":42,
+    "preco_unitario_rs":2976.2,
+    "faturamento_rs":125000.4
+  },
+  {
+    "mes":"2025-01",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":58,
+    "preco_unitario_rs":1617.5,
+    "faturamento_rs":93815.0
+  },
+  {
+    "mes":"2025-01",
+    "produto":"Produto A",
+    "unidades_vendidas":240,
+    "preco_unitario_rs":59.22,
+    "faturamento_rs":14212.8
+  },
+  {
+    "mes":"2025-01",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":308,
+    "preco_unitario_rs":122.93,
+    "faturamento_rs":37862.44
+  },
+  {
+    "mes":"2025-02",
+    "produto":"CLP",
+    "unidades_vendidas":26,
+    "preco_unitario_rs":4411.5,
+    "faturamento_rs":114699.0
+  },
+  {
+    "mes":"2025-02",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":51,
+    "preco_unitario_rs":2984.25,
+    "faturamento_rs":152196.75
+  },
+  {
+    "mes":"2025-02",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":77,
+    "preco_unitario_rs":1621.87,
+    "faturamento_rs":124883.99
+  },
+  {
+    "mes":"2025-02",
+    "produto":"Produto A",
+    "unidades_vendidas":252,
+    "preco_unitario_rs":59.45,
+    "faturamento_rs":14981.4
+  },
+  {
+    "mes":"2025-02",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":360,
+    "preco_unitario_rs":123.26,
+    "faturamento_rs":44373.6
+  },
+  {
+    "mes":"2025-03",
+    "produto":"CLP",
+    "unidades_vendidas":32,
+    "preco_unitario_rs":4423.4,
+    "faturamento_rs":141548.8
+  },
+  {
+    "mes":"2025-03",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":45,
+    "preco_unitario_rs":2992.3,
+    "faturamento_rs":134653.5
+  },
+  {
+    "mes":"2025-03",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":71,
+    "preco_unitario_rs":1626.25,
+    "faturamento_rs":115463.75
+  },
+  {
+    "mes":"2025-03",
+    "produto":"Produto A",
+    "unidades_vendidas":281,
+    "preco_unitario_rs":59.68,
+    "faturamento_rs":16770.08
+  },
+  {
+    "mes":"2025-03",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":410,
+    "preco_unitario_rs":123.6,
+    "faturamento_rs":50676.0
+  },
+  {
+    "mes":"2025-04",
+    "produto":"CLP",
+    "unidades_vendidas":33,
+    "preco_unitario_rs":4435.3,
+    "faturamento_rs":146364.9
+  },
+  {
+    "mes":"2025-04",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":38,
+    "preco_unitario_rs":3000.35,
+    "faturamento_rs":114013.3
+  },
+  {
+    "mes":"2025-04",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":77,
+    "preco_unitario_rs":1630.62,
+    "faturamento_rs":125557.74
+  },
+  {
+    "mes":"2025-04",
+    "produto":"Produto A",
+    "unidades_vendidas":276,
+    "preco_unitario_rs":59.91,
+    "faturamento_rs":16535.16
+  },
+  {
+    "mes":"2025-04",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":406,
+    "preco_unitario_rs":123.93,
+    "faturamento_rs":50315.58
+  },
+  {
+    "mes":"2025-05",
+    "produto":"CLP",
+    "unidades_vendidas":31,
+    "preco_unitario_rs":4447.2,
+    "faturamento_rs":137863.2
+  },
+  {
+    "mes":"2025-05",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":37,
+    "preco_unitario_rs":3008.4,
+    "faturamento_rs":111310.8
+  },
+  {
+    "mes":"2025-05",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":80,
+    "preco_unitario_rs":1635.0,
+    "faturamento_rs":130800.0
+  },
+  {
+    "mes":"2025-05",
+    "produto":"Produto A",
+    "unidades_vendidas":275,
+    "preco_unitario_rs":60.14,
+    "faturamento_rs":16538.5
+  },
+  {
+    "mes":"2025-05",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":385,
+    "preco_unitario_rs":124.26,
+    "faturamento_rs":47840.1
+  },
+  {
+    "mes":"2025-06",
+    "produto":"CLP",
+    "unidades_vendidas":24,
+    "preco_unitario_rs":4459.1,
+    "faturamento_rs":107018.4
+  },
+  {
+    "mes":"2025-06",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":52,
+    "preco_unitario_rs":3016.45,
+    "faturamento_rs":156855.4
+  },
+  {
+    "mes":"2025-06",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":77,
+    "preco_unitario_rs":1639.38,
+    "faturamento_rs":126232.26
+  },
+  {
+    "mes":"2025-06",
+    "produto":"Produto A",
+    "unidades_vendidas":267,
+    "preco_unitario_rs":60.37,
+    "faturamento_rs":16118.79
+  },
+  {
+    "mes":"2025-06",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":381,
+    "preco_unitario_rs":124.59,
+    "faturamento_rs":47468.79
+  },
+  {
+    "mes":"2025-07",
+    "produto":"CLP",
+    "unidades_vendidas":19,
+    "preco_unitario_rs":4471.0,
+    "faturamento_rs":84949.0
+  },
+  {
+    "mes":"2025-07",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":50,
+    "preco_unitario_rs":3024.5,
+    "faturamento_rs":151225.0
+  },
+  {
+    "mes":"2025-07",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":76,
+    "preco_unitario_rs":1643.75,
+    "faturamento_rs":124925.0
+  },
+  {
+    "mes":"2025-07",
+    "produto":"Produto A",
+    "unidades_vendidas":311,
+    "preco_unitario_rs":60.6,
+    "faturamento_rs":18846.6
+  },
+  {
+    "mes":"2025-07",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":356,
+    "preco_unitario_rs":124.92,
+    "faturamento_rs":44471.52
+  },
+  {
+    "mes":"2025-08",
+    "produto":"CLP",
+    "unidades_vendidas":27,
+    "preco_unitario_rs":4482.9,
+    "faturamento_rs":121038.3
+  },
+  {
+    "mes":"2025-08",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":38,
+    "preco_unitario_rs":3032.55,
+    "faturamento_rs":115236.9
+  },
+  {
+    "mes":"2025-08",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":66,
+    "preco_unitario_rs":1648.12,
+    "faturamento_rs":108775.92
+  },
+  {
+    "mes":"2025-08",
+    "produto":"Produto A",
+    "unidades_vendidas":310,
+    "preco_unitario_rs":60.83,
+    "faturamento_rs":18857.3
+  },
+  {
+    "mes":"2025-08",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":358,
+    "preco_unitario_rs":125.26,
+    "faturamento_rs":44843.08
+  },
+  {
+    "mes":"2025-09",
+    "produto":"CLP",
+    "unidades_vendidas":24,
+    "preco_unitario_rs":4494.8,
+    "faturamento_rs":107875.2
+  },
+  {
+    "mes":"2025-09",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":35,
+    "preco_unitario_rs":3040.6,
+    "faturamento_rs":106421.0
+  },
+  {
+    "mes":"2025-09",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":60,
+    "preco_unitario_rs":1652.5,
+    "faturamento_rs":99150.0
+  },
+  {
+    "mes":"2025-09",
+    "produto":"Produto A",
+    "unidades_vendidas":282,
+    "preco_unitario_rs":61.06,
+    "faturamento_rs":17218.92
+  },
+  {
+    "mes":"2025-09",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":410,
+    "preco_unitario_rs":125.59,
+    "faturamento_rs":51491.9
+  },
+  {
+    "mes":"2025-10",
+    "produto":"CLP",
+    "unidades_vendidas":27,
+    "preco_unitario_rs":4506.7,
+    "faturamento_rs":121680.9
+  },
+  {
+    "mes":"2025-10",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":45,
+    "preco_unitario_rs":3048.65,
+    "faturamento_rs":137189.25
+  },
+  {
+    "mes":"2025-10",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":62,
+    "preco_unitario_rs":1656.87,
+    "faturamento_rs":102725.94
+  },
+  {
+    "mes":"2025-10",
+    "produto":"Produto A",
+    "unidades_vendidas":291,
+    "preco_unitario_rs":61.29,
+    "faturamento_rs":17835.39
+  },
+  {
+    "mes":"2025-10",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":207,
+    "preco_unitario_rs":125.92,
+    "faturamento_rs":26065.44
+  },
+  {
+    "mes":"2025-11",
+    "produto":"CLP",
+    "unidades_vendidas":28,
+    "preco_unitario_rs":4518.6,
+    "faturamento_rs":126520.8
+  },
+  {
+    "mes":"2025-11",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":31,
+    "preco_unitario_rs":3056.7,
+    "faturamento_rs":94757.7
+  },
+  {
+    "mes":"2025-11",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":49,
+    "preco_unitario_rs":1661.25,
+    "faturamento_rs":81401.25
+  },
+  {
+    "mes":"2025-11",
+    "produto":"Produto A",
+    "unidades_vendidas":366,
+    "preco_unitario_rs":61.52,
+    "faturamento_rs":22516.32
+  },
+  {
+    "mes":"2025-11",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":327,
+    "preco_unitario_rs":126.26,
+    "faturamento_rs":41287.02
+  },
+  {
+    "mes":"2025-12",
+    "produto":"CLP",
+    "unidades_vendidas":27,
+    "preco_unitario_rs":4530.5,
+    "faturamento_rs":122323.5
+  },
+  {
+    "mes":"2025-12",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":34,
+    "preco_unitario_rs":3064.75,
+    "faturamento_rs":104201.5
+  },
+  {
+    "mes":"2025-12",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":54,
+    "preco_unitario_rs":1665.62,
+    "faturamento_rs":89943.48
+  },
+  {
+    "mes":"2025-12",
+    "produto":"Produto A",
+    "unidades_vendidas":360,
+    "preco_unitario_rs":61.75,
+    "faturamento_rs":22230.0
+  },
+  {
+    "mes":"2025-12",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":363,
+    "preco_unitario_rs":126.59,
+    "faturamento_rs":45952.17
+  },
+  {
+    "mes":"2026-01",
+    "produto":"CLP",
+    "unidades_vendidas":31,
+    "preco_unitario_rs":4542.4,
+    "faturamento_rs":140814.4
+  },
+  {
+    "mes":"2026-01",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":45,
+    "preco_unitario_rs":3072.8,
+    "faturamento_rs":138276.0
+  },
+  {
+    "mes":"2026-01",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":58,
+    "preco_unitario_rs":1670.0,
+    "faturamento_rs":96860.0
+  },
+  {
+    "mes":"2026-01",
+    "produto":"Produto A",
+    "unidades_vendidas":286,
+    "preco_unitario_rs":61.98,
+    "faturamento_rs":17726.28
+  },
+  {
+    "mes":"2026-01",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":388,
+    "preco_unitario_rs":126.92,
+    "faturamento_rs":49244.96
+  },
+  {
+    "mes":"2026-02",
+    "produto":"CLP",
+    "unidades_vendidas":31,
+    "preco_unitario_rs":4554.3,
+    "faturamento_rs":141183.3
+  },
+  {
+    "mes":"2026-02",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":41,
+    "preco_unitario_rs":3080.85,
+    "faturamento_rs":126314.85
+  },
+  {
+    "mes":"2026-02",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":65,
+    "preco_unitario_rs":1674.38,
+    "faturamento_rs":108834.7
+  },
+  {
+    "mes":"2026-02",
+    "produto":"Produto A",
+    "unidades_vendidas":261,
+    "preco_unitario_rs":62.21,
+    "faturamento_rs":16236.81
+  },
+  {
+    "mes":"2026-02",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":375,
+    "preco_unitario_rs":127.25,
+    "faturamento_rs":47718.75
+  },
+  {
+    "mes":"2026-03",
+    "produto":"CLP",
+    "unidades_vendidas":33,
+    "preco_unitario_rs":4566.2,
+    "faturamento_rs":150684.6
+  },
+  {
+    "mes":"2026-03",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":45,
+    "preco_unitario_rs":3088.9,
+    "faturamento_rs":139000.5
+  },
+  {
+    "mes":"2026-03",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":81,
+    "preco_unitario_rs":1678.75,
+    "faturamento_rs":135978.75
+  },
+  {
+    "mes":"2026-03",
+    "produto":"Produto A",
+    "unidades_vendidas":311,
+    "preco_unitario_rs":62.44,
+    "faturamento_rs":19418.84
+  },
+  {
+    "mes":"2026-03",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":321,
+    "preco_unitario_rs":127.58,
+    "faturamento_rs":40953.18
+  },
+  {
+    "mes":"2026-04",
+    "produto":"CLP",
+    "unidades_vendidas":29,
+    "preco_unitario_rs":4578.1,
+    "faturamento_rs":132764.9
+  },
+  {
+    "mes":"2026-04",
+    "produto":"Inversor de frequência",
+    "unidades_vendidas":45,
+    "preco_unitario_rs":3096.95,
+    "faturamento_rs":139362.75
+  },
+  {
+    "mes":"2026-04",
+    "produto":"Motor elétrico",
+    "unidades_vendidas":70,
+    "preco_unitario_rs":1683.12,
+    "faturamento_rs":117818.4
+  },
+  {
+    "mes":"2026-04",
+    "produto":"Produto A",
+    "unidades_vendidas":285,
+    "preco_unitario_rs":62.67,
+    "faturamento_rs":17860.95
+  },
+  {
+    "mes":"2026-04",
+    "produto":"Sensor indutivo",
+    "unidades_vendidas":430,
+    "preco_unitario_rs":127.92,
+    "faturamento_rs":55005.6
+  }
+]

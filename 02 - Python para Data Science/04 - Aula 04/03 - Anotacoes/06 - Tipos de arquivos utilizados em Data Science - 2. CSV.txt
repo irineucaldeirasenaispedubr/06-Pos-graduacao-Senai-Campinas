@@ -1,0 +1,30 @@
+'05 - Tipos de arquivos utilizados em Data Science - 2. CSV.txt'
+
+CSV — Comma-Separated Values
+O CSV é um formato textual utilizado para armazenar dados tabulares, organizados em linhas e colunas, em que os valores são separados por um delimitador, normalmente vírgula ou ponto e vírgula.
+É muito utilizado em planilhas eletrônicas, análise de dados e treinamento de modelos de Machine Learning.
+
+Exemplo: vendas.csv
+produto,quantidade,faturamento
+Motor,10,5000.00
+Sensor,20,2000.00
+Inversor,5,7500.00
+
+Representação tabular:
+produto  | quantidade | faturamento
+---------|------------|------------
+Motor    | 10         | 5000.00
+Sensor   | 20         | 2000.00
+Inversor | 5          | 7500.00
+
+Leitura utilizando Python e Pandas:
+import pandas as pd # importa a biblioteca
+df = pd.read_csv("vendas.csv") # armazena em df o csv
+print(df) # imprime no terminal o df
+
+Características:
+- Formato simples e legível por humanos.
+- Fácil integração com Excel e Pandas.
+- Não armazena explicitamente os tipos de dados.
+- Não possui suporte nativo a estruturas hierárquicas.
+- Muito utilizado em datasets.

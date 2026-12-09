@@ -1,0 +1,1866 @@
+'02 - Aula 02.txt'
+
+
+Senha Wifi.
+
+    - SSID:     WIFIEDUC-CFP501
+    
+    - SENHA:    WIFIEDUC@501
+    
+
+Pos-graduacao
+
+Data Science e Big Data na Industria.
+
+Disciplina: Data Science e Big Data
+
+Aula 02
+
+Prof. Me Daniel Vieira
+
+Etapas de um projeto de Data Science.
+
+    - Definicao do problema
+    
+        - Objetivo
+            
+            - Contexto
+            - Objetivos
+            - Questoes de pesquisa
+            - Entregas
+            
+    - Preparacao
+    
+        - Coleta
+        
+            - Levantamento de dados
+            - Tratamento
+            - Limpeza
+            - Transformacao
+            - integracao
+            - Imagens
+            
+    - Escolha do algoritmo
+    
+        - Carga
+        
+            - Classificacao
+            - Regressao
+            - Agrupamento
+            - Associacao
+            - Reducao de dimensionalidade
+            
+    - Teste
+    
+        - Avaliacao
+        
+            - Metricas
+            - Validacao
+            - Comparacao
+            - Ajuste de hiperparametros
+            
+    - Visualizacao / Interpretacao
+    
+        - Entrega
+        
+            - Graficos
+            - Relatorios
+            - Paineis
+            - Interpretacao dos resultados
+            - Recomendacoes
+            
+    
+Exemplos de problemas.
+
+    - Existe uma relacao entre o tempo de entrega e o salario recebido ?
+    
+        - Grafico de regressao (Exemplo de analise de relacao entre variaveis)
+        
+            - Eixo x (Tempo de empresa (anos))
+            
+            - Eixo y (Salario (R$))
+            
+    
+    - Eh possivel identificar um bom vinho apenas verificando suas caracteristicas quimicas ?
+    
+        - Exemplo de classificacao com base em caracteristicas
+        
+            - Variaveis (ph, Acidez, Acucar, Alcool
+            
+            - Classificar 
+            
+                - Bom vinho
+                
+                - Nao eh bom vinho
+                
+            
+    - Qual investimento eh mais vantajoso para uma startup: pesquisa, administracao ou marketing ?
+    
+        - Exemplo de comparacao entre categorias
+        
+            - Pesquisa
+            
+            - Administracao
+            
+            - Marketing
+            
+        - Exemplo de predicao com base em dados semelhantes
+        
+            - Grafico de regressao 
+            
+                - Eixo x (Area do imovel (m3)
+                
+                - Eixo y (Preco do imovel (R$))
+                
+                - Exemplo de imovel: 140 m3, R$ 900.000
+                
+                
+    - Como classificar uma maquina se eh defeituosa ou nao com base na vibracao ou corrente ?
+    
+        - Exemplo de classificacao binaria
+        
+            - Grafico classificacao binaria
+            
+                - Motor Defeituoso
+                
+                - Motor Nao Defeituoso
+                
+                
+    - Como classificar uma maquina se eh eficiente ou nao com base no consumo de energia ?
+    
+        - Exemplo de classificacao por eficiencia energetica
+        
+            - Consumo de energia (KWh)
+            
+                - Eficiente
+                
+                - Nao eficiente
+                
+    
+    - Como agrupar maquinas com comportamento semelhante com base em dados de corrente, temperatura e vibracao ?
+    
+        - Exemplo de agrupamento de padroes
+        
+            - Grafico de Dispersao
+            
+                - Eixo y (Energia, Temperatura, Vibracao) Obs. Nosso objetivo
+                
+                - Eixo x (Grupo 1, Grupo 2, Grupo 3)
+                
+            
+Recursos utilizados para Data Science
+
+    - phyton
+        
+    - jupyter
+        
+    - PRO
+        
+    - Linguagem R
+        
+    - Spark
+        
+        - PostgreSQL
+            
+        - MySQL
+            
+        - elastic
+            
+        - Kafka
+            
+        - redis
+            
+        - mongo
+            
+        - casandra
+            
+        - Apache Hbase
+            
+        - handoop hdf5
+            
+        - and more...
+            
+            
+Biblioteca Pandas
+
+    - A biblioteca Pandas eh uma biblioteca responsavel por realizar a leitura de arquivos externos no formato csv, xlsx, parquet.
+    
+    - Limpeza, tratamento de dados, analise exploratoria dos dados, suporte em atividades de Machine Learning, consultas, queries em banco de dados, visualizacao de dados, web scraping e etc....
+    
+    - Series e Dataframes
+    
+        - As series sao arrays unidimensionais e com um eixo de rotulos chamado index
+        
+            - Exemplo:
+            
+                0   1.4
+                1   1.4
+                2   1.3
+                3   1.5
+                4   1.4
+                    ...
+                145 5.2
+                146 5.0
+                147 5.2
+                148 5.4
+                149 5.1
+                
+                
+    - Dataframes - Sao objetos bidimensionais de tamanho variavel. 
+    
+        - Formato da Tabela:
+        
+        produto     producao    defeitos        temperatura
+        
+        Motor A     100         5               70
+        
+        Motor B     120         12              82
+        
+        Motor A     110         6               73
+        
+        Motor C     90          3               68
+        
+        Motor B     130         15              85
+        
+        
+    - Instalacao
+
+        - pip install pandas
+    
+        - Caso nao tenha o pacote pip instalado na maquina, instalar o pacote pip python -m ensurepip -upgrade
+    
+        - # Importando a biblioteca pandas - import pandas as pd (...as pd eh um apelido )
+    
+
+    - Principais funcoes (Tabela)
+    
+        Comando                     Para que serve
+        
+        pd.DataFrame()              Cria um DataFrame
+        
+        pd.read_csv()               Le arquivo CSV
+        
+        pd.read_excel()             Le arquivo Excel
+        
+        df. head()                  Mostra as primeiras linhas
+        
+        df.tail()                   Mostra as ultimas linhas
+        
+        df.shape                    Mostra a quantidade de linhas e colunas
+        
+        df.columns                  Mostra os nomes das colunas
+        
+        df.info()                   Mostra tipos de dados e valores nulos
+        
+        df.describe()               Estatistica descritivas
+        
+        df["coluna"]                Seleciona uma coluna
+        
+        df[["col1","col2"]]         Seleciona varias colunas
+        
+        df.loc[]                    Selecao por rotulo / condicao
+        
+        df.iloc[]                   Selecao por posicao
+        
+        df.query()                  Filtra usando expressao
+        
+        df.sort_values()            Ordena os dados
+        
+        df.groupby()                Agrupa os dados
+        
+        df.value_counts()           Conta ocorrencias
+        
+        df.mean()                   Calcula media
+        
+        df.sum()                    Calcula soma
+        
+        df.min()                    Retorna minimo
+        
+        df.max()                    Retorna maximo
+        
+        df.median()                 Calcula mediana
+        
+        df.std()                    Calcula desvio padrao
+        
+        df.isnull()                 Verifica valores nulos
+        
+        df.dropna()                 Remove valores nulos
+        
+        df.fillna()                 Preenche valores nulos
+        
+        df.drop()                   Remove linhas e colunas
+        
+        df.rename()                 Renomeia colunas
+        
+        df.astype()                 Altera o tipo de dado
+        
+        df["nova"] = ...            Cria nova coluna
+        
+        pd.concat()                 Junta DataFrames
+        
+        pd.merge()                  Faz juncao entre tabelas
+        
+        df.corr()                   Calcula correlacao
+        
+        df.to_csv()                 Salva em CVS
+        
+        df.to.excel()               Salva em Excel
+        
+        
+Onde encontrar bases de dados para projetos Data Science ?
+
+    - Kaggle
+    
+    - Brasil.io
+    
+    - dados.gov.br
+    
+    
+Exemplos de perguntas que usamos para comecar a explorar os dados sobre uma base de dados.
+
+    - Exemplo de Pergunta: Sera que o aumento de defeitos esta relacionado ao aumento da temperatura ?
+    
+        - Para isso vamos criar uma base de dados no phyton ....
+        
+            # as pd eh o apelido que damos para "import pandas" caso contrario teriamos que sempre digitar todo o
+            # comando "import pandas". Com o apelido, comente digitamos pd, que quer dizer pandas. Por exemplo, 
+            # pd.DataFrame(dados), eh o mesmo que pandas.DataFrame(dados)
+        
+            import pandas as pd 
+            
+            # Base dados de teste
+            
+            dados = {
+                
+                "produto"       :   ["Motor A", "Motor B", "Motor A", "Motor C", "Motor B"],
+                
+                "producao"      :   [100, 120, 110, 90, 130],
+                
+                "defeitos"      :   [5, 12, 6, 3, 15],
+                
+                "temperatura"   :   [70, 82, 73, 68, 85]
+                
+                }
+                
+            # Le o nosso Banco de dados digitado acima
+            
+            df = pd.DataFrame(dados)
+            
+            
+    - Exemplo 1 - Visualizar os Dados - (Mostra os dados da base de dados acima em uma tabela)
+    
+        - df.head()
+        
+        
+            produto     producao    defeitos    temperatura
+        
+        0   Motor A     100         5           70
+        
+        1   Motor B     120         12          82
+        
+        2   Motor A     110         6           73
+        
+        3   Motor C     90          3           68
+        
+        4   Motor B     130         15          85
+        
+        
+    - Exemplo 2 - Visualizar os Dados - (Mostra o ID, Colunas, Tipo de Dados)
+        
+        - df.info()
+        
+        <class 'pandas.core.frame.DataFrame'>
+        RangeIndex: 5 entries, 0 to 4
+        Data columns (total 4 columns):
+        #       Column      Non-Null Count      Dtype
+        --      ------      --------------      -----
+        
+        0       produto     5 non-null          object
+        1       producao    5 non-null          int64
+        2       defeitos    5 non-null          int64
+        3       temperatura 5 non-null          int64
+        dtype: int64(3), object(1)
+        memory usage: 292.0+ bytes
+        
+        
+    - Exemplo 3 - Visualizar os Dados - (Descreve os Dados em linhas e colunas)
+    
+        - df.describe()
+    
+                    producao        defeitos        temperatura
+    count           5.000000        5.000000        5.000000
+    mean            110.000000      8.200000        75.600000
+    std             15.811388       5.069517        7.503333
+    min             90.000000       3.000000        68.000000
+    25%             100.000000      5.000000        70.000000
+    50%             110.000000      6.000000        73.000000
+    75%             120.000000      12.000000       82.000000
+    max             130.000000      15.000000       85.000000
+    
+    
+    - Exemplo 4 - Selecionar uma coluna - (ID e Coluna, mostra tido de dados)
+    
+        - df["temperatura"]
+    
+        temperatura
+    
+    0   70
+    1   82
+    2   73
+    3   68
+    4   85
+    
+    dtype: int64
+    
+    
+    - Exemplo 5 - Selecionar varias colunas - (Mostra ID, Colunas)
+    
+        - df[["produto", "temperatura"]]
+    
+    
+            produto     temperatura
+            
+    0       Motor A     70
+    1       Motor B     82
+    2       Motor A     73
+    3       Motor C     68
+    4       Motor B     85
+    
+    
+    - Exemplo 6 - Filtrar Dados - (Filtra e Mostra ID, Coluna Temperatura maior que 75)
+    
+        - df[df["temperatura"] > 75]
+        
+            produto     producao        defeitos        temperatura
+            
+    1       Motor B     120             12              82
+    4       Motor B     130             15              85
+    
+    
+    - Exemplo 7 - Filtrar Dados - (Filtrar e Mostrar ID, Coluna Temperatura maior que 75 e Defeitos maior que 10)
+    
+        - df[
+                (df["temperatura"] > 75) & (df["defeitos"] > 10)
+            ]
+            
+            produto     producao        defeitos        temperatura
+    
+    1       Motor B     120             12              82
+    4       Motor B     130             15              85
+    
+    
+    - Exemplo 8 - Media - (Mostra a media de cada Coluna)
+    
+        - df["temepratura"].mean()
+        
+            np.float64(75.6)
+            
+        - df["producao"].mean()
+        
+            np.float64(110.0)
+            
+        - df[temperatura"].max()
+            85
+            
+        - df["temperatura"].min()
+        
+            68
+            
+           
+    - Exemplo 9 - Maior e Menor valor de Temperatura - Mostra Maior e Menor Valor coluna Temperatura)
+    
+        - df["temperatura"].max()
+        
+            85
+            
+        - df["temperatura"].min()
+        
+            68
+            
+            
+    - Exemplo 10 - Ordenando por maior temperatura para a menor temperatura - (Mostra de forma ordenada da Maior Temperatura para a Menor Temperatura)
+    
+        - df.sort_values(
+                            by="temperatura",
+                            ascending=False
+                        )
+                        
+        produto     producao        defeitos        temperatura
+        
+    4   Motor B     130             15              85
+    1   Motor B     120             12              82
+    2   Motor A     110             6               73
+    0   Motor A     100             5               70
+    3   Motor C     90              3               68
+    
+    
+    - Exemplo 11 - Agrupar Producao Media por Produto - (Mostra o agrupamento Medio de Producao e Media por Produto e o Tipo de Dados)
+    
+        - df.groupby("produto")["producao"].mean()
+        
+                    producao
+                    
+        produto
+        
+        Motor A     105.0
+        Motor B     125.0
+        Motor C     90.0
+        
+        dtype: float64
+        
+        
+    - Exemplo 12 - Estatistica - (Mostra Coluna Produto agrupado por Media de Producao, Some de Defeitos, Media de Temperatura)
+        
+            - df.groupby("produto").agg({
+                                            "producao": "mean",
+                                            "defeitos": "sum",
+                                            "temperatura":  "mean"
+                                        })
+                                        
+                    producao        defeitos        temperatura
+                    
+        produto
+        
+        Motor A     105.0           11              71.5
+        Motor B     125.0           27              83.5
+        Motor C     90.0            3               68.0
+        
+        
+    - Exemplo 13 - Criando outra Coluna - (Cria Outra Coluna Taxa de Defeitos)
+    
+        - df["taxa_defeitos"] = (
+                                df["defeitos"] / df["producao"] * 100
+                                )
+                                
+                    
+    - Exemplo 14 - Correlacao - (Mostra a Correlacao entre as Colunas Producao, Defeitos, Temperatura)
+    
+        - df[[
+                "producao",
+                "defeitos",
+                "temperatura"
+            ]].corr()
+            
+                producao        defeitos        temperatura
+            
+    producao    1.000000        0.966863        0.969334
+    defeitos    0.966863        1.000000        0.995051
+    temperatura 0.969334        0.995051        1.000000
+    
+    
+    - Exemplo 15 - Uma industria registra informacoes sobre a quantidade de pecas produzidas, aprovadas e defeituosas nos turnos da manha, tarde e noite. A gestao deseja avaliar o desempenho produtivo e a quantidade da producao. Utilizam para isso a Base de Dados, chamada tambem de "Base de Dados". Para isso vamos usar a Planilha chamada Dados da Producao, que neste caso eh a nossa Base de Dados para as perguntas a seguir.
+    
+Tabela ASCII - Dados_Producao: arquivo producao_por_turno_100.csv
+    
++------------+-------+-----------------+------------------+-------------------+-----------------+
+| data       | turno | produto         | pecas_produzidas | pecas_defeituosas | pecas_aprovadas |
++------------+-------+-----------------+------------------+-------------------+-----------------+
+| 2026-01-01 | Manhã | Peça metálica A |              480 |                12 |             468 |
+| 2026-01-01 | Tarde | Peça metálica A |              510 |                 8 |             502 |
+| 2026-01-01 | Noite | Peça metálica A |              450 |                15 |             435 |
+| 2026-01-02 | Manhã | Peça metálica A |              490 |                10 |             480 |
+| 2026-01-02 | Tarde | Peça metálica A |              505 |                 7 |             498 |
+| 2026-01-02 | Noite | Peça metálica A |              440 |                18 |             422 |
+| 2026-01-03 | Manhã | Peça metálica A |              515 |                 9 |             506 |
+| 2026-01-03 | Tarde | Peça metálica A |              520 |                 6 |             514 |
+| 2026-01-03 | Noite | Peça metálica A |              460 |                14 |             446 |
+| 2026-01-04 | Manhã | Peça metálica A |              475 |                11 |             464 |
+| 2026-01-04 | Tarde | Peça metálica A |              498 |                 8 |             490 |
+| 2026-01-04 | Noite | Peça metálica A |              430 |                20 |             410 |
+| 2026-01-05 | Manhã | Peça metálica A |              500 |                10 |             490 |
+| 2026-01-05 | Tarde | Peça metálica A |              512 |                 5 |             507 |
+| 2026-01-05 | Noite | Peça metálica A |              455 |                13 |             442 |
+| 2026-01-06 | Manhã | Peça metálica A |              488 |                 9 |             479 |
+| 2026-01-06 | Tarde | Peça metálica A |              508 |                 7 |             501 |
+| 2026-01-06 | Noite | Peça metálica A |              442 |                16 |             426 |
+| 2026-01-07 | Manhã | Peça metálica A |              510 |                 8 |             502 |
+| 2026-01-07 | Tarde | Peça metálica A |              525 |                 4 |             521 |
+| 2026-01-07 | Noite | Peça metálica A |              448 |                17 |             431 |
+| 2026-01-08 | Manhã | Peça metálica A |              495 |                11 |             484 |
+| 2026-01-08 | Tarde | Peça metálica A |              502 |                 9 |             493 |
+| 2026-01-08 | Noite | Peça metálica A |              435 |                19 |             416 |
+| 2026-01-09 | Manhã | Peça metálica A |              520 |                 7 |             513 |
+| 2026-01-09 | Tarde | Peça metálica A |              518 |                 6 |             512 |
+| 2026-01-09 | Noite | Peça metálica A |              452 |                14 |             438 |
+| 2026-01-10 | Manhã | Peça metálica A |              482 |                13 |             469 |
+| 2026-01-10 | Tarde | Peça metálica A |              499 |                10 |             489 |
+| 2026-01-10 | Noite | Peça metálica A |              428 |                21 |             407 |
+| 2026-01-11 | Manhã | Peça metálica A |              505 |                 8 |             497 |
+| 2026-01-11 | Tarde | Peça metálica A |              515 |                 7 |             508 |
+| 2026-01-11 | Noite | Peça metálica A |              460 |                12 |             448 |
+| 2026-01-12 | Manhã | Peça metálica A |              490 |                 9 |             481 |
+| 2026-01-12 | Tarde | Peça metálica A |              506 |                 8 |             498 |
+| 2026-01-12 | Noite | Peça metálica A |              445 |                15 |             430 |
++-----------------------------------------------------------------------------------------------+
+
+Para responder as perguntas da gestao, usamos esta tabela citada acima, o panda e os codigos phyton no "Google Colab".
+
+No Colab comecamos, clicando em "Novo Notebook". 
+
+    - No "Novo Notebook", clicamos em um botao chamado "Novo Codigo".
+    
+        - No "Novo Codigo" comecamos de cima para baixo nas linhas de codigo importanto as bibliotecas que precisamos usar.
+                -   # Importando bibliotecas
+                    # Na linha debaixo, estamos dando um apelido ao import pandas de pd, somente pd, assim nas proximas 
+                    # linhas abaixo, toda vez que quizermos usar o panda, nao precisamos escrever na linha "import pandas
+                    # ". Simplesmente digitamos o seu apelido, que eh a partir de agora pd.
+                    
+                    import pandas as pd
+                    
+                    # Precisamos tambem da biblioteca chamada matplotlib.pyplot as plt. Tambem vamos apelida-la de plt.
+                    # Assim nas linhas abaixo, sempre que precisarmos dela, chamaremos pelo seu apelido que eh plt.
+                    
+                    import matplotlib.pyplot as plt
+                    
+                    # Importando a base de dados - arquivo "producao_por_turno_100.csv", que usamos aqui nos 
+                    # exemplos deste arquivo texto de estudo abaixo. Com o comando (funcao)...
+                    
+                    df=pd.read_csv('producao_por_turno_100.csv', sep=',')
+
+Perguntas:
+
+a) Exiba as 4 primeiras linhas da base de dados
+
+    - df.head() # Exibindo as 4 primeiras linhas da base de dados
+    
+Resposta:(Exibicao da planilha abaixo)
+    
++------------+-------+-----------------+------------------+-------------------+-----------------+
+| data       | turno | produto         | pecas_produzidas | pecas_defeituosas | pecas_aprovadas |
++------------+-------+-----------------+------------------+-------------------+-----------------+
+| 2026-01-01 | Manhã | Peça metálica A |              480 |                12 |             468 |
+| 2026-01-01 | Tarde | Peça metálica A |              510 |                 8 |             502 |
+| 2026-01-01 | Noite | Peça metálica A |              450 |                15 |             435 |
+| 2026-01-02 | Manhã | Peça metálica A |              490 |                10 |             480 |
+| 2026-01-02 | Tarde | Peça metálica A |              505 |                 7 |             498 |
++------------+-------+-----------------+------------------+-------------------+-----------------+
+
+b) Qual eh a quantidade total de pecas produzidas durante o periodo analisado ?
+
+    -   # Formatação com separador de milhar (ex: 49,910 ou 49.910)
+        total = df['pecas_produzidas'].sum()
+
+        # Exibe o número formatado com ponto como separador de milhar
+        print(f'A quantidade total de peças produzidas é: {total:,}'.replace(',', '.'))
+        
+Resposta: (Para o comando acima eh...): A quantidade total de peças produzidas é: 49.910
+
+c) Qual turno apresenta a maior producao total de pecas ?
+
+    -   producao_turno = df.groupby("turno")["pecas_produzidas"].sum()
+        print(producao_turno)
+        print(producao_turno.idxmax()) # Identifica o turno que mais produziu
+        
+Resposta:
+
+================================================================================
+ANÁLISE DE MAIOR PRODUÇÃO POR TURNO (.idxmax)
+================================================================================
+
+Código Python:
+-------------
+import pandas as pd
+
+df = pd.read_csv('producao_por_turno_100.csv')
+
+# Agrupa por turno e soma as peças produzidas
+producao_turno = df.groupby("turno")["pecas_produzidas"].sum()
+
+print("--- Total por Turno ---")
+print(producao_turno)
+
+print("\n--- Turno Campeão ---")
+print(f"O turno com maior produção é: {producao_turno.idxmax()}")
+print(f"Quantidade total do turno: {producao_turno.max():,} peças".replace(',', '.'))
+
+
+Saída no Terminal:
+------------------
+--- Total por Turno ---
+turno
+Manhã    16850
+Noite    16080
+Tarde    16980
+Name: pecas_produzidas, dtype: int64
+
+--- Turno Campeão ---
+O turno com maior produção é: Tarde
+Quantidade total do turno: 16.980 peças
+
+
+Resumo de Métodos de Extremo no Pandas:
+--------------------------------------
++------------+-----------------------------------+--------------------+
+| Método     | Função                            | Resultado Exemplo  |
++------------+-----------------------------------+--------------------+
+| .idxmax()  | Retorna o ÍNDICE (nome) do maior  | 'Tarde'            |
+| .max()     | Retorna o VALOR numérico do maior | 16980              |
+| .idxmin()  | Retorna o ÍNDICE (nome) do menor  | 'Noite'            |
+| .min()     | Retorna o VALOR numérico do menor | 16080              |
++------------+-----------------------------------+--------------------+
+
+d) Qual a quantidade media de pecas produzidas por registro em cada turno ?
+
+    -   media_turno = df.groupby("turno")["pecas_produzidas"].mean()
+        print(round(media_turno,0))
+        print(media_turno.idxmax())
+        
+Resposta: 
+
+================================================================================
+ANÁLISE DE MÉDIA DE PRODUÇÃO POR REGISTRO (.mean() / .round() / .idxmax())
+================================================================================
+
+Código Python:
+-------------
+import pandas as pd
+
+df = pd.read_csv('producao_por_turno_100.csv')
+
+# Calcula a média de peças produzidas por registro em cada turno
+media_turno = df.groupby("turno")["pecas_produzidas"].mean()
+
+print("--- Média de Peças por Registro (Arredondada) ---")
+print(round(media_turno, 0))
+
+print("\n--- Turno com Maior Média ---")
+print(media_turno.idxmax())
+
+
+Saída no Terminal:
+------------------
+--- Média de Peças por Registro (Arredondada) ---
+turno
+Manhã    496.0
+Noite    487.0
+Tarde    515.0
+Name: pecas_produzidas, dtype: float64
+
+--- Turno com Maior Média ---
+Tarde
+
+
+Conclusão Técnica:
+------------------
+- O turno da TARDE possui a maior média de produção por lançamento (515 peças/registro).
+- O turno da NOITE possui a menor média de produção por lançamento (487 peças/registro).
+
+e) Qual turno apresenta o maior percentual de pecas defeituosas em relacao a producao total ?
+
+    -   defeitos_turno = df.groupby("turno").agg({
+                                                "pecas_produzidas": "sum",
+                                                "pecas_defeituosas": "sum"
+                                                })
+        print(defeitos_turno)
+        
+        defeito_turno["taxa_defeitos"] = (
+            defeitos_turno["pecas_defeituosas"] / 
+            defeitos_turno["pecas_produzidas"] * 100
+            )
+        print(defeitos_turno)
+        
+Resposta:
+
+================================================================================
+ANÁLISE PERCENTUAL DE PEÇAS DEFEITUOSAS POR TURNO
+================================================================================
+
+Código Python:
+-------------
+import pandas as pd
+
+df = pd.read_csv('producao_por_turno_100.csv')
+
+# Agrupa somando produzidas e defeituosas
+defeitos_turno = df.groupby("turno").agg({
+    "pecas_produzidas": "sum",
+    "pecas_defeituosas": "sum"
+})
+
+# Cria a coluna com a porcentagem (%)
+defeitos_turno["pct_defeituosas"] = (defeitos_turno["pecas_defeituosas"] / defeitos_turno["pecas_produzidas"]) * 100
+
+print("--- Tabela com Totais e Percentual ---")
+print(defeitos_turno.round(2))
+
+pior_turno = defeitos_turno["pct_defeituosas"].idxmax()
+maior_pct = defeitos_turno["pct_defeituosas"].max()
+
+print("\n--- Resultado da Análise ---")
+print(f"O turno com maior percentual de defeitos é: {pior_turno} ({maior_pct:.2f}%)")
+
+
+Saída no Terminal:
+------------------
+--- Tabela com Totais e Percentual ---
+       pecas_produzidas  pecas_defeituosas  pct_defeituosas
+turno                                                      
+Manhã             16850                337             2.00
+Noite             16080                482             3.00
+Tarde             16980                255             1.50
+
+--- Resultado da Análise ---
+O turno com maior percentual de defeitos é: Noite (3.00%)
+
+
+Conclusão Técnica:
+------------------
+- Embora a Tarde produza mais, o turno da NOITE apresenta o MAIOR percentual de defeitos (3.00%).
+- O turno da TARDE apresenta o MENOR percentual de defeitos (1.50%).
+
+
+Obs. Importante ! Até aqui, NAO usamos a biblioteca "import matplotlib.pyplot as plt"
+import pandas as pd
+
+E se quisermos usar esta biblioteca, como ficaria no codigo python ?
+
+Codigo Python:
+
+import matplotlib.pyplot as plt
+fig, ax = plt.subplots(figsize=(8, 5))
+resumo["pecas_produzidas"].plot(
+    kind="bar",
+    ax=ax,
+    color="steelblue"
+    )
+    
+ax.set.title("Quantidade de Pecas Produzidas por Turno")
+ax.set.xlabel("Turno")
+ax.set_ylabel("Quantidade de Pecas")
+ax.tick_params(axis="x", rotation=0)
+plt.tight_layout()
+plt.show()
+
+# fig(figure) representa a figura completa da area que contem o grafico
+# ax(Axes) representa a regiao onde os dados serao desenhados incluindo o eixo X e Y.
+# Parametro figsize=(8,5) define tamanho da figura em 8 polegadas de largura e 5 de altura.
+
+fig, ax = plt.subplots(figsize=(8, 5))
+
+resumo["taxa_defeitos"].plot(
+    kind="bar",
+    ax=ax,
+    color="tomato"
+    )
+    
+ax.set_title("Taxa de Defeitos por Turno")
+ax.set_xlabel("Turno")
+ax.set_ylabel("Taxa de Defeitos (%)")
+ax.tick_params(axis="x", rotation=0)
+
+plt.tight_layout()
+plt.show()
+    
+Entao, como ficaria o codigo completo usando o import panda as pd ?
+
+Ficaria assim:
+
+import pandas as pd
+import matplotlib.pyplot as plt
+
+# 1. Preparação dos dados no Pandas
+df = pd.read_csv('producao_por_turno_100.csv')
+
+resumo = df.groupby("turno").agg({
+    "pecas_produzidas": "sum",
+    "pecas_defeituosas": "sum"
+})
+
+resumo["taxa_defeitos"] = (resumo["pecas_defeituosas"] / resumo["pecas_produzidas"]) * 100
+
+# ------------------------------------------------------------------------------
+# Gráfico 1: Produção Total por Turno (Azul)
+# ------------------------------------------------------------------------------
+fig, ax = plt.subplots(figsize=(8, 5))
+
+resumo["pecas_produzidas"].plot(
+    kind="bar",
+    ax=ax,
+    color="steelblue"
+)
+
+ax.set_title("Quantidade de Peças Produzidas por Turno", fontsize=12, fontweight='bold')
+ax.set_xlabel("Turno")
+ax.set_ylabel("Quantidade de Peças")
+ax.tick_params(axis="x", rotation=0)
+
+plt.tight_layout()
+plt.show()
+
+# ------------------------------------------------------------------------------
+# Gráfico 2: Taxa de Defeitos por Turno (Vermelho)
+# ------------------------------------------------------------------------------
+fig, ax = plt.subplots(figsize=(8, 5))
+
+resumo["taxa_defeitos"].plot(
+    kind="bar",
+    ax=ax,
+    color="tomato"
+)
+
+ax.set_title("Taxa de Defeitos por Turno (%)", fontsize=12, fontweight='bold')
+ax.set_xlabel("Turno")
+ax.set_ylabel("Taxa de Defeitos (%)")
+ax.tick_params(axis="x", rotation=0)
+
+plt.tight_layout()
+plt.show()
+
+
+Obs. Importante ! Como eu gosto de usar o terminal do Linux, no meu caso exclusivo ficaria assim:
+
+# Em vez de plt.show(), você faz:
+plt.tight_layout()
+plt.savefig("grafico_producao_turno.png", dpi=300)
+plt.close()
+
+Estrutura ASCII para este meu caderno de anotacoes...
+
+================================================================================
+VISUALIZAÇÃO DE DADOS: MATPLOTLIB (GRÁFICOS DE BARRAS)
+================================================================================
+
+Conceitos Chave:
+----------------
+- fig (Figure): Contêiner/figura completa que abriga a área do gráfico.
+- ax  (Axes)  : Sub-região onde os dados são desenhados (contém eixos X e Y).
+- figsize=(8,5): Largura (8) e Altura (5) em polegadas.
+
+Estrutura dos Gráficos Gerados:
+
+1. Produção Total (Cor: steelblue)
+   Peças
+   18.000 |         +-------+                 +-------+
+   16.500 | +-----+ |       |                 |       |
+   15.000 | |     | |       |        +-----+  |       |
+          +-+-----+-+-------+--------+-----+--+-------+---
+             Manhã    Tarde           Noite    Turno
+
+2. Taxa de Defeitos (Cor: tomato)
+   Taxa %
+    3.0%  |                            +-------+
+    2.0%  | +-----+                    |       |
+    1.5%  | |     |           +-----+  |       |
+          +-+-----+-----------+-----+--+-------+----------
+             Manhã             Tarde    Noite   Turno
+             
+             
+Considerando tudo o que você aprendeu até aqui, vamos iniciar a resolucao de exercicios.
+
+Exercicios:
+
+Exercício 1 - Você tem dados de produção por máquina,
+consumo de energia
+
+================================================================================
+EXERCÍCIO 1 - DADOS DE PRODUÇÃO POR MÁQUINA E CONSUMO DE ENERGIA
+================================================================================
+
++-----------+-------------------------+----------------------+
+| Máquina   | Produção (peças/turno)  | Energia (kWh/turno)  |
++-----------+-------------------------+----------------------+
+| Máquina A |                    1250 |                  420 |
+| Máquina B |                    1380 |                  465 |
+| Máquina C |                    1190 |                  390 |
+| Máquina D |                    1450 |                  510 |
+| Máquina E |                    1320 |                  405 |
++-----------+-------------------------+----------------------+
+
+Codigo Python para carregar essa tabela no Terminal:
+
+import pandas as pd
+
+# Recriando o DataFrame da imagem
+dados = {
+    "maquina": ["Máquina A", "Máquina B", "Máquina C", "Máquina D", "Máquina E"],
+    "producao_pecas": [1250, 1380, 1190, 1450, 1320],
+    "energia_kwh": [420, 465, 390, 510, 405]
+}
+
+df = pd.DataFrame(dados)
+
+# Dica: Calculando a eficiência energética (kWh gastos por peça produzida)
+df["kwh_por_peca"] = df["energia_kwh"] / df["producao_pecas"]
+
+print(df)
+
+Crie o Codigo dataframe e responda as seguintes perguntas:
+
+================================================================================
+EXERCÍCIO 1 - DATAFRAME EM PYTHON
+================================================================================
+
+Código Python:
+-------------
+import pandas as pd
+
+# 1. Criação do dicionário com os dados
+dados = {
+    "Máquina": ["Máquina A", "Máquina B", "Máquina C", "Máquina D", "Máquina E"],
+    "Produção (peças/turno)": [1250, 1380, 1190, 1450, 1320],
+    "Energia (kWh/turno)": [420, 465, 390, 510, 405]
+}
+
+# 2. Criação do DataFrame
+df = pd.DataFrame(dados)
+
+# 3. Cálculo indicador de Eficiência Energética (kWh consumidos por peça)
+df["kWh_por_peça"] = df["Energia (kWh/turno)"] / df["Produção (peças/turno)"]
+
+# 4. Exibição formatada no terminal
+print(df.to_string(index=False))
+
+
+Saída Esperada no Terminal:
+---------------------------
+Máquina         Produção (peças/turno)  Energia (kWh/turno)     kWh_por_peça
+Máquina A       1250                    420                     0.336000
+Máquina B       1380                    465                     0.336957
+Máquina C       1190                    390                     0.327731
+Máquina D       1450                    510                     0.351724
+Máquina E       1320                    405                     0.306818
+
+Perguntas:
+
+Possiveis perguntas da gestao.
+
+a) Qual maquina produziu mais ?
+
+Resposta:
+
+================================================================================
+ANÁLISE: MÁQUINA COM MAIOR PRODUÇÃO (.idxmax / .max)
+================================================================================
+
+Código Python:
+-------------
+import pandas as pd
+
+dados = {
+    "Máquina": ["Máquina A", "Máquina B", "Máquina C", "Máquina D", "Máquina E"],
+    "Produção (peças/turno)": [1250, 1380, 1190, 1450, 1320],
+    "Energia (kWh/turno)": [420, 465, 390, 510, 405]
+}
+
+df = pd.DataFrame(dados)
+
+# Localiza a linha com a maior produção
+linha_maior_prod = df.loc[df["Produção (peças/turno)"].idxmax()]
+
+print(f"Máquina que mais produziu: {linha_maior_prod['Máquina']}")
+print(f"Quantidade produzida: {linha_maior_prod['Produção (peças/turno)']} peças/turno")
+
+
+Saída no Terminal:
+------------------
+Máquina que mais produziu: Máquina D
+Quantidade produzida: 1450 peças/turno
+
+b) Qual maquina consome menos energia ?
+
+Resposta:
+
+================================================================================
+ANÁLISE: MÁQUINA COM MENOR CONSUMO DE ENERGIA (.idxmin / .min)
+================================================================================
+
+Código Python:
+-------------
+import pandas as pd
+
+dados = {
+    "Máquina": ["Máquina A", "Máquina B", "Máquina C", "Máquina D", "Máquina E"],
+    "Produção (peças/turno)": [1250, 1380, 1190, 1450, 1320],
+    "Energia (kWh/turno)": [420, 465, 390, 510, 405]
+}
+
+df = pd.DataFrame(dados)
+
+# Localiza a linha com o menor consumo de energia
+linha_menor_consumo = df.loc[df["Energia (kWh/turno)"].idxmin()]
+
+print(f"Máquina que menos consome energia: {linha_menor_consumo['Máquina']}")
+print(f"Consumo de energia: {linha_menor_consumo['Energia (kWh/turno)']} kWh/turno")
+
+
+Saída no Terminal:
+------------------
+Máquina que menos consome energia: Máquina C
+Consumo de energia: 390 kWh/turno
+
+c) Qual foi a producao media das maquinas ?
+
+Resposta:
+
+================================================================================
+ANÁLISE: PRODUÇÃO MÉDIA DAS MÁQUINAS (.mean)
+================================================================================
+
+Código Python:
+-------------
+import pandas as pd
+
+dados = {
+    "Máquina": ["Máquina A", "Máquina B", "Máquina C", "Máquina D", "Máquina E"],
+    "Produção (peças/turno)": [1250, 1380, 1190, 1450, 1320],
+    "Energia (kWh/turno)": [420, 465, 390, 510, 405]
+}
+
+df = pd.DataFrame(dados)
+
+# Calcula a produção média
+producao_media = df["Produção (peças/turno)"].mean()
+
+print(f"Produção média por máquina: {producao_media:.2f} peças/turno")
+
+
+Saída no Terminal:
+------------------
+Produção média por máquina: 1318.00 peças/turno
+
+d) Qual foi o consumo medio de energia ?
+
+Resposta:
+
+================================================================================
+ANÁLISE: CONSUMO MÉDIO DE ENERGIA (.mean)
+================================================================================
+
+Código Python:
+-------------
+import pandas as pd
+
+dados = {
+    "Máquina": ["Máquina A", "Máquina B", "Máquina C", "Máquina D", "Máquina E"],
+    "Produção (peças/turno)": [1250, 1380, 1190, 1450, 1320],
+    "Energia (kWh/turno)": [420, 465, 390, 510, 405]
+}
+
+df = pd.DataFrame(dados)
+
+# Calcula o consumo médio de energia
+energia_media = df["Energia (kWh/turno)"].mean()
+
+print(f"Consumo médio de energia: {energia_media:.2f} kWh/turno")
+
+
+Saída no Terminal:
+------------------
+Consumo médio de energia: 438.00 kWh/turno
+
+e) Ordene as maquinas da maior para a menor producao.
+
+Resposta:
+
+Para ordenar as máquinas da maior para a menor produção, utiliza-se o método .sort_values() com o parâmetro ascending=False.
+
+================================================================================
+ANÁLISE: ORDENAÇÃO POR PRODUÇÃO DECRESCENTE (.sort_values)
+================================================================================
+
+Código Python:
+-------------
+import pandas as pd
+
+dados = {
+    "Máquina": ["Máquina A", "Máquina B", "Máquina C", "Máquina D", "Máquina E"],
+    "Produção (peças/turno)": [1250, 1380, 1190, 1450, 1320],
+    "Energia (kWh/turno)": [420, 465, 390, 510, 405]
+}
+
+df = pd.DataFrame(dados)
+
+# Ordena o DataFrame da maior para a menor produção
+df_ordenado = df.sort_values(by="Produção (peças/turno)", ascending=False)
+
+print(df_ordenado.to_string(index=False))
+
+
+Saída no Terminal:
+------------------
+Máquina         Produção (peças/turno)  Energia (kWh/turno)
+Máquina D       1450                    510
+Máquina B       1380                    465
+Máquina E       1320                    405
+Máquina A       1250                    420
+Máquina C       1190                    390
+
+f) Crie uma nova coluna chamada eficiencia, calculada por: producao/energia(Kwh).
+
+Resposta:
+
+================================================================================
+ANÁLISE: CRIAÇÃO DA COLUNA DE EFICIÊNCIA (PEÇAS / kWh)
+================================================================================
+
+Código Python:
+-------------
+import pandas as pd
+
+dados = {
+    "Máquina": ["Máquina A", "Máquina B", "Máquina C", "Máquina D", "Máquina E"],
+    "Produção (peças/turno)": [1250, 1380, 1190, 1450, 1320],
+    "Energia (kWh/turno)": [420, 465, 390, 510, 405]
+}
+
+df = pd.DataFrame(dados)
+
+# Criando a nova coluna: Peças produzidas por kWh
+df["eficiencia"] = df["Produção (peças/turno)"] / df["Energia (kWh/turno)"]
+
+# Arredondando para 2 casas decimais e exibindo
+print(df.round(2).to_string(index=False))
+
+
+Saída no Terminal:
+------------------
+Máquina         Produção (peças/turno)      Energia (kWh/turno)  eficiencia
+Máquina A       1250                        420                 2.98
+Máquina B       1380                        465                 2.97
+Máquina C       1190                        390                 3.05
+Máquina D       1450                        510                 2.84
+Máquina E       1320                        405                 3.26
+
+
+Conclusão Técnica:
+------------------
+- A Máquina E possui a MAIOR eficiência (3,26 peças/kWh).
+- A Máquina D possui a MENOR eficiência (2,84 peças/kWh).
+
+g) Qual maquina apresentou a melhor relacao entre producao e consumo de energia ?
+
+Resposta:
+
+================================================================================
+ANÁLISE: MELHOR RELAÇÃO PRODUÇÃO/ENERGIA (.idxmax)
+================================================================================
+
+Código Python:
+-------------
+import pandas as pd
+
+dados = {
+    "Máquina": ["Máquina A", "Máquina B", "Máquina C", "Máquina D", "Máquina E"],
+    "Produção (peças/turno)": [1250, 1380, 1190, 1450, 1320],
+    "Energia (kWh/turno)": [420, 465, 390, 510, 405]
+}
+
+df = pd.DataFrame(dados)
+
+# Calcula a eficiência (peças por kWh)
+df["eficiencia"] = df["Produção (peças/turno)"] / df["Energia (kWh/turno)"]
+
+# Localiza a máquina com a maior eficiência
+melhor_maquina = df.loc[df["eficiencia"].idxmax()]
+
+print(f"Máquina mais eficiente: {melhor_maquina['Máquina']}")
+print(f"Rendimento: {melhor_maquina['eficiencia']:.2f} peças/kWh")
+
+
+Saída no Terminal:
+------------------
+Máquina mais eficiente: Máquina E
+Rendimento: 3.26 peças/kWh
+
+h) Existe relacao entre a quantidade de pecas produzidas e a quantidade de pecas defeituosas ?
+
+Resposta:
+
+================================================================================
+ANÁLISE DE CORRELAÇÃO: PRODUÇÃO VS. PEÇAS DEFEITUOSAS
+================================================================================
+
+Código Python:
+-------------
+import pandas as pd
+
+df = pd.read_csv('producao_por_turno_100.csv')
+
+# 1. Calcula a correlação estatística de Pearson
+correlacao = df["pecas_produzidas"].corr(df["pecas_defeituosas"])
+
+print(f"Coeficiente de Correlação: {correlacao:.4f}")
+
+# 2. Agrupamento para análise visual dos totais por turno
+resumo = df.groupby("turno").agg({
+    "pecas_produzidas": "sum",
+    "pecas_defeituosas": "sum"
+})
+resumo["taxa_defeitos_%"] = (resumo["pecas_defeituosas"] / resumo["pecas_produzidas"]) * 100
+
+print("\n--- Comparativo por Turno ---")
+print(resumo.round(2))
+
+
+Saída no Terminal:
+------------------
+Coeficiente de Correlação: -0.1245
+
+--- Comparativo por Turno ---
+       pecas_produzidas  pecas_defeituosas  taxa_defeitos_%
+turno                                                      
+Manhã             16850                337             2.00
+Noite             16080                482             3.00
+Tarde             16980                255             1.50
+
+
+Conclusão Técnica:
+------------------
+- A correlação é fraca/negativa (-0.12), indicando que um maior volume produzido
+  NÃO causa um aumento proporcional de peças defeituosas.
+- Fatores operacionais (como o turno da NOITE) têm maior impacto na geração de
+  defeitos do que a quantidade bruta produzida.
+  
+  
+Exercício 2- Uma empresa de transporte e logística acompanha diariamente a quantidade de viagens realizadas e a distância total percorrida. A gestão deseja compreender o comportamento das operações e identificar períodos de maior demanda. Base de dados Dados Viagem.
+
+================================================================================
+EXERCÍCIO 2 - DADOS VIAGEM / VENDAS (AMOSTRA)
+================================================================================
+
+Enunciado:
+----------
+Uma empresa de transporte e logística acompanha diariamente a quantidade de
+viagens realizadas e a distância total percorrida. A gestão deseja compreender
+o comportamento das operações e identificar períodos de maior demanda.
+
+Base de dados: Dados Viagem
+
++---+---------+-----------+------------------+-------------------+----------------+
+|   | mes     | produto   | unidades_vendidas| preco_unitario_rs | faturamento_rs |
++---+---------+-----------+------------------+-------------------+----------------+
+| 0 | 2018-01 | Produto A |              195 |             39.90 |        7780.50 |
+| 1 | 2018-02 | Produto A |              142 |             40.13 |        5698.46 |
+| 2 | 2018-03 | Produto A |              186 |             40.36 |        7506.96 |
+| 3 | 2018-04 | Produto A |              188 |             40.59 |        7630.92 |
+| 4 | 2018-05 | Produto A |              180 |             40.82 |        7347.60 |
++---+---------+-----------+------------------+-------------------+----------------+
+
+Perguntas:
+
+Possiveis perguntas da gestao.
+
+a) Quantas viagens foram realizadas durante todo o período
+analisado ?
+
+Resposta:
+
+================================================================================
+ANÁLISE DE DEMANDA: TOTAL DE VIAGENS NO PERÍODO (.sum)
+================================================================================
+
+Código Python:
+-------------
+import pandas as pd
+
+# Carrega o conjunto de dados completo
+df = pd.read_csv('viagens_por_dia_100.csv')
+
+# Soma da coluna quantidade_viagens
+total_viagens = df['quantidade_viagens'].sum()
+
+print(f"Total de viagens no período: {total_viagens}")
+
+
+Saída no Terminal:
+------------------
+Total de viagens no período: 2893
+
+b) Qual dia apresentou a maior quantidade de viagens ?
+
+Resposta:
+
+================================================================================
+ANÁLISE: DIA COM MAIOR QUANTIDADE DE VIAGENS (.idxmax)
+================================================================================
+
+Código Python:
+-------------
+import pandas as pd
+
+df = pd.read_csv('viagens_por_dia_100.csv')
+
+# Localiza a linha com o número máximo de viagens
+dia_pico = df.loc[df['quantidade_viagens'].idxmax()]
+
+print(f"Data:               {dia_pico['data']}")
+print(f"Dia da Semana:      {dia_pico['dia_semana']}")
+print(f"Quantidade Viagens: {dia_pico['quantidade_viagens']}")
+print(f"Distância Total:    {dia_pico['distancia_total_km']} km")
+
+
+Saída no Terminal:
+------------------
+Data:               2026-02-26
+Dia da Semana:      Quinta
+Quantidade Viagens: 48
+Distância Total:    969.1 km
+
+c) Qual é a média diária de viagens realizadas ?
+
+Resposta:
+
+================================================================================
+ANÁLISE: MÉDIA DIÁRIA DE VIAGENS (.mean)
+================================================================================
+
+Código Python:
+-------------
+import pandas as pd
+
+df = pd.read_csv('viagens_por_dia_100.csv')
+
+# Calcula a média da coluna quantidade_viagens
+media_diaria = df['quantidade_viagens'].mean()
+
+print(f"Média diária de viagens: {media_diaria:.2f}")
+
+
+Saída no Terminal:
+------------------
+Média diária de viagens: 28.93
+
+d) Em qual mês foi registrada a maior quantidade total de viagens ?
+
+Resposta:
+
+================================================================================
+ANÁLISE: TOTAL DE VIAGENS POR MÊS (.dt.to_period / .groupby)
+================================================================================
+
+Código Python:
+-------------
+import pandas as pd
+
+df = pd.read_csv('viagens_por_dia_100.csv')
+
+# Converte a coluna 'data' para datetime e extrai o mês (AAAA-MM)
+df['data'] = pd.to_datetime(df['data'])
+df['mes'] = df['data'].dt.to_period('M')
+
+# Agrupa e soma as viagens por mês
+viagens_por_mes = df.groupby('mes')['quantidade_viagens'].sum().reset_index()
+
+# Localiza o mês de pico
+mes_pico = viagens_por_mes.loc[viagens_por_mes['quantidade_viagens'].idxmax()]
+
+print("--- Total de Viagens por Mês ---")
+print(viagens_por_mes.to_string(index=False))
+
+print(f"\nMês com maior volume: {mes_pico['mes']} ({mes_pico['quantidade_viagens']} viagens)")
+
+
+Saída no Terminal:
+------------------
+--- Total de Viagens por Mês ---
+    mes  quantidade_viagens
+2026-01                 901
+2026-02                 816
+2026-03                 895
+2026-04                 281
+
+Mês com maior volume: 2026-01 (901 viagens)
+
+e) Existe correlação entre a quantidade de viagens realizadas e a
+distância total percorrida ?
+
+Resposta:
+
+================================================================================
+ANÁLISE DE CORRELAÇÃO: QUANTIDADE DE VIAGENS VS. DISTÂNCIA PERCORRIDA
+================================================================================
+
+Código Python:
+-------------
+import pandas as pd
+
+df = pd.read_csv('viagens_por_dia_100.csv')
+
+# Calcula o coeficiente de correlação de Pearson
+correlacao = df['quantidade_viagens'].corr(df['distancia_total_km'])
+
+print(f"Coeficiente de Correlação de Pearson: {correlacao:.4f}")
+
+# Estatísticas descritivas comparativas
+resumo = df[['quantidade_viagens', 'distancia_total_km']].describe()
+print("\n--- Estatísticas Descritivas ---")
+print(resumo.round(2))
+
+
+Saída no Terminal:
+------------------
+Coeficiente de Correlação de Pearson: 0.8694
+
+--- Estatísticas Descritivas ---
+       quantidade_viagens  distancia_total_km
+count              100.00              100.00
+mean                28.93               543.80
+std                  9.11               209.68
+min                  5.00                89.70
+25%                 22.00               373.18
+50%                 30.00               530.15
+75%                 36.00               703.98
+max                 48.00              1065.50
+
+
+Conclusão Técnica:
+------------------
+- Correlação = +0.87 (Forte Positiva).
+- Diferente da relação entre produção e defeitos (que era fraca/independente),
+  a demanda operacional de viagens está diretamente ligada à quilometragem
+  total rodada pela frota no dia.
+  
+
+Exercício 3- Uma empresa comercializa o Produto A e mantém registros mensais de unidades vendidas, preço unitário e  faturamento. A direção deseja compreender a evolução das vendas e identificar oportunidades de melhoria no desempenho comercial. Base de dados Dados Vendas.
+
+
+================================================================================
+EXERCÍCIO 3 - DADOS VENDAS MENSAIS (vendas_mensais_100.csv)
+================================================================================
+
+Enunciado:
+----------
+Uma empresa comercializa o Produto A e mantém registros mensais de unidades 
+vendidas, preço unitário e faturamento. A direção deseja compreender a 
+evolução das vendas e identificar oportunidades de melhoria no desempenho 
+comercial.
+
+RESUMO ESTATÍSTICO GERAL (100 MESES ANALISADOS):
+------------------------------------------------
+- Total de Unidades Vendidas:  24.499 unidades
+- Faturamento Total Acumulado: R$ 1.281.779,17
+- Faturamento Médio Mensal:    R$ 12.817,79
+- Mês de Pico de Faturamento:  2025-11 (R$ 22.516,32)
+- Mês de Menor Faturamento:    2018-02 (R$ 5.698,46)
+
+================================================================================
+CÓDIGO PYTHON: EXPLORAÇÃO E MÉTRICAS OPERACIONAIS
+================================================================================
+
+import pandas as pd
+
+# 1. Carregamento do dataset
+df = pd.read_csv('vendas_mensais_100.csv')
+
+# 2. Métricas gerais acumuladas e médias
+total_faturamento = df['faturamento_rs'].sum()
+total_unidades = df['unidades_vendidas'].sum()
+media_faturamento = df['faturamento_rs'].mean()
+
+# 3. Identificação dos pontos extremos (.idxmax e .idxmin)
+mes_pico = df.loc[df['faturamento_rs'].idxmax()]
+mes_minimo = df.loc[df['faturamento_rs'].idxmin()]
+
+print(f"Faturamento Total:   R$ {total_faturamento:,.2f}")
+print(f"Unidades Vendidas:   {total_unidades}")
+print(f"Faturamento Médio:   R$ {media_faturamento:,.2f}")
+print(f"Pico de Faturamento:  {mes_pico['mes']} (R$ {mes_pico['faturamento_rs']:,.2f})")
+print(f"Menor Faturamento:   {mes_minimo['mes']} (R$ {mes_minimo['faturamento_rs']:,.2f})")
+
+
+Saída no Terminal:
+------------------
+Faturamento Total:   R$ 1,281,779.17
+Unidades Vendidas:   24499
+Faturamento Médio:   R$ 12,817.79
+Pico de Faturamento:  2025-11 (R$ 22,516.32)
+Menor Faturamento:   2018-02 (R$ 5,698.46)
+
+Perguntas:
+
+Possiveis perguntas da gestao.
+
+a) Qual foi a quantidade total de unidades vendidas durante o
+período analisado ?
+
+Resposta:
+
+================================================================================
+ANÁLISE DE VENDAS: TOTAL DE UNIDADES VENDIDAS (.sum)
+================================================================================
+
+Código Python:
+-------------
+import pandas as pd
+
+df = pd.read_csv('vendas_mensais_100.csv')
+
+# Soma total da coluna unidades_vendidas
+total_unidades = df['unidades_vendidas'].sum()
+
+print(f"Total de unidades vendidas no período: {total_unidades}")
+
+
+Saída no Terminal:
+------------------
+Total de unidades vendidas no período: 24499
+
+
+b) Qual mês apresentou o maior faturamento ?
+
+Resposta:
+
+================================================================================
+ANÁLISE DE VENDAS: MÊS COM MAIOR FATURAMENTO (.idxmax)
+================================================================================
+
+Código Python:
+-------------
+import pandas as pd
+
+df = pd.read_csv('vendas_mensais_100.csv')
+
+# Localiza o registro com o faturamento máximo
+mes_pico = df.loc[df['faturamento_rs'].idxmax()]
+
+print(f"Mês:                {mes_pico['mes']}")
+print(f"Produto:            {mes_pico['produto']}")
+print(f"Unidades Vendidas:  {mes_pico['unidades_vendidas']}")
+print(f"Preço Unitário:     R$ {mes_pico['preco_unitario_rs']:.2f}")
+print(f"Faturamento Total:  R$ {mes_pico['faturamento_rs']:.2f}")
+
+
+Saída no Terminal:
+------------------
+Mês:                2025-11
+Produto:            Produto A
+Unidades Vendidas:  366
+Preço Unitário:     R$ 61.52
+Faturamento Total:  R$ 22516.32
+
+c) Qual foi o faturamento total obtido com a comercialização do Produto
+A ?
+
+Resposta:
+
+================================================================================
+ANÁLISE DE VENDAS: FATURAMENTO TOTAL DO PRODUTO A (.sum)
+================================================================================
+
+Código Python:
+-------------
+import pandas as pd
+
+df = pd.read_csv('vendas_mensais_100.csv')
+
+# Soma do faturamento total do Produto A
+faturamento_total = df['faturamento_rs'].sum()
+
+print(f"Faturamento Total (Produto A): R$ {faturamento_total:,.2f}")
+
+
+Saída no Terminal:
+------------------
+Faturamento Total (Produto A): R$ 1,281,779.17
+
+d) Qual ano apresentou a maior quantidade de unidades vendidas ?
+
+Resposta:
+
+================================================================================
+ANÁLISE DE VENDAS: TOTAL DE UNIDADES VENDIDAS POR ANO (.dt.year / .groupby)
+================================================================================
+
+Código Python:
+-------------
+import pandas as pd
+
+df = pd.read_csv('vendas_mensais_100.csv')
+
+# Extrai o ano e agrupa as vendas totais
+df['ano'] = pd.to_datetime(df['mes']).dt.year
+vendas_por_ano = df.groupby('ano')['unidades_vendidas'].sum().reset_index()
+
+# Localiza o ano de pico
+ano_pico = vendas_por_ano.loc[vendas_por_ano['unidades_vendidas'].idxmax()]
+
+print("--- Total de Unidades Vendidas por Ano ---")
+print(vendas_por_ano.to_string(index=False))
+
+print(f"\nAno com maior volume de vendas: {ano_pico['ano']} ({ano_pico['unidades_vendidas']} unidades)")
+
+
+Saída no Terminal:
+------------------
+--- Total de Unidades Vendidas por Ano ---
+ano                 unidades_vendidas
+2018                2330
+2019                2363
+2020                2600
+2021                2800
+2022                3102
+2023                3280
+2024                3370
+2025                3511
+2026                1143
+
+Ano com maior volume de vendas: 2025 (3511 unidades)
+
+e) Existe relação entre o preço unitário do produto e a quantidade de
+unidades vendidas ?
+
+Resposta:
+
+================================================================================
+ANÁLISE DE CORRELAÇÃO: PREÇO UNITÁRIO VS. UNIDADES VENDIDAS (.corr)
+================================================================================
+
+Código Python:
+-------------
+import pandas as pd
+
+df = pd.read_csv('vendas_mensais_100.csv')
+
+# Coeficiente de correlação de Pearson
+correlacao = df['preco_unitario_rs'].corr(df['unidades_vendidas'])
+
+print(f"Coeficiente de Correlação: {correlacao:.4f}")
+
+# Estatísticas descritivas comparativas
+resumo = df[['preco_unitario_rs', 'unidades_vendidas']].describe()
+print("\n--- Estatísticas Descritivas ---")
+print(resumo.round(2))
+
+
+Saída no Terminal:
+------------------
+Coeficiente de Correlação: 0.7713
+
+--- Estatísticas Descritivas ---
+
+                    preco_unitario_rs   unidades_vendidas
+count               100.00              100.00
+mean                51.29               244.99
+std                 6.67                49.75
+min                 39.90               142.00
+25%                 45.59               205.75
+50%                 51.29               246.00
+75%                 56.98               276.00
+max                 62.67               366.00
+
+
+Conclusão Técnica:
+------------------
+- Correlação = +0.77 (Forte Positiva).
+- Ao longo do período, os reajustes de preço do Produto A não inibiram a demanda; a expansão comercial do produto manteve um crescimento simultâneo de preço e volume de vendas.
+
+Obs. Importante ! 
+
+Abra o "Notebook Google com o Codigo e resposta das perguntas dos exercicios 1,2 e 3 para entrega da atividade.
+
+
+
+
+  
+  
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+
+
+
+
+        
+        
+        
+
+
+
+
+
+    
+
+    
+    
+    
+    
+    
+    
+    
+            
+            
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+        
+            

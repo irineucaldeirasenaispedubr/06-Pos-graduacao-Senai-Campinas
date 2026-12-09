@@ -1,0 +1,7 @@
+'27 - Dicionários (Dictionary) - Ex 2: Alterando e adicionando elementos.txt'
+
+# Alterando elementos do dicionário e adicionando informações
+produto["preco"] = 3800.00
+produto["categoria"] = "Informática"
+
+print(produto)

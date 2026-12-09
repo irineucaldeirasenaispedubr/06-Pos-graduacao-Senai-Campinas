@@ -1,0 +1,38 @@
+'01 - Apresentacao e Perfil do Professor.txt'
+
+01. Apresentacao e Perfil do Professor.
+
+	- Doutorando e Mestre em Engenharia Eletrica (FEEC / Unicamp)
+	- Engenheiro Eletricista (UniMetrocamp Wyden)
+	- Tecnico em Mecatronica (SENAI Roberto Mange)
+	- Areas de atuacao:
+		* Projetos eletronicos, Hardware e Firmware
+		* Desenvolvimento de aplicativos (C++, C#, Python, Mobile)
+		* Analise de Dados
+		* Pesquisa com IA multimodal, Machine Learning, Logica Fuzzy
+
+Obs. Importantes:
+
+	- IA multimodal --> A IA multimodal eh uma inteligencia artificial capaz de processar, conectar e gerar informacoes combinando diferentes tipos de dados - como texto, imagens, audio, video e codigo - de forma simultanea. (Fonte: IBM). Enquanto as IAs tradicionais (unimodais) lidavam com apenas um formato por vez (por exemplo, um robo de texto ou um gerador de imagens isolado), os modelos multimodais integram essas liguagens para interpretar o mundo de maneira semelhante aos seres humanos. (Fonte: Rocketseat).
+
+	- Logica Fuzzy --> Eh um tipo de logica multivalorada em que os valores de verdade de uma variavel podem ser qualquer numero real entre 0 (falso) e 1 (verdadeiro), e nao apenas 0 ou 1 como na logica booleana tradicional. (Fonte: Wikipedia).
+		- Principais conceitos:
+			* Verdade parcial: Permite modelar conceitos subjetivos e graduais do pensamento humano, como "Alto", "Baixo", "Quente" ou "Frio", onde algo nao eh apenas preto no branco, mas possui um grau de pertinencia. (Fonte: PUC-Rio).
+
+			*  Teoria dos conjuntos Fuzzy: Proposta por Lotfi Zadeh na decada de 1960, um elemento pode pertencer parcialmente a um conjunto (por exemplo, com grau de pertinencia de 0,7 em vez de 1) (Fonte: You Tube - Jose Ricardo).
+
+			* Variaveis Linguisticas: Traduzem termos do dia a dia (como "velocidade rapida" ou "pouco sal") em funcoes matematicas manipuladas por computadores. (Fonte: You Tube - Bruno LG Costa).
+
+		- Onde eh aplicada ?
+			* Controle de Automacao: Eletrodomesticos inteligentes (como maquinas de lavar que ajustam o ciclo pelo nivel de sujeira), freios ABS e controle de temperatura.
+
+			* Inteligencia Artificial e Decisao: Sistemas especialistas que lidam com informacoes incompletas ou ambiguas.
+
+			* Area Juridica e Previdenciaria: Utilizada em alguns contextos, como o metodo fuzzy na avaliacao do grau de deficiencia para beneficios.
+
+
+
+	- Projetos Desenvolvidos Destacados:
+                * Escola 4.0 / BitDogLabIA (Assitente de programacao co IA alinhado a BNCC)
+                * Monitoramento de pessoas e telemetria por GPS (embarque de passageiros)
+                * Dashboards com Plotly (Analise de vendas e deteccao de fraudes com cartao)

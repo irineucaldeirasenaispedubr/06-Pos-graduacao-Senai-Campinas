@@ -1,0 +1,5 @@
+'15 - Listas (List) - Exemplo 3: Modificando elementos da lista.txt'
+
+# Ex 3: Alterando elementos da lista
+vendas[0] = 180.00 # Altera o valor do primeiro elemento da lista para 180.00
+print(vendas) # Exibe a lista no terminal com o valor alterado do primeiro elemento

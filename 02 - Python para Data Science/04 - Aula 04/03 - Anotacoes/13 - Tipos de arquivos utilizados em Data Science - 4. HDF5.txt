@@ -1,0 +1,31 @@
+'12 - Tipos de arquivos utilizados em Data Science - 4. HDF5.txt'
+
+HDF5 - Hierarchical Data Format Version 5
+O HDF5 é um formato binário que permite armazenar grandes volumes de dados em uma estrutura hierárquica, semelhante à organização de pastas e arquivos de um sistema operacional.
+É muito utilizado em pesquisas científicas, engenharia, processamento de imagens, dados de sensores e armazenamento de matrizes multidimensionais.
+
+Exemplo de estrutura hierárquica (industria.h5):
+- Arquivo: industria.h5
+  - Grupo: Máquina M01 -> Datasets: Temperatura, Vibração, Corrente
+  - Grupo: Máquina M02 -> Datasets: Temperatura, Vibração, Corrente
+
+Instalação da biblioteca para ler arquivo HDF5:
+pip install pandas tables
+
+Criação de um arquivo vendas.h5:
+import pandas as pd # importa a biblioteca
+df = pd.read_csv("vendas.csv") # leitura do arquivo no formato csv
+df.to_hdf("vendas.h5", key="vendas", mode="w") # exportação para hdf
+
+Leitura do arquivo vendas.h5:
+import pandas as pd # importa a biblioteca
+df = pd.read_hdf("vendas.h5", key="vendas") # armazena em df o arquivo vendas.h5
+print(df) # exibe o df
+
+Características do arquivo do tipo HDF5:
+- Formato binário e hierárquico.
+- Permite armazenar múltiplos conjuntos de dados em um único arquivo.
+- Suporta dados multidimensionais.
+- Suporta compressão.
+- Permite acesso parcial aos dados.
+- Indicado para aplicações científicas e industriais.

@@ -1,0 +1,49 @@
+'05 - Sobre a Linguagem Python.txt'
+
+--- SOBRE A LINGUAGEM PYTHON ---
+
+
+
+- Linguagem gratuita de propósito geral (pode ser utilizada em diversas aplicações).
+
+- Open Source e fácil leitura/utilização.
+
+- Interpretada, funcional, tipada, imperativa e de script.
+
+- Requer menos código do que outras linguagens.
+
+- Muitas bibliotecas para uso imediato.
+
+- Multiplataforma.
+
+
+
+Aplicações da Linguagem Python:
+
+- Automatizar tarefas repetitivas (interagindo com o SO).
+
+- Web Scraping (varrer a internet, organizar e salvar informações).
+
+- Monitorar e minerar redes sociais via APIs.
+
+- Back-end Web (Django, FastAPI, Flask).
+
+- Manipular grandes conjuntos de textos, gráficos para BI e analytics.
+
+- Algorithms de Machine Learning, IA, redes neurais e Big Data.
+
+- Trading automatizado em bolsas de valores.
+
+- Pesquisa científica e computação numérica.
+
+- Programar microcontroladores e robôs.
+
+
+
+Frameworks Web Back-end:
+
+- Django: Framework completo, ORM integrado, admin automático. Ideal para sistemas robustos.
+
+- FastAPI: Alta performance, criação rápida de APIs modernas, documentação automática (Swagger/ReDoc).
+
+- Flask: Leve, flexível, fácil de aprender, ótimo para projetos pequenos e prototipagem.

@@ -1,0 +1,311 @@
+================================================================================
+Pós Graduação Data Science e Big Data na Indústria
+Disciplina: Python para Data Science - Aula 01
+Prof. Me Daniel Vieira
+UNISENAI - Inovação no Ensino Superior para a Indústria
+================================================================================
+
+--- CALENDÁRIO ---
+
+novembro/2026
+D  S  T  Q  Q  S  S
+1  2  3  4  5  6  7
+8  9  10 11 12 13 14
+15 16 17 18 19 20 21
+22 23 24 25 26 27 28
+29 30
+
+dezembro/2026
+D  S  T  Q  Q  S  S
+      1  2  3  4  5
+6  7  8  9  10 11 12
+13 14 15 16 17 18 19
+20 21 22 23 24 25 26
+27 28 29 30 31
+
+Feriados / Datas:
+- 02/nov -> Finados
+- 15/nov -> Proclamação da República
+- 20/nov -> Consciência Negra
+- 08/dez -> Feriado municipal
+
+Novembro e Dezembro - Linguagem Python para Data Science
+
+
+--- METODOLOGIA ---
+
+Horário das aulas: 09:30 às 16:30
+Almoço: 12:00 - 13:00
+Intervalo 1: 11:00 - 11:15
+Intervalo 2: 15:15 - 15:30
+Metodologia: Aulas expositivas, projetos, exercícios
+Nota mínima: 70
+
+
+--- OBJETIVO E EMENTA ---
+
+Objetivo:
+Desenvolver a competência para a utilização da Linguagem de programação Python em ambientes industriais.
+
+Ementa:
+1. A linguagem de programação Python
+2. Sintaxe básica, tipos de variáveis, operadores, desvio condicional, laços de repetição, números, strings, listas, tuplas, dicionário, data e hora, funções e arquivos.
+3. Leitura e Gravação de dados (CSV, Flat Files, Excel, JSON)
+4. Geração de gráficos (pizza, barra, caixa, histograma, linha, dispersão etc.)
+5. Criação de interface gráfica com Streamlit
+
+
+--- REFERÊNCIAS BÁSICAS ---
+
+- MCKINNEY, W. - Python para análise de dados: Tratamento de dados com Pandas, NumPy e IPython. Novatec, 2019.
+- MENEZES, N. N. C. - Introdução à Programação com Python: Algoritmos e Lógica de Programação para Iniciantes. 3 ed. Novatec, 2019.
+- GRUS, J. - Data Science do zero: Primeiras regras com o Python. Alta Books, 2018.
+
+
+--- SOBRE A LINGUAGEM PYTHON ---
+
+- Linguagem gratuita de propósito geral (pode ser utilizada em diversas aplicações).
+- Open Source e fácil leitura/utilização.
+- Interpretada, funcional, tipada, imperativa e de script.
+- Requer menos código do que outras linguagens.
+- Muitas bibliotecas para uso imediato.
+- Multiplataforma.
+
+Aplicações da Linguagem Python:
+- Automatizar tarefas repetitivas (interagindo com o SO).
+- Web Scraping (varrer a internet, organizar e salvar informações).
+- Monitorar e minerar redes sociais via APIs.
+- Back-end Web (Django, FastAPI, Flask).
+- Manipular grandes conjuntos de textos, gráficos para BI e analytics.
+- Algorithms de Machine Learning, IA, redes neurais e Big Data.
+- Trading automatizado em bolsas de valores.
+- Pesquisa científica e computação numérica.
+- Programar microcontroladores e robôs.
+
+Frameworks Web Back-end:
+- Django: Framework completo, ORM integrado, admin automático. Ideal para sistemas robustos.
+- FastAPI: Alta performance, criação rápida de APIs modernas, documentação automática (Swagger/ReDoc).
+- Flask: Leve, flexível, fácil de aprender, ótimo para projetos pequenos e prototipagem.
+
+
+--- EXEMPLO DE CÓDIGO PYTHON ---
+
+# Código para imprimir a frase "Olá, mundo!" na tela:
+print('Olá, mundo!')
+
+# Código que adiciona dois números:
+numero_1 = 3
+numero_2 = 7
+soma = numero_1 + numero_2
+print('A soma é:', soma)
+
+# Importando uma função para gerar um número aleatório entre 0 e 100:
+import random
+numero_aleatorio = random.randint(0, 100)
+print('O número gerado é:', numero_aleatorio)
+
+
+--- COMO UTILIZAR O PYTHON E RECURSOS ---
+
+Site oficial: https://www.python.org/
+Editor recomendado: Visual Studio Code (VS Code) + Extensão oficial do Python.
+
+Principais bibliotecas para Data Science:
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Plotly
+- Scikit-learn
+- Streamlit
+
+
+--- GERENCIADOR DE PACOTES (PIP) E AMBIENTE VIRTUAL (VENV) ---
+
+O PIP (Package Installer for Python) busca os pacotes no PyPI (Python Package Index), baixa os arquivos necessários e realiza a instalação.
+
+Comandos úteis do PIP:
+- pip --version                 : Verificar a versão do PIP
+- pip install pandas            : Instalar uma biblioteca
+- pip list                      : Listar pacotes instalados
+- pip show pandas               : Consultar informações do pacote
+- pip install --upgrade pandas  : Atualizar uma biblioteca
+- pip uninstall pandas          : Remover uma biblioteca
+- pip freeze > requirements.txt : Registrar dependências
+- pip install -r requirements.txt : Instalar dependências de um projeto
+
+Exemplo de instalação de bibliotecas para análise de dados:
+python -m pip install pandas numpy matplotlib
+
+Importação no código:
+import pandas as pd
+import numpy asnp
+import matplotlib.pyplot as plt
+
+Diferenças fundamentais:
+- Python : Interpretar e executar programas
+- PIP    : Instalar e gerenciar bibliotecas
+- VENV   : Criar ambientes virtuais isolados
+- requirements.txt : Registrar as dependências do projeto
+
+Passo a passo para usar venv no VS Code:
+1. Criar o ambiente:
+   python -m venv venv (ou .venv)
+2. Ativar o ambiente:
+   - Windows (PowerShell): venv\Scripts\Activate.ps1
+   - Windows (CMD): venv\Scripts\activate.bat
+   - Linux / macOS: source .venv/bin/activate
+3. Instalar as bibliotecas no ambiente ativado:
+   python -m pip install pandas numpy matplotlib scikit-learn
+4. Verificar instalados:
+   python -m pip list
+5. Registrar dependências:
+   python -m pip freeze > requirements.txt
+6. Desativar o ambiente:
+   deactivate
+
+
+--- ESTRUTURA DE PROJETO DE DATA SCIENCE ---
+
+projeto_datascience/
+│── .venv/
+│── dados/
+│   └── maquinas.csv
+│── analise.py
+│── requirements.txt
+└── README.md
+
+
+--- VERSIONAMENTO COM GIT E GITHUB ---
+
+Site oficial Git: https://git-scm.com/
+Plataforma GitHub: https://github.com/
+
+Fluxo de trabalho:
+Working Directory -> (git add) -> Staging Area -> (git commit) -> Repositório Local -> (git push) -> GitHub
+
+Comandos básicos de Git:
+- git --version
+- git config --global user.name "Seu Nome"
+- git config --global user.email "seu@email.com"
+- git init
+- git clone <url>
+- git status
+- git add <arquivo> (ou git add .)
+- git commit -m "mensagem"
+- git log
+- git diff
+- git restore <arquivo>
+- git rm <arquivo>
+- git remote add origin <url>
+- git push -u origin main
+- git pull
+- git branch
+- git branch <nome>
+- git checkout <nome>
+- git merge <nome>
+
+Arquivos importantes de configuração:
+- .gitignore : Informa ao Git quais arquivos/pastas ignorar (ex: venv/, .venv/, __pycache__/).
+- README.md  : Arquivo de documentação do projeto.
+
+
+--- EXEMPLO PRÁTICO 1 ---
+
+Criar a pasta: Aula01-ExemploPython
+Criar o ambiente venv, o arquivo Exemplo01.py, ativar o venv e instalar pandas e matplotlib.
+
+Código Exemplo01.py:
+```python
+import pandas as pd
+import matplotlib.pyplot as plt
+
+dados = {
+    "maquina": ["M1", "M2", "M3", "M4", "M5", "M6", "M7", "M8", "M9", "M10"],
+    "consumo": [120, 150, 100, 200, 250, 300, 350, 400, 450, 500]
+}
+
+df = pd.DataFrame(dados)
+
+df.plot(
+    x="maquina",
+    y="consumo",
+    kind="bar",
+    legend=False
+)
+
+plt.title("Consumo energético por máquina")
+plt.ylabel("Consumo (kWh)")
+plt.show()
+```
+
+
+--- EXERCÍCIOS ---
+
+### Exercício 1: Monitoramento de Temperatura
+Criar pasta "Aula01-Ex1", venv, instalar bibliotecas e ativar ambiente.
+Uma indústria utiliza sensores para monitorar a temperatura de uma máquina durante seu funcionamento. Os registros são coletados em intervalos de uma hora.
+Desenvolva um programa em Python que organize os dados em um DataFrame e apresente um gráfico de linhas.
+
+Dados:
+```python
+dados = {
+    "tempo": ["08:00", "09:00", "10:00", "11:00", "12:00", "13:00", "14:00", "15:00", "16:00", "17:00"],
+    "temperatura": [25, 28, 32, 35, 38, 42, 45, 41, 37, 33]
+}
+```
+
+Perguntas:
+a) Em qual horário foi registrada a maior temperatura?
+b) Qual foi a menor temperatura registrada?
+c) Em qual intervalo ocorreu a maior elevação de temperatura?
+d) Como calcular a temperatura média utilizando df["temperatura"].mean()?
+
+
+### Exercício 2: Análise de Vendas por Setor e Cliente
+Uma empresa comercial possui clientes distribuídos em diferentes setores. O departamento comercial deseja analisar os valores das vendas realizadas e identificar quais setores apresentam maior faturamento.
+Desenvolva um programa que organize os dados utilizando Pandas e apresente um gráfico de barras com o faturamento total por setor.
+
+Dados:
+```python
+dados = {
+    "cliente": ["C1", "C2", "C3", "C4", "C5", "C6", "C7", "C8", "C9", "C10"],
+    "setor": ["Tecnologia", "Indústria", "Comércio", "Tecnologia", "Indústria", "Comércio", "Tecnologia", "Indústria", "Comércio", "Tecnologia"],
+    "vendas": [1500, 2500, 1200, 3000, 4500, 2000, 3500, 5000, 2800, 4000]
+}
+```
+
+Perguntas:
+a) Qual setor apresentou o maior faturamento?
+b) Qual setor apresentou o menor faturamento?
+c) Qual cliente realizou a compra de maior valor?
+d) Como calcular o faturamento total da empresa utilizando df["vendas"].sum()?
+e) Como calcular a média das vendas por setor utilizando groupby() e mean()?
+
+
+### Exercício 3: Evolução de Preços de Ações
+Uma empresa de investimentos deseja analisar a evolução dos preços das ações de uma companhia negociada na Bolsa de Valores durante 10 dias.
+Desenvolva um programa que crie um DataFrame com os valores das ações e apresente um gráfico de linhas, permitindo identificar períodos de valorização e desvalorização.
+
+Dados:
+```python
+dados = {
+    "dia": ["D1", "D2", "D3", "D4", "D5", "D6", "D7", "D8", "D9", "D10"],
+    "preco": [25.50, 26.20, 25.80, 27.00, 28.50, 27.80, 29.20, 30.50, 29.80, 31.00]
+}
+```
+
+Perguntas:
+a) Qual foi o maior preço registrado durante os 10 dias?
+b) Qual foi o menor preço registrado?
+c) Em quais dias ocorreram quedas no preço das ações?
+d) Qual foi a média dos preços de fechamento?
+e) Se um investidor comprou 100 ações no primeiro dia e vendeu todas no último dia, qual seria o lucro obtido, desconsiderando taxas e impostos?
+
+
+--- CONTATO DO PROFESSOR ---
+
+Prof. Me Daniel Vieira
+Email: danielvieira2006@gmail.com
+LinkedIn: Daniel Vieira
+Instagram: @prof.daniel.vieira95

@@ -1,0 +1,11 @@
+'02 - Exemplos de problemas industriais e comerciais.txt'
+
+--------------------------------------------------------------------------------
+2. EXEMPLOS DE PROBLEMAS INDUSTRIAIS E COMERCIAIS
+--------------------------------------------------------------------------------
+- Regressão     : Relação entre tempo de empresa e salário; valor do imóvel
+                  por área/atributos; gastos em P&D/Mkt vs. retorno.
+- Classificação : Identificação de vinhos por acidez/açúcar; classificação
+                  binária de máquinas (defeituosa/eficiente por vibração/corrente).
+- Agrupamento   : Clusterização de equipamentos com padrão de vibração/corrente/
+                  temperatura semelhantes.

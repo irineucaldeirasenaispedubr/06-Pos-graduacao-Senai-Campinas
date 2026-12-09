@@ -1,0 +1,14 @@
+'01 - Etapas de um projeto de Data Science.txt'
+
+--------------------------------------------------------------------------------
+1. ETAPAS DE UM PROJETO DE DATA SCIENCE
+--------------------------------------------------------------------------------
+1. DEFINIÇÃO DO PROBLEMA : Objetivo, contexto, questões de pesquisa, entregas.
+2. PREPARAÇÃO           : Coleta, levantamento, tratamento, limpeza,
+                          transformação, integração e carga de dados.
+3. ESCOLHA DO ALGORITMO : Classificação, regressão, agrupamento, associação
+                          e redução de dimensionalidade.
+4. TESTE / AVALIAÇÃO    : Métricas, validação, comparação e ajuste de
+                          hiperparâmetros.
+5. VISUALIZAÇÃO / INTERP: Gráficos, relatórios, painéis, interpretação dos
+                          resultados e recomendações de negócio.

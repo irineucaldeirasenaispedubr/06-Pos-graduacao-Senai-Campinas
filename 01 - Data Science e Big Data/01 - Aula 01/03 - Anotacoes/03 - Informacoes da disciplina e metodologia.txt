@@ -1,0 +1,14 @@
+'03 - Informacoes da disciplina e metodologia.txt'
+
+--------------------------------------------------------------------------------
+3. INFORMAÇÕES DA DISCIPLINA E METODOLOGIA
+--------------------------------------------------------------------------------
+- Horário das Aulas : 09:30 às 16:30
+  * Intervalo 1 : 11:00 às 11:15
+  * Almoço      : 12:00 às 13:00
+  * Intervalo 2 : 15:15 às 15:30
+- Metodologia       : Aulas expositivas, projetos práticos, estudos de caso.
+- Nota Mínima       : 70
+- Objetivo Geral    : Desenvolver competências para aplicação de técnicas modernas
+                      de Big Data, Mineração de Dados e Aprendizagem de Máquina
+                      em ambientes industriais.

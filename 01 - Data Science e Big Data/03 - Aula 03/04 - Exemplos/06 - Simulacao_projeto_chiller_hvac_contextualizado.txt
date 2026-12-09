@@ -1,0 +1,188 @@
+================================================================================
+PROJETO INTEGRADOR: MANUTENÇÃO PREDITIVA E BIG DATA (S&M INDUSTRY TECH)
+SIMULAÇÃO PRÁTICA COMPLETA DE UM NOVO CENÁRIO DO ZERO (CHILLER / HVAC)
+================================================================================
+
+01. CONTEXTO DO PROJETO E OBJETIVO DE NEGÓCIO
+--------------------------------------------------------------------------------
+Empresa / Cliente : S&M Industry Tech - Divisão Smart Buildings / IoT
+
+Problema de Negócio: Falhas não planejadas nos sistemas de climatização industrial 
+                    e chillers causam paradas operacionais e alto custo de energia.
+Objetivo Técnico  : Desenvolver uma pipeline de Ciência de Dados e Big Data em 5 
+                    etapas para prever falhas operacionais e identificar perfis 
+                    de desgaste com dados de sensores em tempo real.
+
+Ambiente de Execução: Google Cloud Shell (Debian Linux) no ambiente virtual `(env)`.
+
+02. ESTRUTURA DO AMBIENTE E CRIAÇÃO DE PASTAS
+--------------------------------------------------------------------------------
+Execute no terminal para padronizar a estrutura de diretórios do novo projeto:
+
+$ cd ~
+$ mkdir -p "07 - Projeto_Chiller_HVAC/01 - Arquivos"
+$ mkdir -p "07 - Projeto_Chiller_HVAC/02 - Codigos"
+$ mkdir -p "07 - Projeto_Chiller_HVAC/03 - Notebooks"
+$ cd "07 - Projeto_Chiller_HVAC/02 - Codigos"
+
+03. CRIAÇÃO DO DATASET DE TESTE (SENSORES CHILLER CSV)
+--------------------------------------------------------------------------------
+Gere a base de dados simulada na pasta `01 - Arquivos`:
+
+$ cat << 'EOF' > "../01 - Arquivos/sensores_chiller.csv"
+
+temp_saida_agua,pressao_refrigerante,consumo_kwh,vibracao_compressor,horas_uso,falha
+12.5,4.2,45.2,1.2,1200,0
+14.1,4.5,48.0,1.5,1500,0
+22.8,7.8,85.1,4.8,8900,1
+13.0,4.1,44.8,1.1,980,0
+25.2,8.2,92.0,5.2,9500,1
+13.5,4.3,46.0,1.3,2100,0
+21.5,7.1,81.0,4.2,8200,1
+12.8,4.0,43.9,1.0,1100,0
+24.0,8.0,89.5,5.0,9100,1
+13.8,4.4,47.2,1.4,1800,0
+23.1,7.5,86.0,4.6,8700,1
+12.9,4.2,45.0,1.2,1300,0
+26.0,8.5,95.0,5.5,9800,1
+13.2,4.1,44.2,1.1,1050,0
+21.9,7.3,83.4,4.3,8400,1
+14.0,4.3,46.8,1.4,1600,0
+23.8,7.9,88.2,4.9,9000,1
+13.1,4.2,45.1,1.2,1250,0
+22.5,7.4,84.0,4.5,8600,1
+13.6,4.4,46.5,1.3,1700,0
+EOF
+
+04. SCRIPT PYTHON COMPLETO COM AS 5 ETAPAS (`projeto_chiller_hvac.py`)
+--------------------------------------------------------------------------------
+Crie o arquivo no editor `vi`:
+
+$ vi "projeto_chiller_hvac.py"
+
+--- CÓDIGO FONTE PYTHON ---
+
+import os
+import pandas as pd
+import numpy as np
+from sklearn.model_selection import train_test_split
+from sklearn.preprocessing import StandardScaler
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.cluster import KMeans
+from sklearn.metrics import classification_report, silhouette_score
+
+print("=" * 70)
+print("S&M HVAC TECH - PROJETO PREDIÇÃO DE FALHAS EM CHILLERS")
+print("=" * 70)
+
+DATA_PATH = "../01 - Arquivos/sensores_chiller.csv"
+
+# --- ETAPA 1: EXPLORAÇÃO DOS DADOS ---
+
+print("\n[ETAPA 1] COMPREENSÃO DOS DADOS")
+print("-" * 50)
+df = pd.read_csv(DATA_PATH)
+print(f"Total de Registros: {df.shape[0]} | Colunas: {df.shape[1]}")
+print(f"Taxa de Falha Historica: {df['falha'].mean() * 100:.1f}%")
+
+# --- ETAPA 2: PREPARAÇÃO DOS DADOS ---
+
+print("\n[ETAPA 2] PREPARAÇÃO E TRATAMENTO")
+print("-" * 50)
+df = df.drop_duplicates()
+features = ['temp_saida_agua', 'pressao_refrigerante', 'consumo_kwh', 'vibracao_compressor', 'horas_uso']
+df[features] = df[features].fillna(df[features].median())
+
+# --- ETAPA 3: MACHINE LEARNING SUPERVISIONADO ---
+
+print("\n[ETAPA 3] MODELO SUPERVISIONADO (RANDOM FOREST)")
+print("-" * 50)
+X = df[features]
+y = df['falha']
+
+X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.3, random_state=42, stratify=y)
+
+scaler = StandardScaler()
+X_train_sc = scaler.fit_transform(X_train)
+X_test_sc = scaler.transform(X_test)
+
+rf = RandomForestClassifier(n_estimators=50, random_state=42)
+rf.fit(X_train_sc, y_train)
+
+y_pred = rf.predict(X_test_sc)
+print("Relatório de Classificação (Scikit-Learn):")
+print(classification_report(y_test, y_pred))
+
+# --- ETAPA 4: MACHINE LEARNING NÃO SUPERVISIONADO (K-MEANS) ---
+
+print("\n[ETAPA 4] CLUSTERIZAÇÃO DE PERFIS OPERACIONAIS (K-MEANS)")
+print("-" * 50)
+X_scaled = scaler.fit_transform(X)
+kmeans = KMeans(n_clusters=2, random_state=42, n_init=10)
+df['cluster'] = kmeans.fit_predict(X_scaled)
+
+score = silhouette_score(X_scaled, df['cluster'])
+print(f"Coeficiente de Silhueta (K=2): {score:.4f}")
+
+print("\nPerfil Médio por Cluster:")
+print(df.groupby('cluster')[features + ['falha']].mean().round(2))
+
+# --- ETAPA 5: BIG DATA COM PYSPARK ---
+
+print("\n\n[ETAPA 5] PROCESSAMENTO DISTRIBUÍDO COM PYSPARK")
+print("-" * 50)
+
+from pyspark.sql import SparkSession
+from pyspark.ml.feature import VectorAssembler
+from pyspark.ml.classification import RandomForestClassifier as SparkRF
+from pyspark.ml.evaluation import MulticlassClassificationEvaluator
+
+spark = SparkSession.builder \
+    .appName("Projeto_Chiller_PySpark") \
+    .getOrCreate()
+
+spark.sparkContext.setLogLevel("ERROR")
+
+# Leitura e limpeza distribuída
+
+spark_df = spark.read.csv(DATA_PATH, header=True, inferSchema=True)
+spark_df = spark_df.dropna()
+
+# Montagem do vetor de features no Spark
+
+assembler = VectorAssembler(inputCols=features, outputCol="features", handleInvalid="skip")
+spark_data = assembler.transform(spark_df).select("features", "falha")
+
+train_sp, test_sp = spark_data.randomSplit([0.7, 0.3], seed=42)
+
+spark_rf = SparkRF(labelCol="falha", featuresCol="features", numTrees=20, seed=42)
+model_sp = spark_rf.fit(train_sp)
+
+preds = model_sp.transform(test_sp)
+
+evaluator = MulticlassClassificationEvaluator(labelCol="falha", predictionCol="prediction", metricName="accuracy")
+acc = evaluator.evaluate(preds)
+print(f"Acurácia do Modelo PySpark RF: {acc:.4f}")
+
+spark.stop()
+
+print("\n" + "=" * 70)
+print("Projeto Simulado Concluído com Sucesso!")
+print("=" * 70)
+
+
+05. EXECUÇÃO, TESTE E CONVERSÃO
+--------------------------------------------------------------------------------
+
+1. Ativar o ambiente virtual:
+
+   $ source ~/env/bin/activate
+
+2. Executar o script no terminal:
+
+   $ python3 "projeto_chiller_hvac.py"
+
+3. Converter o script em Jupyter Notebook para a entrega acadêmica/profissional:
+
+   $ jupytext --to notebook "projeto_chiller_hvac.py" -o "../03 - Notebooks/projeto_chiller_hvac.ipynb"
+================================================================================

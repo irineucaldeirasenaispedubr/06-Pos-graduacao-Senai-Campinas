@@ -1,0 +1,9 @@
+'01 - Python para Data Science - Aula 03.txt'
+
+Pós-Graduação: Data Science e Big Data na Indústria
+Disciplina: Python para Data Science
+Aula 03
+Prof. Me Daniel Vieira
+Instituição: UNISENAI - Inovação no Ensino Superior para a Indústria
+
+

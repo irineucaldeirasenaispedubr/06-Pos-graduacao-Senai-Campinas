@@ -1,0 +1,25 @@
+'33 - Quando utilizar cada tipo de estrutura de dado?.txt'
+
+1. Lista: Utilizamos listas quando precisamos trabalhar com dados dinâmicos, ou seja, quando precisamos adicionar, remover ou modificar elementos. Ex: registros de vendas de uma empresa.
+
+Exemplo:
+vendas = [100, 250, 300]
+
+# Adicionar uma nova venda
+vendas.append(450)
+
+# Corrigir o valor de uma venda
+vendas[0] = 150
+
+# Remover uma venda
+vendas.remove(250)
+print(vendas)
+
+2. Tupla: Utilizamos tuplas quando queremos representar uma sequência fixa de informações, evitando alterações acidentais em seus elementos (estrutura imutável).
+
+Exemplo (meses do ano):
+meses = (
+    "Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho",
+    "Julho", "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro"
+)
+print(meses[0])

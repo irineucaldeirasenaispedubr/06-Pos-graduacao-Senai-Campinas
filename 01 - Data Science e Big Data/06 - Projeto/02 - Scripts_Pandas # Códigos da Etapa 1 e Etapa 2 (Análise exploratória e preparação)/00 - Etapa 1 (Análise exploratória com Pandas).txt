@@ -1,0 +1,54 @@
+'00 - Etapa 1 (Análise exploratória com Pandas).txt'
+
+Etapa 1 - Analise exploratoria com Pandas
+
+	- Importar os dados
+	- Verificar tipos de variaveis
+	- Calcular estatisticas
+	- Investigar a frequencia por equipamento
+
+Para a Etapa 1 (Análise exploratória com Pandas), o script em Python, utilizará o novo nome do arquivo (01 - manutencao_preditiva_alunos.csv).
+
+Codigo:
+
+import pandas as pd
+
+# 1. Carregamento dos dados a partir da pasta de dados
+caminho_ficheiro = '../01 - Dados/01 - manutencao_preditiva_alunos.csv'
+df = pd.read_csv(caminho_ficheiro)
+
+print("=" * 60)
+print(" ETAPA 1: ANÁLISE EXPLORATÓRIA COM PANDAS ")
+print("=" * 60)
+
+# 1. Quantos registos e atributos existem no dataset?
+total_registros, total_atributos = df.shape
+print(f"1. Total de registos (linhas): {total_registros}")
+print(f"   Total de atributos (colunas): {total_atributos}\n")
+
+# 2. Quais são as variáveis disponíveis e quais são os respetivos tipos?[cite: 3]
+print("2. Variáveis disponíveis e tipos de dados:")
+print(df.dtypes)
+print("\n")
+
+# 3. Qual é a distribuição das principais variáveis operacionais?[cite: 3]
+print("3. Estatísticas descritivas das principais variáveis operacionais:")
+colunas_operacionais = ['temperatura_c', 'vibracao_mm_s', 'pressao_bar', 'corrente_a', 'horas_operacao']
+print(df[colunas_operacionais].describe())
+print("\n")
+
+# 4. Quantos registos apresentam ocorrência de falhas? Qual é o percentual em relação ao total?[cite: 3]
+total_falhas = df['falha'].sum()
+percentual_falhas = df['falha'].mean() * 100
+print(f"4. Registos com ocorrência de falhas: {int(total_falhas)}")
+print(f"   Percentual em relação ao total: {percentual_falhas:.2f}%\n")
+
+# 5. Qual equipamento apresenta a maior taxa de falhas?[cite: 3]
+taxa_falhas_maquina = df.groupby('maquina_id')['falha'].agg(['count', 'sum', 'mean']).reset_index()
+taxa_falhas_maquina.columns = ['maquina_id', 'total_registos', 'total_falhas', 'taxa_falha']
+taxa_falhas_maquina['taxa_falha_pct'] = taxa_falhas_maquina['taxa_falha'] * 100
+taxa_falhas_maquina = taxa_falhas_maquina.sort_values(by='taxa_falha_pct', ascending=False)
+
+print("5. Taxa de falhas por equipamento:")
+print(taxa_falhas_maquina.to_string(index=False))
+print("=" * 60)

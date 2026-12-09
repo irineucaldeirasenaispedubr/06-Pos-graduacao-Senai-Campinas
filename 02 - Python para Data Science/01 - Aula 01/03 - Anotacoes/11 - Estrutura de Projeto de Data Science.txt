@@ -1,0 +1,12 @@
+'11 - Estrutura de Projeto de Data Science.txt'
+
+--- ESTRUTURA DE PROJETO DE DATA SCIENCE ---
+
+projeto_datascience/
+│── .venv/
+│── dados/
+│   └── maquinas.csv
+│── analise.py
+│── requirements.txt
+└── README.md
+

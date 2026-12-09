@@ -1,0 +1,13 @@
+'07 - Conceitos e processo KDD (Knowledge Discovery In DataBase).txt'
+
+--------------------------------------------------------------------------------
+7. CONCEITOS E PROCESSO KDD (KNOWLEDGE DISCOVERY IN DATABASES)
+--------------------------------------------------------------------------------
+Fases do Processo KDD:
+
+1. Seleção dos Dados   : Extração de fontes relacionais (SQL) e não-relacionais (NoSQL/IoT).
+2. Pré-processamento   : Limpeza de dados nulos (NaN), correção de ruídos e duplicatas.
+3. Transformação       : Normalização, criação de atributos e adequação para algoritmos.
+4. Mineração de Dados  : Aplicação de algoritmos de Machine Learning (Classificação,
+                         Regressão, Agrupamento/Clustering, Detecção de Anomalias).
+5. Interpretação/Aval  : Avaliação de padrões e geração de conhecimento aplicável ao negócio.

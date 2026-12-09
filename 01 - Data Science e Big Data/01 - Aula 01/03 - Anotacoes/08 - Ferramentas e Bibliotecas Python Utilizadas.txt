@@ -1,0 +1,11 @@
+'08 - Ferramentas e Bibliotecas Python Utilizadas.txt'
+
+--------------------------------------------------------------------------------
+8. FERRAMENTAS E BIBLIOTECAS PYTHON UTILIZADAS
+--------------------------------------------------------------------------------
+- IDE/Ambientes       : Visual Studio Code, Jupyter Notebook / Lab.
+- Manipulação de Dados: Pandas, NumPy.
+- Visualização        : Matplotlib, Seaborn, Plotly.
+- Machine Learning    : Scikit-Learn.
+
+

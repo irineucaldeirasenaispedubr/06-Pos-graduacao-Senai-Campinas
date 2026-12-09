@@ -1,0 +1,17 @@
+'05 - Metricas de avaliacao de modelos de classificacao.txt'
+
+--------------------------------------------------------------------------------
+5. MÉTRICAS DE AVALIAÇÃO DE MODELOS DE CLASSIFICAÇÃO
+--------------------------------------------------------------------------------
+Matriz de Confusão:
+                  | Predito Positivo         | Predito Negativo
+------------------+--------------------------+--------------------------
+Real Positivo     | VP (Verdadeiro Positivo) | FN (Falso Negativo)
+Real Negativo     | FP (Falso Positivo)      | VN (Verdadeiro Negativo)
+
+Fórmulas das Métricas:
+- Acurácia  = (VP + VN) / (VP + VN + FP + FN)
+- Precisão  = VP / (VP + FP)   [Evita alarmes falsos]
+- Recall    = VP / (VP + FN)   [Evita deixar passar casos críticos]
+- F1-Score  = 2 * (Precisão * Recall) / (Precisão + Recall)
+

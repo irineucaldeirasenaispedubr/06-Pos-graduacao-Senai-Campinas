@@ -1,0 +1,22 @@
+'02 - Estrutura e Matriz Curricular do Curso.txt'
+
+--------------------------------------------------------------------------------
+2. ESTRUTURA E MATRIZ CURRICULAR DO CURSO
+--------------------------------------------------------------------------------
+Módulo / Semestre | Unidade Curricular                            | Carga Horária
+------------------+-----------------------------------------------+--------------
+1º Semestre       | Data Science e BIG DATA                       | 30h
+Fundamentos       | Linguagem R para Data Science                 | 30h
+                  | Linguagem Python para Data Science            | 30h
+                  | Inteligência Artificial para Data Science     | 30h
+------------------+-----------------------------------------------+--------------
+2º Semestre       | Aprendizagem Estatística                      | 30h
+Aplicações        | IIOT (Industrial Internet of Things)          | 30h
+                  | Machine Learning com Aplicações Industriais   | 30h
+                  | Computação em Nuvem                           | 30h
+------------------+-----------------------------------------------+--------------
+3º Semestre       | Deep Learning aplicado na indústria           | 30h
+Avançado          | Business Analytics Aplicado na Indústria      | 30h
+                  | Visual Analytics Aplicado na Indústria        | 30h
+                  | Metodologia do Trabalho Científico            | 30h
+

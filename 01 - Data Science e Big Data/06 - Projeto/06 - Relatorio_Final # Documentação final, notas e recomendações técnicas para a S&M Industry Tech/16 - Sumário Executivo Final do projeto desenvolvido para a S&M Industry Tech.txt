@@ -1,0 +1,49 @@
+'16 - Sumário Executivo Final do projeto desenvolvido para a S&M Industry Tech.txt'
+
+Sumário Executivo: Projeto de Manutenção Preditiva & Big Data
+
+Cliente: S&M Industry Tech
+
+Objetivo: Reduzir paragens não planejadas e otimizar custos operacionais utilizando Ciência de Dados, Machine Learning e Big Data.   
+
+1. Visão Geral do Diagnóstico Operacional (Etapas 1 e 2)
+
+Dataset Analisado: 5.050 registos de monitorização contínua de equipamentos industriais (temperatura_c, vibracao_mm_s, pressao_bar, corrente_a e horas_operacao).
+
+Tratamento e Mineração: Foram tratados valores ausentes, outliers e duplicatas, garantindo a integridade e a consistência dos dados para modelação.
+
+Comportamento das Falhas: Identificou-se que temperaturas elevadas e forte vibração mecânica apresentam correlação direta com as paragens de equipamento.
+
+2. Padrões de Operação & Perfis de Risco (Etapa 4 - K-Means)
+
+A aplicação de Machine Learning Não Supervisionado com o algoritmo K-Means ($K = 3$) permitiu classificar o parque fabril em três perfis operacionais:
+
+Cluster 2 — Zona Segura (Baixo Risco | Taxa de Falhas: 3,12%):Equipamentos com reduzido tempo de operação ($\approx 2.783\text{h}$) e baixa vibração ($2,47\text{ mm/s}$).
+
+Cluster 0 — Operação Padrão (Risco Moderado | Taxa de Falhas: 18,92%):Desgaste normal de trabalho com horas acumuladas intermédias ($\approx 8.012\text{h}$) e temperatura sob controlo ($\approx 61,45\,^\circ\text{C}$).
+
+Cluster 1 — Zona Crítica (Alto Risco | Taxa de Falhas: 34,81%):Concentra equipamentos sob condições severas: alta temperatura ($\approx 71,52\,^\circ\text{C}$), vibração elevada ($3,55\text{ mm/s}$), sobrecarga de corrente ($27,79\text{ A}$) e elevado desgaste ($\approx 8.434\text{h}$).
+
+3. Avaliação dos Modelos Preditivos (Etapa 3 - Random Forest)
+
+Acurácia Global: 81,88% no conjunto de teste (1.010 registos de validação).
+
+Análise Crítica: O modelo apresentou excelente precisão na identificação de operação normal (recall de 0,95 no parâmetro sem falha). No entanto, revelou limitações no recall da classe de falha (0,22) devido ao desbalanceamento das turmas operacionais, evidenciando a necessidade de aplicar penalização de pesos (class_weight='balanced') em futuras reiterações.
+
+4. Escala e Big Data com Apache Spark (Etapa 5)
+
+Processamento Distribuído: O ecossistema PySpark validou a capacidade do pipeline para operar em ambientes industriais de elevado volume.
+
+Monitorização por Equipamento: A máquina M04 destacou-se com o maior índice médio de temperatura ($\approx 67,83\,^\circ\text{C}$) e maior taxa de falhas acumulada (~18,93%).
+
+Filtro de Criticidade Preventiva: Identificaram-se 839 registos simultâneos operando acima dos patamares críticos ($\text{Temp} > 70\,^\circ\text{C}$ e $\text{Vibração} > 3.0\text{ mm/s}$).
+
+5. Recomendações Técnicas Finais para a ManutençãoImplantação de Limiares de Alerta Precoce:
+
+Configurar os sensores para emitir alertas preventivos assim que uma máquina atinja temperaturas superiores a 70 °C e vibração de 3,0 mm/s, evitando que o equipamento permaneça no Cluster 1.
+
+Plano de Inspeção Focado no Equipamento M04: Priorizar as rotinas de lubrificação, alinhamento e arrefecimento na máquina M04, responsável pelos maiores índices de paragem.
+
+Automação do Pipeline de Dados em PySpark: Integrar os scripts PySpark diretamente às bases de dados operacionais para gerar relatórios diários automáticos de criticidade da frota.
+
+O projeto encontra-se concluído e pronto para ser entregue ou apresentado ao SENAI!

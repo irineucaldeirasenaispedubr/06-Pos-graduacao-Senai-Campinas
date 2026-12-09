@@ -1,0 +1,29 @@
+'50 - Plotly Express - Histograma (px.histogram).txt'
+
+Objetivo: Analisar a distribuição de frequência de vendas dos produtos.
+
+# Histograma simples:
+fig = px.histogram(
+    df,
+    x="unidades_vendidas",
+    nbins=20,
+    title="Distribuição das quantidades vendidas"
+)
+fig.show()
+
+# Histograma agrupado por produto:
+fig = px.histogram(
+    df,
+    x="unidades_vendidas",
+    color="produto",
+    nbins=20,
+    barmode="overlay",
+    opacity=0.7,
+    title="Distribuição das vendas por produto"
+)
+fig.show()
+
+Parâmetros:
+- nbins   : Quantidade desejada de intervalos
+- barmode : Forma de organização das barras (ex: "overlay")
+- opacity : Transparência

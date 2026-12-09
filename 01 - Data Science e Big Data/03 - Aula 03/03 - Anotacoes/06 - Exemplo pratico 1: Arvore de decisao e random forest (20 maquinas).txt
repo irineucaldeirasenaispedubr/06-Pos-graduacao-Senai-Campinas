@@ -1,0 +1,43 @@
+'06 - Exemplo pratico 1: Arvore de decisao e random forest (20 maquinas).txt'
+
+--------------------------------------------------------------------------------
+6. EXEMPLO PRÁTICO 1: ÁRVORE DE DECISÃO E RANDOM FOREST (20 MÁQUINAS)
+--------------------------------------------------------------------------------
+# Script: exemplo1_arvore_rf.py
+
+import pandas as pd
+from sklearn.tree import DecisionTreeClassifier, plot_tree
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.model_selection import train_test_split
+from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score
+
+# Dados
+dados = {
+    "producao": [1000, 500, 1200, 400, 1100, 300, 950, 450, 1050, 550,
+                 1300, 600, 1150, 350, 900, 650, 1250, 480, 1080, 520],
+    "energia":  [200, 250, 240, 300, 220, 280, 210, 270, 230, 310,
+                 260, 290, 235, 260, 195, 320, 250, 295, 225, 275],
+    "eficiente": [1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0]
+}
+df = pd.DataFrame(dados)
+
+X = df[["producao", "energia"]]
+y = df["eficiente"]
+
+X_treino, X_teste, y_treino, y_teste = train_test_split(
+    X, y, test_size=0.20, random_state=42, stratify=y
+)
+
+# Treino da Árvore de Decisão
+modelo_arvore = DecisionTreeClassifier(random_state=42)
+modelo_arvore.fit(X_treino, y_treino)
+
+# Treino do Random Forest
+modelo_rf = RandomForestClassifier(n_estimators=100, random_state=42)
+modelo_rf.fit(X_treino, y_treino)
+
+print("Previsão nova máquina (produção=900, energia=210):")
+nova_maquina = pd.DataFrame({"producao": [900], "energia": [210]})
+print("Árvore de Decisão:", "Eficiente" if modelo_arvore.predict(nova_maquina)[0] == 1 else "Ineficiente")
+print("Random Forest    :", "Eficiente" if modelo_rf.predict(nova_maquina)[0] == 1 else "Ineficiente")
+

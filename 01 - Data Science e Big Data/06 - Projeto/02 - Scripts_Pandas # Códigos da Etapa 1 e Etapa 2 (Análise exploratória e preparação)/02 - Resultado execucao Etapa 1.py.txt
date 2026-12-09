@@ -1,0 +1,86 @@
+'02 - Resultado execucao Etapa 1.py.txt'
+
+A execução interativa funcionou perfeitamente e os resultados da Etapa 1 foram gerados com sucesso no terminal.
+
+Analisando os dados extraídos:
+
+============================================================
+ ETAPA 1: ANÁLISE EXPLORATÓRIA COM PANDAS 
+============================================================
+
+1. Total de registos (linhas): 5050
+   Total de atributos (colunas): 8
+
+Dimensões: O dataset possui 5.050 registos e 8 atributos (colunas).   
+
+--------------------------------------------------------------------------------------------
+
+2. Variáveis disponíveis e tipos de dados:
+
+timestamp             str
+maquina_id            str
+temperatura_c     float64
+vibracao_mm_s     float64
+pressao_bar       float64
+corrente_a        float64
+horas_operacao    float64
+falha               int64
+dtype: object
+
+--------------------------------------------------------------------------------------------
+
+Tipos de Dados: Identificamos as variáveis de texto (timestamp, maquina_id), métricas numéricas contínuas (temperatura_c, vibracao_mm_s, pressao_bar, corrente_a, horas_operacao) e o alvo binário (falha).   
+
+2. Variáveis disponíveis e tipos de dados:
+
+timestamp             str
+maquina_id            str
+temperatura_c     float64
+vibracao_mm_s     float64
+pressao_bar       float64
+corrente_a        float64
+horas_operacao    float64
+falha               int64
+dtype: object
+
+--------------------------------------------------------------------------------------------
+
+3. Estatísticas descritivas das principais variáveis operacionais:
+
+       temperatura_c  vibracao_mm_s  pressao_bar   corrente_a  horas_operacao
+count    4998.000000    5000.000000  4999.000000  5000.000000     4999.000000
+mean       67.121851       3.058512     6.501042    25.675890     6092.105421
+std        12.503765       0.903735     0.649088     2.712346     3438.007256
+min        41.330000       0.230000     4.250000    14.810000      102.000000
+25%        61.590000       2.520000     6.070000    23.850000     3086.000000
+50%        66.525000       3.030000     6.500000    25.680000     6120.000000
+75%        71.390000       3.540000     6.940000    27.440000     9003.500000
+max       278.840000      15.120000     9.160000    35.330000    11999.000000
+
+Estatísticas e Valores Ausentes: Já é possível notar discrepâncias no count de algumas colunas (como temperatura_c com 4.998 e horas_operacao com 4.999), o que evidencia valores ausentes (NaN), além de outliers claros na temperatura máxima (278.84 °C).
+
+--------------------------------------------------------------------------------------------
+
+4. Registos com ocorrência de falhas: 906
+   Percentual em relação ao total: 17.94%
+
+Taxa de Falhas: Temos 906 registos de falhas, representando 17.94% do total da base, com destaque para as máquinas M04 e M03 nas primeiras posições de incidência de falhas.   
+
+--------------------------------------------------------------------------------------------
+
+5. Taxa de falhas por equipamento:
+
+maquina_id  total_registos  total_falhas  taxa_falha  taxa_falha_pct
+       M04            1014           192    0.189349       18.934911
+       M03            1007           181    0.179742       17.974181
+       M05            1008           180    0.178571       17.857143
+       M02            1009           178    0.176412       17.641229
+       M01            1012           175    0.172925       17.292490
+
+============================================================
+ FIM DA ETAPA 1 - Análise Exploratória concluída com sucesso! 
+============================================================
+
+-------------------------------------------------------------------------------------------
+
+Com a Etapa 1 validada e documentada, o próximo passo lógico é iniciar a Etapa 2 (Preparação e mineração de dados) para tratar os valores ausentes, duplicados e analisar correlações mais profundas.

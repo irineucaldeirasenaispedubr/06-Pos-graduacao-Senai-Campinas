@@ -1,0 +1,11 @@
+'06 - Fontes de dados na industria.txt'
+
+--------------------------------------------------------------------------------
+6. FONTES DE DADOS NA INDÚSTRIA
+--------------------------------------------------------------------------------
+- Máquinas e Equipamentos : Temperatura, vibração, pressão, corrente, falhas.
+- Sensores IoT             : Umidade, nível, presença, vazão, localização.
+- Linha de Produção        : Peças produzidas, tempo de ciclo, paradas, OEE.
+- Controle de Qualidade    : Inspeções, medições, taxa de defeitos, câmeras.
+- Manutenção               : Ordens de serviço, histórico de quebras, peças.
+- Outros                   : ERP/MES/SCADA, estoque, logística, utilities (energia, água).

@@ -1,0 +1,751 @@
+'04 - Mais ferramentas de controle de fluxo.txt'
+
+Mais ferramentas de controle de fluxo.
+
+Assim como a instrucao while que acabou de ser apresentada, o Python usa mais algumas que encontraremos neste capitulo.
+
+4.1 Instrucoes if
+
+Provavelmente a mais conhecida instrucao de controle de fluxo eh o if. Por exemplo:
+
+>>> x = int(input("Insira um numero inteiro: "))
+Insira um numero inteiro: 42
+>>> if x < 0:
+...	x = 0
+...	print('Negativo alterado para zero')
+... elif x == 0:
+...	print('Zero')
+... elif x == 1:
+...	print('Um')
+... else:
+...	print('Mais')
+Mais
+
+Pode haver zero ou mais partes elif, e a parte else eh opcional. A palavra-chave 'elif' eh uma abreviacao para 'else if', e eh util para evitar indentacao excessiva. Uma sequencia if ... elif ... elif ... substitui as instrucoes switch ou case, encontramos em outras linguagens.
+
+Se voce esta comparando o mesmo valor com varias constantes, ou verificando por tipos ou atributos especificos, voce tambem poode achar a instrucao match util. Para mais detalhes veja Instrucoes match.
+
+
+
+Mais ferramentas de controle de fluxo.
+
+Assim como a instrucao while que acabou de ser apresentada, o Python usa mais algumas que encontraremos neste capitulo.
+
+4.1 Instrucoes if
+
+Provavelmente a mais conhecida instrucao de controle de fluxo eh o if. Por exemplo:
+
+>>> x = int(input("Insira um numero inteiro: "))
+Insira um numero inteiro: 42
+>>> if x < 0:
+...	x = 0
+...	print('Negativo alterado para zero')
+... elif x == 0:
+...	print('Zero')
+... elif x == 1:
+...	print('Um')
+... else:
+...	print('Mais')
+Mais
+
+Pode haver zero ou mais partes elif, e a parte else eh opcional. A palavra-chave 'elif' eh uma abreviacao para 'else if', e eh util para evitar indentacao excessiva. Uma sequencia if ... elif ... elif ... substitui as instrucoes switch ou case, encontramos em outras linguagens.
+
+Se voce esta comparando o mesmo valor com varias constantes, ou verificando por tipos ou atributos especificos, voce tambem poode achar a instrucao match util. Para mais detalhes veja Instrucoes match.
+
+
+
+Mais ferramentas de controle de fluxo.
+
+Assim como a instrucao while que acabou de ser apresentada, o Python usa mais algumas que encontraremos neste capitulo.
+
+4.1 Instrucoes if
+
+Provavelmente a mais conhecida instrucao de controle de fluxo eh o if. Por exemplo:
+
+>>> x = int(input("Insira um numero inteiro: "))
+Insira um numero inteiro: 42
+>>> if x < 0:
+...	x = 0
+...	print('Negativo alterado para zero')
+... elif x == 0:
+...	print('Zero')
+... elif x == 1:
+...	print('Um')
+... else:
+...	print('Mais')
+Mais
+
+Pode haver zero ou mais partes elif, e a parte else eh opcional. A palavra-chave 'elif' eh uma abreviacao para 'else if', e eh util para evitar indentacao excessiva. Uma sequencia if ... elif ... elif ... substitui as instrucoes switch ou case, encontramos em outras linguagens.
+
+Se voce esta comparando o mesmo valor com varias constantes, ou verificando por tipos ou atributos especificos, voce tambem poode achar a instrucao match util. Para mais detalhes veja Instrucoes match.
+
+
+
+Mais ferramentas de controle de fluxo.
+
+Assim como a instrucao while que acabou de ser apresentada, o Python usa mais algumas que encontraremos neste capitulo.
+
+4.1 Instrucoes if
+
+Provavelmente a mais conhecida instrucao de controle de fluxo eh o if. Por exemplo:
+
+>>> x = int(input("Insira um numero inteiro: "))
+Insira um numero inteiro: 42
+>>> if x < 0:
+...	x = 0
+...	print('Negativo alterado para zero')
+... elif x == 0:
+...	print('Zero')
+... elif x == 1:
+...	print('Um')
+... else:
+...	print('Mais')
+Mais
+
+Pode haver zero ou mais partes elif, e a parte else eh opcional. A palavra-chave 'elif' eh uma abreviacao para 'else if', e eh util para evitar indentacao excessiva. Uma sequencia if ... elif ... elif ... substitui as instrucoes switch ou case, encontramos em outras linguagens.
+
+Se voce esta comparando o mesmo valor com varias constantes, ou verificando por tipos ou atributos especificos, voce tambem poode achar a instrucao match util. Para mais detalhes veja Instrucoes match.
+
+
+
+Mais ferramentas de controle de fluxo.
+
+Assim como a instrucao while que acabou de ser apresentada, o Python usa mais algumas que encontraremos neste capitulo.
+
+4.1 Instrucoes if
+
+Provavelmente a mais conhecida instrucao de controle de fluxo eh o if. Por exemplo:
+
+>>> x = int(input("Insira um numero inteiro: "))
+Insira um numero inteiro: 42
+>>> if x < 0:
+...	x = 0
+...	print('Negativo alterado para zero')
+... elif x == 0:
+...	print('Zero')
+... elif x == 1:
+...	print('Um')
+... else:
+...	print('Mais')
+Mais
+
+Pode haver zero ou mais partes elif, e a parte else eh opcional. A palavra-chave 'elif' eh uma abreviacao para 'else if', e eh util para evitar indentacao excessiva. Uma sequencia if ... elif ... elif ... substitui as instrucoes switch ou case, encontramos em outras linguagens.
+
+Se voce esta comparando o mesmo valor com varias constantes, ou verificando por tipos ou atributos especificos, voce tambem poode achar a instrucao match util. Para mais detalhes veja Instrucoes match.
+
+4.2. Instrucoes for
+
+A instrucao for em Python eh um pouco diferente do que costuma ser em C ou Pascal. Ao inves de sempre iterar sobre uma progressao aritmetica de numeros (como no Pascal), ou permitir ao usuario definir o passo de iteracao e a condicao de parada (como C), a instrucao for do Python itera sobre os itens de qualquer sequencia (seja uma lista ouuma string), na ordem que aparecem na sequencia. Por exemplo:
+
+>>> # Mede algumas strings:
+>>> palavras = ['gato', 'janela', 'defenestrar']
+>>> for p in palavras:
+...	print(p, len(p))
+...
+gato 4
+janela 6
+defenestrar 11
+
+Codigo que modifica uma colecao sobre a qual esta iterando pooode ser inseguro. No lugar disso, usualmente voce deve iterar sobre uma copia da colecao ou criar uma nova colecao:
+
+# Cria uma amostra da colecao
+users = {'Hans': ' active', 'Eleonore': "inactive', '#tgb': 'active'}
+
+# Estrategia: iterarpor uma copia
+for user, status in users.copy().items():
+	if status == 'inactive':
+		del users[user]
+
+# Estrategia: criar uma nova colecao
+active_users = {}
+for user, status in users.items():
+	if status == 'active':
+		active_users[user] = status
+
+4.3 A funcao range()
+
+Se voce precisa iterar sobre sequencias numericas, a funcao embutida range() eh a resposta. Ela gera progressoes aritmeticas:
+
+>>> for i in range(5):
+...	print(i)
+...
+0
+1
+2
+3
+4
+
+O ponto de parada fornecido nunca eh incluido na lista; range(10) gera uma lista com 10 valores, exatamente os indices validos para uma sequencia de comprimento 10. Eh possivell iniciar o intervalo com outro numero, ou alterar a razao da progressao (inclusive com passo negativo):
+
+>>> list(range(5, 10))
+[5, 6, 7, 8, 9]
+
+>>> list(range(0, 10, 3))
+[0, 3, 6, 9]
+
+>>> list(range(-10, -100, -30))
+[-10, -40, -70]
+
+Para iterar sobre os indices de uma sequencia, combine range() e len() da seguinte forma:
+
+>>> a = ['Maria', 'tinha', 'um', 'carneirinho']
+>>> for i in range(len(a)):
+...	print(i, a[i])
+...
+0 Maria
+1 tinha
+2 um
+3 carneirinho
+
+Na maioria dos casos, porem, eh mais conveniente usar a funcao enumerate(), veja Tecnicas de iteracao.
+
+Uma coisa estranha acontece se voce imprime um intervalo:
+
+>>> range(10)
+range(0, 10)
+
+Em muitos aspectos, o objeto retornado pela funcao range() se comporta como se fosse uma lista, mas na verdade nao eh. Eh um objeto que retorna os itens sucessivos da sequencia desejada quando voce itera sobre a mesma, mas na verdade ele nao gera a lista, economizando espaco.
+
+Dizemos que um objeto eh iteravel, isso eh, candidato a ser alvo de uma funcao ou construcao que espera alguma coisa capaz de retornar sucessivamente seus elementos um de cada vez ate ser esgotado. Nos vimos que a instrucao for eh um exemplo de construcao, enquanto que um exemplo de funcao que recebe um iteravel eh sum():
+
+>>> sum(range(4)) # 0 + 1 + 2 + 3
+6
+
+Mais tarde, veremos mais funcoes que retornam iteraveis e tomam iteraveis como argumentos. No capitulo Estruturas de dados, iremos discutir list() em mais detalhes.
+
+4.4 Instrucoes break e continue
+
+A instrucao break sai imediatamente do laco de repeticao mais interno, seja for ou while:
+
+>>> for n in range(2, 10):
+...	for x in range(2, n):
+...		if n % x == 0:
+...			print(f"{n} igual a {x} * {n//x}")
+...			break
+...
+4 igual a 2 * 2
+6 igual a 2 * 3
+8 igual a 2 * 4
+9 eguals a 3 * 3
+
+A instrucao continue continua com a propria iteracao do laco:
+
+>>> for num in range(2, 10):
+...	if num % 2 == 0:
+...		print(f"Encontrando um numero par {num}")
+...		continue
+...	print(f"Encontrado um numero impar {num}")
+...
+
+Encontrado um numero par 2
+Encontrado um numero impar 3
+Encontrado um numero par 4
+Encontrado um numero impar 5
+Encontrado um numero par 6
+Encontrado um numero impar 7
+Encontrado um numero par 8
+Encontrado um numero impar 9
+
+4.5 Clausulas else em lacos
+
+Em um laco for ou while a instrucao break pode ser pareada com uma clausula else. Seo laco terminar sem executar o break, a clausula else sera executada.
+
+Em um laco for, a clausula else eh executada apos o laco finalizar a sua iteracao final, ou seja, se nao ocorrer nenhume interrupcao.
+
+Em um laco while, ele eh executado apos a condicao do laco se tornar falsa.
+
+Em qualquer tipo de laco,a clausula else nao eh executada se o laco foi encerrado por um break. Claro,outras maneiras de encerrar o laco mais cedo,, como um return ou umaexcecao levantada, tambem pularao a execucao da clausula else.
+
+Isso eh exemplificado no seguinte laco for, que procura por numeros primos:
+
+>>> for n in range(2, 10):
+...	for x in range(2, n):
+...		if n % x == 0:
+...			print(n, 'igual a', x, '*', n//x)
+...	else:
+...		# a iteracao passou direto sem encontrar um fator
+...		print(n, 'eh um numero primo')
+...
+2 eh um numero primo
+3 eh um numero primo
+4 igual a 2 * 2
+5 eh um numero primo
+6 igual a 2 * 3
+7 eh um numero primo
+8 igual a 2 * 4
+9 igual a 3 * #
+
+(Sim, este eh o codigo correto. Observen atentamente: a clausula else pertence ao laco for, nao ah instrucao if.)
+
+Uma maneira de pensar na clausula else eh imagina-la pareada com o if dentro do laco. Conforme o laco eh executado, ele executara uma sequencia como if/if/if/else. O if esta dentro do laco, encontrado varias vezes. Se a consicao for verdadeira, um break acontecera. Se a condicao nunca for verdadeira, a clausula else fora do laco sera executada.
+
+Quando usado em um laco, a clausula else temmais em comum com a clausula else em uma instrucao try do que com a de instrucoes if: a clausula else de uma instrucao try eh executada quando nao ocorre excecao, e a clausula else de um laco eh executada quando nao ocorre um break. Para mais informacoes sobre instrucao try e excecoes veja Tratamento de excecoes.
+
+ vezes. Se a consicao for verdadeira, um break acontecera. Se a condicao nunca for verdadeira, a clausula else fora do laco sera executada.
+
+Quando usado em um laco, a clausula else temmais em comum com a clausula else em uma instrucao try do que com a de instrucoes if: a clausula else de uma instrucao try eh executada quando nao ocorre excecao, e a clausula else de um laco eh executada quando nao ocorre um break. Para mais informacoes sobre instrucao try e excecoes veja Tratamento de excecoes.
+
+ vezes. Se a consicao for verdadeira, um break acontecera. Se a condicao nunca for verdadeira, a clausula else fora do laco sera executada.
+
+Quando usado em um laco, a clausula else temmais em comum com a clausula else em uma instrucao try do que com a de instrucoes if: a clausula else de uma instrucao try eh executada quando nao ocorre excecao, e a clausula else de um laco eh executada quando nao ocorre um break. Para mais informacoes sobre instrucao try e excecoes veja Tratamento de excecoes.
+
+ vezes. Se a consicao for verdadeira, um break acontecera. Se a condicao nunca for verdadeira, a clausula else fora do laco sera executada.
+
+Quando usado em um laco, a clausula else temmais em comum com a clausula else em uma instrucao try do que com a de instrucoes if: a clausula else de uma instrucao try eh executada quando nao ocorre excecao, e a clausula else de um laco eh executada quando nao ocorre um break. Para mais informacoes sobre instrucao try e excecoes veja Tratamento de excecoes.
+
+ vezes. Se a consicao for verdadeira, um break acontecera. Se a condicao nunca for verdadeira, a clausula else fora do laco sera executada.
+
+Quando usado em um laco, a clausula else temmais em comum com a clausula else em uma instrucao try do que com a de instrucoes if: a clausula else de uma instrucao try eh executada quando nao ocorre excecao, e a clausula else de um laco eh executada quando nao ocorre um break. Para mais informacoes sobre instrucao try e excecoes veja Tratamento de excecoes.
+
+ 
+4.6.Instrucoes pass
+
+A instrucao pass nao faz nada. Pode ser usada quando a sintaxe exige uma instrucao, mas a semantica do programa nao requer nenhuma acao. Por exemplo:
+
+>>> while True:
+...	pass # Ocupado, aguardando interrupcao por teclado (Ctrl+C)
+...
+
+Isto eh usado muitas vezes para se definir classes minimas:
+
+>>> class MinhaClasseVazia:
+...	pass
+...
+
+Outra ocasiao em que o pass pode ser usado eh como um substituto temporario para uma funcao ou bloco condicional, quando se esta trabalhando com codigo novo, ainda indefinido, permitindo que mantenha-se o pensamento num nivel mais abstrato. O pass eh silenciosamente ignorado:
+
+>>> def initlog(*args):
+...	pass # Lembre-se de implementar isso!
+...
+
+Para este ultimo caso, muitas pessoas usam o literal de reticencias ... em vez de pass. Este uso nao tem significado especial para Python e nao faz parte da definicao da linguagem (voce pode usar qualquer expressao constante aqui), mas ... tambem eh usado convencionalmente como um espaco reservado. Consulte O Objeto Ellipsis.
+
+4.7 Instrucoes match
+
+Uma instrucao match pega uma expressao e compara seu valor com padroes sucessivos fornecidos como um ou mais blocos de case. Isso eh superficialmente semelhante a uma instrucao switch em C, Java ou JavaScript (e muitas outras linguagens), mas muito mais parecido com a correspondencia de padroes em linguagens como Rust ou Haskell. Apenas o primeiro padrao que corresponder sera executado, podendo tambem extrair componentes (elementos de sequencia ou atributos de objetos) do valor para variaveis. Se nenhum caso corresponder, nenhuma das ramificacoes sera executada.
+
+A forma mais simples compara um valor de assunto com um ou mais literais:
+
+def http_error(status):
+	match status:
+		case 400:
+			return "Bad request"
+		case 404:
+			return "Not found"
+		case 418:
+			return "I'm a teapot"
+		case _:
+			return "Something's wrong with the internet"
+		
+Observe o ultimo bloco: o "nome da variavel" _ atua como um curinga e nunca falha em corresponder.
+
+Voce pode combinar varios literais em um unico padrao usando | ("ou"):
+
+case 401 | 403 | 404:
+	return "Nao permitido"
+
+Os padroes podem se parecer com atribuicoes de desempacotamento e podem ser usados para vincular variaveis:
+
+# ponto eh uma tupla (x, y)
+match ponto:
+	case (0, 0):
+		print("Origem")
+	case (0, y):
+		print(f"Y={y}")
+	case (x, 0):
+		print(f"X={x}")
+	case (x, y):
+		print(f"X={x}, Y={y}")
+	case _:
+		raise ValueError("Nao eh um ponto")
+
+Estude isso com cuidado! O primeiro padrao tem dois literais e pode ser considerado uma extensao do padrao literal mostrado acima. Mas os proximos dois padroes combinam um literal e uma variavel, e a variavel vincula um valor do assunto (ponto). O quarto padrao captura dos valores, o que o torna conceitualmente semelhante a atribuicao de desenpacotamento (x, y) = ponto.
+
+Se voce estiver usando classes para estruturar seus dados, voce pode usar o nome da classe seguido por uma lista de argumentos semelhante a um construtor, mas com a capacidade de capturar atributos em variaveis:
+
+class Ponto:
+	def __init__(self, x, y):
+		self.x = x
+		self.y = y
+
+def onde_esta(ponto):
+	match ponto:
+		case Ponto(x=0, y=0):
+			print("Origem")
+		case Ponto(x=0, y=y):
+			print(f"Y={y}")
+		case Ponto(x=x, y=0):
+			print(f"X={x}")
+		case Ponto():
+			print("Em outro lugar")
+		case _:
+			print("Nao eh um ponto")
+
+Voce pode usar parametros posicionais com algumas classes embutidas que fornecem uma ordem para seus atributos (por exemplo, classes de dados). Voce tambem pode definir uma posicao especifica para atributos em padroes configurando o atributo especial __match_args__ em seuas classes. Se for definido como ("x", "y"), os seguintes padroes sao todos equivalentes (e todos vinculam o atributo y a variavel var):
+
+Ponto(1, var)
+Ponto(1, y=var)
+Ponto(x=1, y=var)
+Ponto(y=var, x=1)
+
+Uma maneira recomendada de ler padroes eh ve-los como uma forma estendida do que voce colocaria a esquerda de uma atribuicao, para entender quais variaveis seriam definidas para que. Apenas os nomes autonomos (como var acima) sao atribuidos por uma instrucao de correspondencia. Nomes pontilhados (como foo.bar), nomes de atributos (o x= e y= acima) ou nomes de classes (reconhecidos pelo "(...)" proximo a eles, como Ponto acima) nunca sao atribuidos.
+
+Os padroes podem ser aninhados arbitrariamente. Por exemplo, se tivermos uma pequena lista de Pontos, com __match_args__ adicionado, poderiamos corresponde-la assim:
+
+class Ponto:
+	__match_args__ = ('x', 'y')
+	def __int__(self, x, y):
+		self.x = x
+		self.y = y
+
+match pontos:
+	case []:
+		print("Sem pontos")
+	case [Ponto(0, 0)]:
+		print("A origem")
+	case [Ponto(x, y)]:
+		print(f"Ponto unico {x}, {y}")
+	case [Ponto(0, y1), Ponto(0, y2)]:
+		print(f"Dois do eixo Y em {y1}, {y2}")
+	case _:
+		print("Outra coisa")
+
+Podemos adicionar uma clausula if a um padrao, conhecido como "guarda". Se a guarda for falsa, match continua para tentar o proximo bloco de caso. Observe que a captura de valor ocorre antes que a guarda seja avaliada:
+
+match ponto:
+	case Ponto(x, y) if x == y:
+		print(f"Y=X at {x}")
+	case Ponto(x, y):
+		print(f"Nao esta na diagonal")
+
+Varios outros recursos importantes desta instrucao:
+
+. Assim como desempacotar atribuicoes, os padroes de tupla e lista tem exatamente o mesmo significado e realmente correspondem a sequencias arbritarias. Uma excecao importante eh que eles nao correspondem a iteradores ou strings.
+
+. Os padroes de sequencia tem suporte ao desempacotamento estendido: [x, y, *rest] e (x, y, *rest) funcionam de forma semelhante ao desempacotamento de atribuicoes. O nome depois de * tambem pode ser _, entao (x, y, *_) corresponde a uma sequencia de pelo menos dois itens sem ligar os itens restantes.
+
+. Padroes de mapeamento: {"bandwidth": b, "latency": '} captura os valores "bandwidth" e "latency" de um dicionario. Diferente dos padroes de sequencia, chaves extra sao ignoradas. Um desempacotamento como **rest tambem eh permitido. (Mas **_ seria redundante, entao nao eh permitido.)
+
+. Subpadroes podem ser capturados usando a palavra reservada as:
+
+case (Ponto(x1, y1), Ponto(x2, y2) as p2): ...
+
+Vai capturar o segundo elemento da entrada como p2 (se a entrada for uma sequencia de dois pontos)
+
+. A maioria dos literais sao comparados por igualdade, no entanto os singletons True, False e None sao comparados por identidade.
+
+. Padroes podem usar constantes nomeadas. Estas devem ser nomes pontilhados para prevenir que sejam interpretadas como variaveis de captura:
+
+from enum import Enum
+class Cor(Enum):
+	VERMELHO = 'vermelho'
+	VERDE = 'verde'
+	AZUL = 'azul'
+
+cor = Cor(input("Insira sua escolha de 'vermelho, 'azul' ou 'verde': "))
+match color:
+    	case Cor.VERMELHO:
+        	print("Eu vejo vermelho!")
+    	case Cor.VERDE:
+        	print("Grama é verde")
+    	case Cor.AZUL:
+       		print("O céu é azul :)")
+
+Para uma explicacao mais detalhada e exemplos adicionais, voce pode olhar PEP 636 que foi escrita em formato de tutorial.
+
+4.8 Definindo funcoes
+
+Podemos criar uma funcao que escreve a serie de Fibonacci ate um limite arbitrario:
+
+>>> def fib(n):	# escreve serie de Fibonacci menor que n
+...	"""Imprime uma serie de Fibonacci menor que n."""
+...	a, b = 0, 1
+...	while a < n:
+...		print(a, end=' ')
+...		a, b = b, a+b
+...	print()
+...	
+>>> # Agora chamamos a funcao que acabamos de definir:
+>>> fib(2000)
+0 1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987 1597
+
+A palavra reservada def inicia a definicao de uma funcao. Ela deve ser seguida do nome da funcao e da lista de parametros formais entre parenteses. As instrucoes que formam o corpo da funcao comecam na linha seguinte e devem ser indentados.
+
+Opcionalmente, a primeira linha do corpo da funcao pode ser uma literal string, cujo proposito eh documentar a funcao. Se presente, essa string chama-se docstring. (Ha mais informacao sobre docstrings na secao Strings de documentacao). Ecistem ferramentas que utilizam docstrings para produzir automaticamente documentacao online ou para imprimir, ou ainda, permitir que o usuario navegue interativamente pelo codigo. Eh uma boa pratica incluir sempre docsrings em suas funcoes, portanto, tente fazer isso um habito.
+
+A execucao de uma funcao cria uma nova tabela de simbolos para as variaveis locais da funcao. Mais precisamente, todas as atribuicoes de variaveis numa funcao sao armazenadas na tabela de simbolos local; referencias a variaveis sao buscadas primeiro na tabela de simbolos local, em seguida na tabela de simbolos locais das funcoes delimitadoras ou circundantes, depois na tabela de simbolos global e, finalmente, na tabela de nomes da propria linguagem. Embora possam ser referenciadas, variaveis globais e de funcoes externas nao podem ter atribuicoes ( a menos que seja utilizada a instrucao global, para variaveis globais, ou nonlocal, para variaveis de funcoes externas).
+
+Os parametros reais (argumentos) de uma chamada de funcao sao introduzidos na tabela de simbolos local da funcao no momento da chamada; portanto, argumentos sao passados por valor (onde o valor eh sempre uma referencia para objeto, nao o valor do objeto). Quando uma funcao chama outra funcao, ou chama a si mesma recursivamente, uma nova tabela de simbolos eh criada para tal chamada.
+
+Uma definicao de funcao associa o nome da funcao com o objeto funcao na tabela de simbolos atual. O interpretador reconhece o objeto apontado pelo nome como uma funcao definida pelo usuario. Outros nomes tambem podem apontar para o mesmo objeto funcao e tambem pode ser uados pra acessa a funcao:
+
+>>> fib
+<function fib at 10042ed0>
+>>> f = fib
+>>> f(100)
+0 1 1 2 3 5 8 13 21 34 55 89
+
+Conhecendo outras linguagens, pode-se questionar que fib nao eh uma funcao, mas um procedimento, pois ela nao devolve um valor. Na verdade, mesmo funcoes que nao usam a instrucao return devolvem um valor, ainda que pouco interessante. Esse valor eh chamado None (eh um nome embutido). O interpretador interativo evita escrever None quando ele eh o unico resultado de uma expressao. Mas 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

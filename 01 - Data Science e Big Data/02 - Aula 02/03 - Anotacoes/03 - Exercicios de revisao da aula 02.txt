@@ -1,0 +1,40 @@
+'03 - Exercicios de revisao da aula 02.txt'
+
+--------------------------------------------------------------------------------
+3. EXERCÍCIOS DE REVISÃO DA AULA 02
+--------------------------------------------------------------------------------
+[EXERCÍCIO 1 - PRODUÇÃO X CONSUMO DE MÁQUINAS]
+Máquina   | Produção (peças/turno) | Energia (kWh/turno)
+----------+------------------------+--------------------
+Máquina A | 1250                   | 420
+Máquina B | 1380                   | 465
+Máquina C | 1190                   | 390
+Máquina D | 1450                   | 510
+Máquina E | 1320                   | 405
+
+Perguntas:
+a) Qual máquina produziu mais? (Máquina D - 1450)
+b) Qual máquina consome menos energia? (Máquina C - 390 kWh)
+c) Qual foi a produção média das máquinas? (1318 peças)
+d) Qual foi o consumo médio de energia? (438 kWh)
+e) Ordene as máquinas da maior para a menor produção. (D, B, E, A, C)
+f) Crie a coluna eficiencia = producao / energia.
+g) Melhor eficiência: Máquina E (~3.26 peças/kWh) ou C (~3.05)? (Máquina E: 1320/405 = 3.259)
+h) Existe relação entre quantidade produzida e quantidade de peças defeituosas?
+
+[EXERCÍCIO 2 - LOGÍSTICA DE VIAGENS]
+Base `viagens_por_dia_100.csv` (Campos: data, dia_semana, quantidade_viagens, distancia_total_km)
+a) Total de viagens no período?
+b) Qual dia apresentou a maior quantidade de viagens?
+c) Qual a média diária de viagens realizadas?
+d) Em qual mês foi registrada a maior quantidade total de viagens?
+e) Existe correlação entre quantidade de viagens e distância total percorrida?
+
+[EXERCÍCIO 3 - DESEMPENHO COMERCIAL]
+Base `vendas_mensais_100.csv` (Campos: mes, produto, unidades_vendidas, preco_unitario_rs, faturamento_rs)
+a) Total de unidades vendidas no período?
+b) Qual mês apresentou o maior faturamento?
+c) Qual foi o faturamento total do Produto A?
+d) Qual ano apresentou a maior quantidade de unidades vendidas?
+e) Existe relação entre o preço unitário do produto e as unidades vendidas?
+

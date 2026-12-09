@@ -1,0 +1,11 @@
+'04 - Referencias basicas.txt'
+
+--- REFERÊNCIAS BÁSICAS ---
+
+
+
+- MCKINNEY, W. - Python para análise de dados: Tratamento de dados com Pandas, NumPy e IPython. Novatec, 2019.
+
+- MENEZES, N. N. C. - Introdução à Programação com Python: Algoritmos e Lógica de Programação para Iniciantes. 3 ed. Novatec, 2019.
+
+- GRUS, J. - Data Science do zero: Primeiras regras com o Python. Alta Books, 2018.

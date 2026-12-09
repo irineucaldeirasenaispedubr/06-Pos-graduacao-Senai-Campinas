@@ -1,0 +1,16 @@
+'19 - Listas (List) - Exemplo 6: Listas com estruturas de repetição.txt'
+
+# Ex 6: Cadastrando vendas e verificando se atingiram a meta
+vendas = [] # Cria a lista chamada vendas
+
+for i in range(5): # Solicita ao usuário que digite o valor da venda e adiciona à lista
+    valor = float(input("Digite o valor da venda: ")) # Lê o valor da venda do usuário
+    vendas.append(valor) # Adiciona o valor da venda à lista
+
+print("Vendas cadastradas:", vendas) # Exibe a lista de vendas cadastradas no terminal
+
+for valor in vendas: # Verifica se cada venda atingiu a meta de R$ 300,00
+    if valor >= 300: # Verifica se o valor da venda é maior ou igual a 300
+        print(f"Venda acima da meta: R$ {valor:.2f}") # Exibe no terminal que a venda atingiu a meta com duas casas decimais
+    else: # Caso contrário
+        print(f"Venda abaixo da meta: R$ {valor:.2f}") # Exibe no terminal que a venda não atingiu a meta com duas casas decimais

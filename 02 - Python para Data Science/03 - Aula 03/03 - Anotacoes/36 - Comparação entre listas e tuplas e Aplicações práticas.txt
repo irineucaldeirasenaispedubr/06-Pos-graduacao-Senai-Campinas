@@ -1,0 +1,27 @@
+'36 - Comparação entre listas e tuplas e Aplicações práticas.txt'
+
+--------------------------------------------------------------------------------
+Característica               | Lista            | Tupla
+-----------------------------|------------------|-----------------
+Sintaxe                      | []               | ()
+Mutável                      | Sim              | Não
+Permite adicionar elementos  | Sim              | Não
+Permite remover elementos    | Sim              | Não
+Permite modificar elementos  | Sim              | Não
+Permite valores duplicados   | Sim              | Sim
+Acesso por índice            | Sim              | Sim
+Permite utilizar for         | Sim              | Sim
+Consumo de memória           | Geralmente maior | Geralmente menor
+Quantidade de métodos        | Maior            | Menor
+
+Exemplos de aplicações práticas:
+- Histórico de vendas -> Lista
+- Cadastro de clientes -> Lista
+- Leituras de sensores industriais -> Lista
+- Produtos no carrinho de compras -> Lista
+- Histórico de temperaturas -> Lista
+- Dias da semana -> Tupla
+- Meses do ano -> Tupla
+- Coordenadas geográficas (latitude, longitude) -> Tupla
+- Resolução de uma imagem (largura, altura) -> Tupla
+- Componentes de uma cor RGB -> Tupla

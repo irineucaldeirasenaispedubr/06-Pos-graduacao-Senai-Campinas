@@ -1,0 +1,19 @@
+'03 - Tipos de aprendizado de maquina.txt'
+
+--------------------------------------------------------------------------------
+3. TIPOS DE APRENDIZADO DE MÁQUINA
+--------------------------------------------------------------------------------
+1. Supervisionado:
+   - Dados possuem respostas conhecidas (rótulos/target).
+   - O algoritmo aprende a prever essas respostas.
+   - Exemplo: Classificar máquinas como eficientes ou ineficientes.
+
+2. Não Supervisionado:
+   - Os dados NÃO possuem respostas previamente definidas.
+   - O algoritmo procura padrões ou agrupamentos (clusters).
+   - Exemplo: Agrupar máquinas com consumos energéticos semelhantes.
+
+3. Aprendizado por Reforço (Reinforcement Learning):
+   - Um agente aprende tomando decisões e recebendo recompensas (+) ou penalidades (-).
+   - Exemplo: Um robô aprender a percorrer um ambiente evitando obstáculos.
+

@@ -1,0 +1,178 @@
+================================================================================
+          PÓS-GRADUAÇÃO DATA SCIENCE E BIG DATA NA INDÚSTRIA - UNISENAI
+================================================================================
+Disciplina : Data Science e Big Data na Indústria
+Aula       : 03 - Machine Learning, Pré-Processamento e Classificação
+Professor  : Me. Daniel Vieira
+E-mail     : danielvieira2006@gmail.com
+LinkedIn   : Daniel Vieira
+Instagram  : @prof.daniel.vieira95
+================================================================================
+
+--------------------------------------------------------------------------------
+1. ETAPAS DE UM PROJETO DE DATA SCIENCE
+--------------------------------------------------------------------------------
+1. Definição do Problema : Contexto, objetivos, questões de pesquisa e entregas.
+2. Preparação           : Coleta, levantamento de dados, tratamento, limpeza,
+                          transformação, integração, imagens e carga.
+3. Escolha do Algoritmo : Classificação, regressão, agrupamento, associação
+                          e redução de dimensionalidade.
+4. Teste e Avaliação    : Métricas, validação, comparação e ajuste de
+                          hiperparâmetros.
+5. Visualização / Interp: Gráficos, relatórios, painéis, interpretação dos
+                          resultados e recomendações.
+
+--------------------------------------------------------------------------------
+2. O QUE É MACHINE LEARNING E COMO FUNCIONA
+--------------------------------------------------------------------------------
+Definição: Área da Inteligência Artificial (IA) que permite aos computadores
+aprender padrões a partir de dados e utilizá-los para realizar previsões,
+classificações ou identificar comportamentos, sem regras programadas explicitamente.
+
+Fluxo de Funcionamento:
+  Dados (Histórico) --> Algoritmo (Treinamento) --> Modelo (Aprendizado) --> Previsão
+
+Diferença entre Programação Tradicional e Machine Learning:
+- Programação Tradicional : Dados + Regras programadas  --> Resultado
+- Machine Learning         : Dados + Resultados conhecidos --> Treinamento --> Modelo
+                            Novos dados + Modelo aprendido --> Previsão
+
+--------------------------------------------------------------------------------
+3. TIPOS DE APRENDIZADO DE MÁQUINA
+--------------------------------------------------------------------------------
+1. Supervisionado:
+   - Dados possuem respostas conhecidas (rótulos/target).
+   - O algoritmo aprende a prever essas respostas.
+   - Exemplo: Classificar máquinas como eficientes ou ineficientes.
+
+2. Não Supervisionado:
+   - Os dados NÃO possuem respostas previamente definidas.
+   - O algoritmo procura padrões ou agrupamentos (clusters).
+   - Exemplo: Agrupar máquinas com consumos energéticos semelhantes.
+
+3. Aprendizado por Reforço (Reinforcement Learning):
+   - Um agente aprende tomando decisões e recebendo recompensas (+) ou penalidades (-).
+   - Exemplo: Um robô aprender a percorrer um ambiente evitando obstáculos.
+
+--------------------------------------------------------------------------------
+4. PRINCIPAIS ALGORITMOS E APLICAÇÕES INDUSTRIAIS
+--------------------------------------------------------------------------------
+- Regressão Linear          : Prever consumo de energia (kWh).
+- Regressão Logística       : Classificar operação eficiente ou ineficiente.
+- Árvore de Decisão / Forest : Identificar máquinas com risco de falha.
+- Support Vector Machine    : Classificar manutenção preditiva com múltiplos atributos.
+- K-Means                   : Agrupar máquinas por comportamento operacional.
+- Redes Neurais Artificiais  : Identificar peças defeituosas por Visão Computacional.
+
+--------------------------------------------------------------------------------
+5. MÉTRICAS DE AVALIAÇÃO DE MODELOS DE CLASSIFICAÇÃO
+--------------------------------------------------------------------------------
+Matriz de Confusão:
+                  | Predito Positivo         | Predito Negativo
+------------------+--------------------------+--------------------------
+Real Positivo     | VP (Verdadeiro Positivo) | FN (Falso Negativo)
+Real Negativo     | FP (Falso Positivo)      | VN (Verdadeiro Negativo)
+
+Fórmulas das Métricas:
+- Acurácia  = (VP + VN) / (VP + VN + FP + FN)
+- Precisão  = VP / (VP + FP)   [Evita alarmes falsos]
+- Recall    = VP / (VP + FN)   [Evita deixar passar casos críticos]
+- F1-Score  = 2 * (Precisão * Recall) / (Precisão + Recall)
+
+--------------------------------------------------------------------------------
+6. EXEMPLO PRÁTICO 1: ÁRVORE DE DECISÃO E RANDOM FOREST (20 MÁQUINAS)
+--------------------------------------------------------------------------------
+# Script: exemplo1_arvore_rf.py
+
+import pandas as pd
+from sklearn.tree import DecisionTreeClassifier, plot_tree
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.model_selection import train_test_split
+from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score
+
+# Dados
+dados = {
+    "producao": [1000, 500, 1200, 400, 1100, 300, 950, 450, 1050, 550,
+                 1300, 600, 1150, 350, 900, 650, 1250, 480, 1080, 520],
+    "energia":  [200, 250, 240, 300, 220, 280, 210, 270, 230, 310,
+                 260, 290, 235, 260, 195, 320, 250, 295, 225, 275],
+    "eficiente": [1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0]
+}
+df = pd.DataFrame(dados)
+
+X = df[["producao", "energia"]]
+y = df["eficiente"]
+
+X_treino, X_teste, y_treino, y_teste = train_test_split(
+    X, y, test_size=0.20, random_state=42, stratify=y
+)
+
+# Treino da Árvore de Decisão
+modelo_arvore = DecisionTreeClassifier(random_state=42)
+modelo_arvore.fit(X_treino, y_treino)
+
+# Treino do Random Forest
+modelo_rf = RandomForestClassifier(n_estimators=100, random_state=42)
+modelo_rf.fit(X_treino, y_treino)
+
+print("Previsão nova máquina (produção=900, energia=210):")
+nova_maquina = pd.DataFrame({"producao": [900], "energia": [210]})
+print("Árvore de Decisão:", "Eficiente" if modelo_arvore.predict(nova_maquina)[0] == 1 else "Ineficiente")
+print("Random Forest    :", "Eficiente" if modelo_rf.predict(nova_maquina)[0] == 1 else "Ineficiente")
+
+--------------------------------------------------------------------------------
+7. EXEMPLO PRÁTICO 2: PIPELINES, TRATAMENTO DE NULOS E CONSUMO ENERGÉTICO
+--------------------------------------------------------------------------------
+Base de Dados: `consumo_energetico_alunos.csv` (5.050 registros)
+Campos: timestamp, turno, producao_unidades, temperatura_ambiente_c,
+        maquinas_ativas, horas_operacao_turno, consumo_kwh
+
+Pontos Principais de Pré-processamento:
+- Imputação de Nulos : Média (distribuição simétrica) vs. Mediana (com outliers/assimétrica).
+- Regra do Pipeline  : O `SimpleImputer` aprende as medianas APENAS no conjunto de treino.
+- Encoder            : Uso de `OneHotEncoder` para variáveis categóricas (como `turno`).
+- Target Categórico  : `consumo_alto` = 1 se `consumo_kwh` > 400, senão 0.
+
+# Script: exemplo2_pipeline_consumo.py
+
+import pandas as pd
+from sklearn.model_selection import train_test_split
+from sklearn.impute import SimpleImputer
+from sklearn.preprocessing import OneHotEncoder
+from sklearn.compose import ColumnTransformer
+from sklearn.pipeline import Pipeline
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.metrics import classification_report
+
+df = pd.read_csv('consumo_energetico_alunos.csv')
+
+# Criação do rótulo histórico
+df["consumo_alto"] = (df["consumo_kwh"] > 400).astype(int)
+
+numericas = ["producao_unidades", "temperatura_ambiente_c", "maquinas_ativas", "horas_operacao_turno"]
+categoricas = ["turno"]
+
+X = df[numericas + categoricas]
+y = df["consumo_alto"]
+
+X_treino, X_teste, y_treino, y_teste = train_test_split(
+    X, y, test_size=0.20, random_state=42, stratify=y
+)
+
+# Construção do Preprocessamento via ColumnTransformer
+preprocessamento = ColumnTransformer([
+    ("num", SimpleImputer(strategy="median"), numericas),
+    ("cat", OneHotEncoder(handle_unknown="ignore"), categoricas)
+])
+
+# Pipeline completo com Random Forest
+modelo_rf = Pipeline([
+    ("preparacao", preprocessamento),
+    ("floresta", RandomForestClassifier(n_estimators=100, max_depth=5, random_state=42))
+])
+
+modelo_rf.fit(X_treino, y_treino)
+previsoes_rf = modelo_rf.predict(X_teste)
+
+print(classification_report(y_teste, previsoes_rf, target_names=["Baixo", "Alto"]))
+================================================================================

@@ -1,0 +1,32 @@
+'73 - Dashboard e Protótipo do Projeto Final.txt'
+
+Bibliotecas utilizadas no dashboard:
+- pandas
+- plotly
+- streamlit
+- scikit-learn
+
+Exemplo de configuração inicial do código (app.py):
+import streamlit as st
+import pandas as pd
+import plotly.express as px
+from sklearn.cluster import KMeans
+from sklearn.preprocessing import StandardScaler
+
+st.set_page_config(
+    page_title="S&M Business Analytics",
+    page_icon="📊",
+    layout="wide"
+)
+
+Funcionalidades exibidas nos exemplos de Dashboard:
+1. S&M Business Analytics (Vendas):
+   - Upload de arquivo (ex: vendas_industriais_500.csv - 500 registros, 5 colunas).
+   - Filtros de mês (ex: 2018-06) e slider para número de clusters (K = 2).
+   - KPIs: Faturamento mensal (R$ 244180.52), Unidades vendidas (604), Produtos diferentes (5).
+   - Gráficos de barras (unidades vendidas por produto), pizza (participação no faturamento), Método do Cotovelo (Inércia vs. Número de clusters) e Dispersão com K-Means (faturamento_rs vs. unidades_vendidas).
+
+2. S&M Industry Analytics (Protótipo do Projeto Final - Monitoramento de máquinas):
+   - Base de dados: maquinas.csv, filtros de Turno (Todos, Manhã, Tarde, Noite) e Clusters (3).
+   - KPIs: Máquinas (100), Defeituosas (25), Não defeituosas (75), Taxa de falhas (25%).
+   - Gráficos: Produção por turno, Condição das máquinas (Donut chart: 75 normais / 25 falhas) e Dispersão K-Means (Temperatura °C vs. Vibração mm/s, dividido em Cluster 0, Cluster 1 e Cluster 2).

@@ -1,0 +1,84 @@
+'05 - Resultado execucao Etapa 2.py.txt'
+
+============================================================
+ ETAPA 2: PREPARAÇÃO E MINERAÇÃO DE DADOS 
+============================================================
+Pressione [Enter] para carregar o dataset original...
+
+[Info] Dataset carregado com sucesso. Linhas: 5050, Colunas: 8
+Pressione [Enter] para verificar valores ausentes e registos duplicados...
+
+--- Valores Ausentes por Atributo ---
+temperatura_c     52
+vibracao_mm_s     50
+pressao_bar       51
+corrente_a        50
+horas_operacao    51
+dtype: int64
+
+Registos duplicados encontrados: 50
+Pressione [Enter] para aplicar o tratamento de nulos e outliers...
+/home/irineu_caldeira/06 - Pos-graduacao Senai Campinas/06 - Projeto/02 - Scripts_Pandas # Códigos da Etapa 1 e Etapa 2 (Análise exploratória e preparação)/04 - Etapa 2.py:32: ChainedAssignmentError: A value is being set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+Such inplace method never works to update the original DataFrame or Series, because the intermediate object on which we are setting values always behaves as a copy (due to Copy-on-Write).
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' instead, to perform the operation inplace on the original object, or try to avoid an inplace operation using 'df[col] = df[col].method(value)'.
+
+See the documentation for a more detailed explanation: https://pandas.pydata.org/docs/dev/user_guide/migration.html#copy-on-write-cow
+  df[col].fillna(mediana, inplace=True)
+-> Valores ausentes em 'temperatura_c' preenchidos com a mediana: 66.53
+/home/irineu_caldeira/06 - Pos-graduacao Senai Campinas/06 - Projeto/02 - Scripts_Pandas # Códigos da Etapa 1 e Etapa 2 (Análise exploratória e preparação)/04 - Etapa 2.py:32: ChainedAssignmentError: A value is being set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+Such inplace method never works to update the original DataFrame or Series, because the intermediate object on which we are setting values always behaves as a copy (due to Copy-on-Write).
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' instead, to perform the operation inplace on the original object, or try to avoid an inplace operation using 'df[col] = df[col].method(value)'.
+
+See the documentation for a more detailed explanation: https://pandas.pydata.org/docs/dev/user_guide/migration.html#copy-on-write-cow
+  df[col].fillna(mediana, inplace=True)
+-> Valores ausentes em 'vibracao_mm_s' preenchidos com a mediana: 3.03
+/home/irineu_caldeira/06 - Pos-graduacao Senai Campinas/06 - Projeto/02 - Scripts_Pandas # Códigos da Etapa 1 e Etapa 2 (Análise exploratória e preparação)/04 - Etapa 2.py:32: ChainedAssignmentError: A value is being set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+Such inplace method never works to update the original DataFrame or Series, because the intermediate object on which we are setting values always behaves as a copy (due to Copy-on-Write).
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' instead, to perform the operation inplace on the original object, or try to avoid an inplace operation using 'df[col] = df[col].method(value)'.
+
+See the documentation for a more detailed explanation: https://pandas.pydata.org/docs/dev/user_guide/migration.html#copy-on-write-cow
+  df[col].fillna(mediana, inplace=True)
+-> Valores ausentes em 'pressao_bar' preenchidos com a mediana: 6.50
+/home/irineu_caldeira/06 - Pos-graduacao Senai Campinas/06 - Projeto/02 - Scripts_Pandas # Códigos da Etapa 1 e Etapa 2 (Análise exploratória e preparação)/04 - Etapa 2.py:32: ChainedAssignmentError: A value is being set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+Such inplace method never works to update the original DataFrame or Series, because the intermediate object on which we are setting values always behaves as a copy (due to Copy-on-Write).
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' instead, to perform the operation inplace on the original object, or try to avoid an inplace operation using 'df[col] = df[col].method(value)'.
+
+See the documentation for a more detailed explanation: https://pandas.pydata.org/docs/dev/user_guide/migration.html#copy-on-write-cow
+  df[col].fillna(mediana, inplace=True)
+-> Valores ausentes em 'corrente_a' preenchidos com a mediana: 25.68
+/home/irineu_caldeira/06 - Pos-graduacao Senai Campinas/06 - Projeto/02 - Scripts_Pandas # Códigos da Etapa 1 e Etapa 2 (Análise exploratória e preparação)/04 - Etapa 2.py:32: ChainedAssignmentError: A value is being set on a copy of a DataFrame or Series through chained assignment using an inplace method.
+Such inplace method never works to update the original DataFrame or Series, because the intermediate object on which we are setting values always behaves as a copy (due to Copy-on-Write).
+
+For example, when doing 'df[col].method(value, inplace=True)', try using 'df.method({col: value}, inplace=True)' instead, to perform the operation inplace on the original object, or try to avoid an inplace operation using 'df[col] = df[col].method(value)'.
+
+See the documentation for a more detailed explanation: https://pandas.pydata.org/docs/dev/user_guide/migration.html#copy-on-write-cow
+  df[col].fillna(mediana, inplace=True)
+-> Valores ausentes em 'horas_operacao' preenchidos com a mediana: 6120.00
+
+[Aviso] Identificados 25 registos de temperatura > 100°C (outliers). Ajustando para a mediana operacional...
+Pressione [Enter] para calcular a matriz de correlação com a falha...
+
+--- Correlação das Variáveis Operacionais com a Falha ---
+falha             1.000000
+horas_operacao    0.380380
+vibracao_mm_s     0.303423
+temperatura_c     0.207960
+corrente_a        0.163206
+pressao_bar      -0.021724
+Name: falha, dtype: float64
+Pressione [Enter] para exportar o dataset limpo e tratado...
+
+[Sucesso] Dataset tratado exportado para:
+../01 - Dados # Datasets originais e ampliados (ex: CSV de manutenção, base PySpark)/02 - manutencao_preditiva_tratada.csv
+
+============================================================
+ FIM DA ETAPA 2 - Preparação e Mineração concluídas com sucesso! 
+============================================================
+
+Como esta execução, o dataset tratado já deve estar guardado na pasta de dados com o nome 02 - manutencao_preditiva_tratada.csv, pronto para ser utilizado nas próximas fases.
+
+Vamos avançar agora para a Etapa 3 (Modelos de Machine Learning Supervisionado) para começarmos a prever as falhas com base nas variáveis operacionais tratadas.

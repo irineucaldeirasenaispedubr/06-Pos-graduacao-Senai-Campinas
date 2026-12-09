@@ -1,0 +1,33 @@
+'35 - Plotly Express - Gráfico de Setores (px.pie) e Rosca (Donut).txt'
+
+1. Gráfico de setores - px.pie()
+Objetivo: identificar a participação percentual de cada produto no faturamento da empresa.
+
+dados = df.groupby("produto", as_index=False)["faturamento_rs"].sum()
+
+fig = px.pie(
+    dados,
+    names="produto",
+    values="faturamento_rs",
+    title="Participação no faturamento"
+)
+fig.show()
+
+Parâmetros principais:
+- names  : Categorias do gráfico
+- values : Valores utilizados no cálculo das proporções
+- title  : Título
+
+2. Gráfico de rosca - Donut Chart (parâmetro hole)
+É uma variação do gráfico de setores, muito utilizada em dashboards empresariais. O parâmetro hole define o tamanho da abertura central do gráfico.
+
+dados = df.groupby("produto", as_index=False)["unidades_vendidas"].sum()
+
+fig = px.pie(
+    dados,
+    names="produto",
+    values="unidades_vendidas",
+    hole=0.5,
+    title="Distribuição das unidades vendidas"
+)
+fig.show()

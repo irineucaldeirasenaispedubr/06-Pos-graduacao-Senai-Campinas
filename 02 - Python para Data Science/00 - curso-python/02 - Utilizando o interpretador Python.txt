@@ -1,0 +1,152 @@
+'02 - Utilizando o interpretador Python.txt'
+
+Utilizando o interpretador Python.
+
+2.1 Chamando o interpretador.
+
+O interpretador Python eh frequentemente instalado como /usr/local/bin/python3.15 nas maquinas onde esta disponivel; adicionando /usr/local/bin ao caminho de busca da shell de seu Unix torna-se possivel inicia-lo digitando o comando:
+
+python3.15
+
+...no shell. Considerando que a escolha do diretorio aonde o interpretador esta eh uma opcao de instalacao, outros locais sao possiveis, verifique com seu guru de Python ou administrador do sistema local. (Por exemplo, /usr/local/python eh um local alternativo popular).
+
+Em maquinas Windows onde voce instalou Python a partir da Microsoft Store, o comando python3.15 estara disponivel. Se voce tem o lancador_py.exe instalado, voce pode usar o comando py. Veja "Gerenciador de instalacao do Python" para outras maneiras de executar o Python.
+
+Digitar um caractere de fim de arquivo (Control-D no Unix, Control-Z no Windows) diretamente no prompt forca o interpretador a sair com status de saida zero. Se isso nao funcionar, voce pode sair do inperpretador digitando o seguinte comando:
+
+quit().
+
+Os recursos de edicao de linha do interpretador incluem edicao interativa, substituicao de historico e autocompletar codigo na maioria dos sistemas. Talvez a maneira mais rapida de verificar se a edicao da linha de comando eh suportada seja digitar uma palavra no prompt do Python e, em seguida, precionar a seta para a esquerda (ou Control-b). Se o cursor mover-se, tem edicao de linha de comando; consulte o apendice "Edicao de entrada interativa e substituicao de historico" para uma introducao as teclas. Se nada parecer acontecer, ou se uma sequencia com ^[[D ou ^B aparecer, a edicao de linha de comando nao esta disponivel; so podera usar a tecla Backspace para remover caracteres da linha atual.
+
+O interpretador trabalha de forma semelhante a uma shell de Unix: quando chamado com a saida padrao coonectada a um console de terminal, ele le e executa comandos interativamente; quando chamado com um nome de arquivo como argumento, ou com redirecionamento da entrada padrao para ler um arquivo, o interpretadorle e executa o script contido no arquivo.
+
+Uma segunda forma de iniciar o interpretador eh python -c comando [arg] ..., que executa uma ou mais instrucoes especificas na posicao comando, analogamente a opcao de shell -c. Considerando que comandos Python frequentemente tem espacos em branco (ou outros caracteres que sao especiais para a shell) eh aconselhavel que todo o comando esteja entre as aspas.
+
+Alguns modulos Python sao tambem uteis como scripts. Estes podem ser chamados usando python -m modulo [arg] ... que executa o arquivo fonte do modulo como se voce tivesse digitado seu caminho completo na linha de comando.
+
+Quando um arquivo de script eh utilizado, as vezes eh util executa-lo e logo em seguida entrar em modo interativo. Isto pode ser feito acrescentando o argumento -i antes do nome do script.
+
+Todas as opcoes de linha de comando sao descritas em "Linha de comando e ambiente".
+
+2.1.1. Passagem de argumentos
+
+Quando sao de conhecimento do interpretador, o nome do script e demais argumentos da linha de comando da shell sao acessiveis ao proprio script atraves da variavel argv do modulo sys. Pode-se acessar essa lista executando import sys. Essa lista tem sempre ao menos um elemento; quando nenhum script ou argumento for passado para o interpretador, sys.argv[0] sera uma string vazia. Quando o nome do script for '-' (significando entrada padrao), o conteudo de sys.argv '-'. Quando for utilizado -c comando, sys.argv[0] contera '-c'.Quando for utilizado -m modulo, sys.argv[0] contera o caminho completo do modulo localizado.Opcoes especificadas apos -c comando ou -m modulo nao serao consumidas pelo interpretador mas deixadas em sys.argv para serem tratadas pelo comando ou modulo.
+
+2.1.2. Modo interativo
+
+Quando os comandos sao lidos a partir do console, diz-se que o interpretador esta em modo interativo. Nesse modo ele solicita um proximo comando atraves do prompt primario, tipicamente tres sinais de maior (>>>); para linhas de continuacao do comando atual, o prompt secundario padrao eh formado por tres pontos (...). O interpretador exibe uma mensagem de boas vindas, informando seu numero de versao e um aviso de copyright antes de exibir o primeiro prompt:
+
+$ python3.15
+
+Python 3.15 (default, May 7 2025, 15:46:04)
+[GCC 10.2.0] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>>
+
+Linhas de continuacao sao necessarias em construcoes multi-linha. Como exemplo, de uma olhada nesse comando if:
+
+>>> o_mundo_é_plano = True
+>>> if o_mundo_é_plano:
+...	print("Cuidado para nao cair da borda!")
+...
+Cuidado para nao cair da borda!
+
+Para mais informacoes sobre o modo interativo, veja Modo interativo.
+
+2.2. O interpretador e seu ambiente
+
+2.2.1 Edicao de codigo-fonte
+
+Por padrao, arquivos fonte de Python sao tratados com codificacao UTF8. Nessa codificacao, caracteres de muitos idiomas no mundo podem ser usados simultaneamente em literais string, identificadores e comentarios - embora a biblioteca padrao use apenas caracteres ASCII para identificadores, uma convencao que qualquer codigo portavel deve seguir. Para exibir todos os caracteres corretamente, seu editor deve reconhecer que o arquivo eh UTF-8 e deve usar uma fonte com suporte a todos os caracteres no arquivo.
+
+Para declarar uma codificacao diferente da padrao, uma linha de comentario especial deve ser adicionada como primeira linha do arquivo. A sintaxe eh essa:
+
+# -*- coding: encoding -*-
+
+onde enconding eh uma das codecs validas com suporte do Python.
+
+Por exemplo, para declarar que a codificacao Windows -1252 deve ser usada, a primeira linha do seu arquivo fonte deve ser:
+
+# -*- coding: cp1252 -*-
+
+Uma excecao para a regra da primeira linha eh quando o codigo-fonte inicia com uma linha com UNIX "shebang". Nesse caso, a declaracao de codificacao deve ser adicionada como a segunda linha do arquivo. Por exemplo:
+
+#!/usr/bin/env python3
+# -*- coding: cp1252 -*-
+
+Notas de rodape
+
+[1] No Unix, o interpretador Python 3.x nao eh instalado por padrao com o executavel nomeado python, entao nao vai conflitar com um executavel Python 2.x instalado simultaneamente.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

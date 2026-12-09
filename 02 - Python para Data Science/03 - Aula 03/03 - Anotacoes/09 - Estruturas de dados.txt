@@ -1,0 +1,9 @@
+'09 - Estruturas de dados.txt'
+
+As principais estruturas de dados nativas do Python são: lista, tupla, dicionário e conjunto.
+Sendo a lista, a tupla e o dicionário as principais utilizadas em Data Science.
+
+1. Lista: Ordenada e mutável -> Ex: [100, 200, 300]
+2. Tupla: Ordenada e imutável -> Ex: (101, 'Mouse')
+3. Dicionário: Chave e valor -> Ex: {'preco': 150}
+4. Conjunto: Elementos únicos -> Ex: {100, 200, 300}

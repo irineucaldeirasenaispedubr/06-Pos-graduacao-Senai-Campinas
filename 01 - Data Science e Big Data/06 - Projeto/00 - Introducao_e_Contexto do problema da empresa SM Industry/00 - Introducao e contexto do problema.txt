@@ -1,0 +1,13 @@
+'00 - Introducao e contexto do problema.txt'
+
+A S&M Industry é uma empresa que atua no setor de manufatura industrial, desenvolvendo soluções e componentes utilizados em processos produtivos automatizados.
+Sua unidade fabril opera com equipamentos industriais responsáveis por diferentes etapas da produção. Essas máquinas funcionam continuamente, sendo monitoradas por sensores que registram informações sobre suas condições de operação. Nos últimos meses, a empresa identificou dificuldades relacionadas a paradas não planejadas de equipamentos. Essas interrupções podem comprometer o planejamento da produção, aumentar os custos de manutenção e afetar o cumprimento dos prazos de entrega. Atualmente, parte das decisões de manutenção é realizada de maneira corretiva, ou seja, após a identificação de um problema no funcionamento dos equipamentos. Diante desse cenário, a direção da empresa decidiu investir em uma iniciativa de transformação digital, buscando utilizar os dados já coletados pelos sistemas industriais para apoiar decisões de manutenção.
+
+Você foi contratado como Cientista de Dados para participar desse projeto. Sua missão será investigar o histórico operacional das máquinas e desenvolver análises que auxiliem a empresa a compreender quais 
+condições estão associadas às falhas dos equipamentos. Como utilizar técnicas de Data Science, Machine Learning e Big Data para identificar padrões associados à ocorrência de falhas em equipamentos industriais e apoiar decisões de manutenção na S&M Industry Tech ?
+
+Os sistemas de monitoramento coletaram dados como:
+
+Base de dados : Dados de Manutenção ( manutencao_preditiva_alunos.csv )
+
+

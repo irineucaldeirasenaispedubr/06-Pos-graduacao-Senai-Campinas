@@ -1,0 +1,11 @@
+'10 - Características dos tipos de estrutura de dados.txt'
+
+--------------------------------------------------------------------------------
+Característica      | Lista               | Tupla           | Dicionário
+--------------------|---------------------|-----------------|---------------------------
+Sintaxe             | []                  | ()              | {}
+Mutável             | Sim                 | Não             | Sim
+Permite duplicidade | Sim                 | Sim             | Valores, sim; chaves, não
+Acesso              | Índice              | Índice          | Chave
+Aplicação           | Histórico de vendas | Registro fixo   | Cadastro de produtos
+

@@ -1,0 +1,48 @@
+'07 - Tipos de arquivos utilizados em Data Science - 3. Apache Parquet.txt'
+
+Parquet - Apache Parquet
+O Parquet é um formato de armazenamento binário orientado a colunas, desenvolvido para otimizar o armazenamento e o processamento de grandes volumes de dados.
+É amplamente utilizado em aplicações de Big Data, Data Lakes, Apache Spark e computação em nuvem.
+
+Armazenamento por linhas x Armazenamento por colunas:
+- Organização lógica por linhas (CSV):
+  Produto | Quantidade | Faturamento
+  Motor   | 10         | 5000
+  Sensor  | 20         | 2000
+  Inversor| 5          | 7500
+
+- Armazenamento por colunas (Parquet):
+  [Produto: Motor, Sensor, Inversor]
+  [Quantidade: 10, 20, 5]
+  [Faturamento: 5000, 2000, 7500]
+
+O Parquet permite realizar a leitura apenas das colunas necessárias, reduzindo o volume de dados processados.
+Diferentemente do JSON e do CSV, o Parquet não pode ser interpretado diretamente em um editor de texto, pois utiliza uma representação binária.
+
+Instalação da biblioteca:
+pip install pandas pyarrow
+
+Criação de arquivo .parquet:
+import pandas as pd # importa a biblioteca
+df = pd.read_csv("vendas.csv") # armazena em df o csv
+df.to_parquet("vendas.parquet", index=False) # converte de csv para parquet
+
+Leitura de arquivo .parquet:
+import pandas as pd # importa a biblioteca
+df = pd.read_parquet("vendas.parquet") # armazena em df o parquet
+print(df) # exibe o df no formato parquet
+
+Leitura de apenas uma coluna:
+import pandas as pd # importa a biblioteca
+df = pd.read_parquet(
+    "vendas.parquet",
+    columns=["faturamento"] # leitura do arquivo vendas.parquet e seleção da coluna faturamento
+)
+
+Características:
+- Formato binário orientado a colunas.
+- Suporta compressão de dados.
+- Preserva os tipos de dados.
+- Permite leitura seletiva de colunas.
+- Indicado para grandes volumes de dados e consultas analíticas.
+

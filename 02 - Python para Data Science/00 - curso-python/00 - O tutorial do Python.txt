@@ -1,0 +1,19 @@
+'00 - O tutorial do Python.txt'
+
+[DICA] Este tutorial foi desenvolvido para pessoas que ja programam, mas sao recem chegadas na linguuagem Python, nao pessoas iniciantes em programacao.
+
+Python eh uma linguagem facil de aprender e poderosa. Ela tem estruturas de dados de alto nivel eficientes e uma abordagem simples mas efetiva de programacao orientada a objetos. A sintaxe elegante e a tipagem dinamica do Python, aliadas com sua natureza intepretativa, o tornam uma linguagem ideal para fazer scripts e desenvolvimento de aplicacoes rapidas em diversas areas e na maioria das plataformas.
+
+O interpretador do Python e a extensiva biblioteca padrao estao disponiveis gratuitamente em codigo ou na forma biinaria para todas as maiores plataformas no endereco eletronico do Python, http://www.python.org/, e pode ser livremente distribuido. O mesmo endereco contem distribuicoes de diversos modulos, programas e ferramentas gratuitos produzidos por terceiros e documentacao adicioonal.
+
+O interpretador do Python pode ser facilmente estendido com novas funcoes e tipos de dados implementados em C ou C++ (ou outras linguagens chamaveis a partir de C). Python tambem eh adequado como uma linguagem de extensao para aplicacoes personalizaveis.
+
+Este tutorial introduz informalmente o leitor aos conceitos basicos e aos recursos da linguagem e do sistema Python. Esteja ciente de que ele espera que voce teha conhecimento basico de programacao em geral. Eh mais facil se voce possuir um interpretador Python para uma experiencia pratica, mas os exemplos sao autossuficientes e, portanto, o tutorial pode apenas ser lido off-line tambem.
+
+Para uma descricao detalhada dos modulos e objetivos padroes, veja "Referencia da biblioteca embutidas do Python" e "A biblioteca padrao do Python". Em "A referencia da Linguagem Python" voce encontra uma definicao mais formal da linguagem. Para escrever extensoes em C ou C++, leia "Estendendo e incorporando o interpretador Python" e "Manual de referencia da API C/ Python. Existem tambem uma serie de livros que cobrem Python em profundidade.
+
+Este tutorial nao espera ser abrangente e cobrir todos os recursos ou mesmo os recursos mais usados. Ele busca introduzir diversos dos recursos mais notaveis do Python e lhe dara uma boa ideia do sabor e estilo da linguagem. Depois de le-lo, voce tera condicoes de ler e escrever programas e modulos Python e estara pronto para aprender mais sobre os diversos modulos descritos em "A biblioteca padrao do Python".
+
+O glossario tambem vale a pena ser estudado.
+
+

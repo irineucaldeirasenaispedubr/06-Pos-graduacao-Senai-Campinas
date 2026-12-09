@@ -1,0 +1,206 @@
+--------------------------------------------------------------------------------
+PÓS-GRADUAÇÃO DATA SCIENCE E BIG DATA NA INDÚSTRIA
+DISCIPLINA: DATA SCIENCE E BIG DATA - AULA 05
+PROF. ME DANIEL VIEIRA - UNISENAI
+--------------------------------------------------------------------------------
+
+================================================================================
+1. REVISÃO: ETAPAS DE UM PROJETO DE DATA SCIENCE & MACHINE LEARNING
+================================================================================
+
+ETAPAS DE PROJETO:
+1. Definição do Problema: Contexto, Objetivos, Questões de Pesquisa, Entregas.
+2. Preparação dos Dados: Coleta, Limpeza, Transformação, Integração e Carga.
+3. Escolha do Algoritmo: Classificação, Regressão, Agrupamento, Associação, Redução de Dimensionalidade.
+4. Teste e Avaliação: Métricas, Validação, Comparação e Ajuste de Hiperparâmetros.
+5. Visualização e Interpretação: Gráficos, Relatórios, Painéis e Recomendações.
+
+DIFERENÇA ESSENCIAL:
+• Programação Tradicional: Dados + Regras Programadas -> Resultado
+• Machine Learning: Dados + Resultados Conhecidos -> Treinamento -> Modelo Aprendido
+  (Depois: Novos Dados + Modelo Aprendido -> Previsão)
+
+CLASSIFICAÇÃO VS. AGRUPAMENTO (CLUSTERING):
+• Classificação (Supervisionado): Categorias conhecidas previamente (ex: rótulos históricos de paradas).
+• Agrupamento (Não Supervisionado): Encontra padrões e perfis semelhantes em dados não rotulados.
+
+================================================================================
+2. APRENDIZADO NÃO SUPERVISIONADO (K-MEANS & MÉTODO DO COTOVELO)
+================================================================================
+
+CONCEITO DE WCSS / INÉRCIA:
+O WCSS (Within-Cluster Sum of Squares) mede o grau de proximidade entre os pontos de
+cada grupo e o seu respetivo centroide:
+  WCSS = sum_{i=1}^{K} sum_{x in C_i} || x - mu_i ||^2
+
+--- CÓDIGO PYTHON: EXECUTANDO K-MEANS E MÉTODO DO COTOVELO ---
+
+import pandas as pd
+import matplotlib.pyplot as plt
+from sklearn.cluster import KMeans
+from sklearn.preprocessing import StandardScaler
+
+# 1. Criação do Dataset
+dados = {
+    "maquina": ["M01", "M02", "M03", "M04", "M05", "M06", "M07", "M08", "M09"],
+    "producao": [100, 120, 110, 500, 520, 490, 900, 920, 880],
+    "energia": [50, 55, 52, 200, 210, 195, 400, 410, 390]
+}
+df = pd.DataFrame(dados)
+
+# 2. Padronização dos Dados
+scaler = StandardScaler()
+X = scaler.fit_transform(df[["producao", "energia"]])
+
+# 3. Modelo K-Means (K=3)
+modelo = KMeans(n_clusters=3, random_state=42, n_init=10)
+df["grupo"] = modelo.fit_predict(X)
+
+# 4. Eficiência Energética (Produção / Energia)
+df["eficiencia"] = df["producao"] / df["energia"]
+
+# 5. Método do Cotovelo (Elbow Method)
+inercias = []
+for k in range(1, 9):
+    modelo_k = KMeans(n_clusters=k, random_state=42, n_init=10)
+    modelo_k.fit(X)
+    inercias.append(modelo_k.inertia_)
+
+plt.figure(figsize=(8,5))
+plt.plot(range(1, 9), inercias, marker="o")
+plt.xlabel("Número de clusters (K)")
+plt.ylabel("Inércia (WCSS)")
+plt.title("Método do Cotovelo")
+plt.grid(alpha=0.3)
+plt.show()
+
+--- EXERCÍCIOS PROPOSTOS (RESUMO) ---
+• Exercício 1 (Viagens): Distância (km) vs. Tempo (horas) de 12 viagens (V01 a V12).
+• Exercício 2 (Manutenção): Vibração (mm/s) vs. Corrente Elétrica (A) de 12 máquinas (M01 a M12).
+
+================================================================================
+3. CONCEITOS E ARQUITETURA DE BIG DATA NA INDÚSTRIA
+================================================================================
+
+DEFINIÇÃO:
+Big Data refere-se ao grande volume, variedade e velocidade de dados que demandam
+formas inovadoras de processamento para melhor percepção e tomada de decisão.
+
+OS 5 Vs DO BIG DATA NA INDÚSTRIA:
+1. Volume: Grande quantidade de dados gerados (ex: 500 sensores gerando leituras contínuas).
+2. Velocidade: Rapidez de transmissão/processamento (ex: leituras a cada segundo para controle preditivo).
+3. Variedade: Formatos diversos (CSV, registros JSON de sensores, imagens de câmeras de visão computacional).
+4. Veracidade: Qualidade e confiabilidade (identificar sensores descalibrados ou dados ausentes).
+5. Valor: Capacidade de transformar dados em benefícios (prever falhas, reduzir desperdício de energia).
+
+DADOS ESTRUTURADOS, SEMIESTRUTURADOS E NÃO ESTRUTURADOS:
+• Estruturados: Formato fixo em linhas e colunas (arquivos CSV, bancos SQL).
+• Semiestruturados: Não possuem esquema fixo, mas têm marcadores/chaves (JSON, XML).
+• Não Estruturados: Sem organização tabular prévia (imagens de visão computacional, vídeos, áudios).
+
+DATA LAKE VS. DATA WAREHOUSE:
+• Data Lake: Armazena grandes volumes de dados brutos (estruturados, semi e não estruturados)
+  em seu formato original (ex: Amazon S3, Azure Data Lake Storage, Google Cloud Storage, HDFS).
+• Data Warehouse: Armazena dados estruturados, limpos e integrados para consultas analíticas
+  e Business Intelligence (ex: Google BigQuery, Amazon Redshift, Snowflake, Synapse).
+
+================================================================================
+4. PROCESSAMENTO DISTRIBUÍDO COM APACHE SPARK (PYSPARK)
+================================================================================
+
+CONCEITO DO SPARK:
+Diferente do Pandas, que processa dados localmente na memória de uma única máquina,
+o Apache Spark é um motor de computação distribuído in-memory desenvolvido para escalar
+e processar grandes volumes de dados entre múltiplos nós (clusters).
+
+--- PIPELINE COMPLETO EM PYSPARK ---
+
+# 1. Instalação (se necessário no ambiente)
+# %pip -q install pyspark
+
+# 2. Inicialização da SparkSession
+from pyspark.sql import SparkSession, functions as F
+
+spark = (SparkSession.builder
+    .master("local[*]")
+    .appName("ConsumoEnergeticoIndustrial")
+    .getOrCreate())
+
+print("Versão do Spark:", spark.version)
+
+# 3. Leitura e Inferência de Esquema
+df = (spark.read.option("header", True)
+    .option("inferSchema", True)
+    .csv("consumo_energetico_limpa_professor.csv"))
+
+df.printSchema()
+df.show(5, truncate=False)
+
+# 4. Verificação de Qualidade dos Dados
+print("Registros:", df.count())
+print("Colunas:", len(df.columns))
+
+# Contagem de nulos por coluna no Spark
+df.select([F.sum(F.col(c).isNull().cast("int")).alias(c) for c in df.columns]).show()
+
+# 5. Transformação de Colunas e Variáveis Derivadas
+df = df.withColumn("data_hora", F.to_timestamp("timestamp"))
+df = df.withColumn("ano_mes", F.date_format("data_hora", "yyyy-MM"))
+df = df.withColumn("kwh_por_unidade_registro",
+    F.when(F.col("producao_unidades") > 0, F.col("consumo_kwh") / F.col("producao_unidades")))
+
+# 6. Agregação e Indicadores por Turno
+por_turno = (df.groupBy("turno")
+    .agg(
+        F.count("*").alias("registros"),
+        F.round(F.avg("consumo_kwh"), 2).alias("consumo_medio_kwh"),
+        F.round(F.sum("consumo_kwh"), 2).alias("consumo_total_kwh"),
+        F.sum("producao_unidades").alias("producao_total"),
+        F.round(F.avg("temperatura_ambiente_c"), 2).alias("temperatura_media_c")
+    )
+    .withColumn("kwh_por_unidade", F.round(F.col("consumo_total_kwh") / F.col("producao_total"), 4))
+    .orderBy("kwh_por_unidade"))
+
+por_turno.show(truncate=False)
+
+# 7. Consultas usando Spark SQL (Temporary View)
+df.createOrReplaceTempView("consumo")
+
+spark.sql("""
+    SELECT 
+        turno, 
+        COUNT(*) AS registros,
+        ROUND(AVG(consumo_kwh), 2) AS consumo_medio_kwh,
+        ROUND(SUM(consumo_kwh) / SUM(producao_unidades), 4) AS kwh_por_unidade
+    FROM consumo
+    GROUP BY turno
+    ORDER BY kwh_por_unidade
+""").show()
+
+# 8. Análise Mensal e Correlação
+mensal = (df.groupBy("ano_mes")
+    .agg(
+        F.round(F.sum("consumo_kwh"), 2).alias("consumo_total_kwh"),
+        F.sum("producao_unidades").alias("producao_total")
+    )
+    .withColumn("kwh_por_unidade", F.round(F.col("consumo_total_kwh") / F.col("producao_total"), 4))
+    .orderBy("ano_mes"))
+
+mensal.show(12)
+
+# Correlação de Pearson
+corr = df.stat.corr("temperatura_ambiente_c", "consumo_kwh")
+print(f"Correlação Pearson (Temperatura vs. Consumo): {corr:.3f}")
+
+# 9. Conversão para Pandas para Visualização Integrada
+grafico = por_turno.select("turno", "kwh_por_unidade").toPandas()
+
+import matplotlib.pyplot as plt
+plt.figure(figsize=(7, 4))
+barras = plt.bar(grafico["turno"], grafico["kwh_por_unidade"])
+plt.bar_label(barras, fmt="%.4f")
+plt.ylabel("kWh por unidade produzida")
+plt.xlabel("Turno")
+plt.title("Eficiência Energética por Turno")
+plt.tight_layout()
+plt.show()

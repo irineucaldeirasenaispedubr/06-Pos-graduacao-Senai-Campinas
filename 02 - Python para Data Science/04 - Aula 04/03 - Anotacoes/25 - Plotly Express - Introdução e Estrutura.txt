@@ -1,0 +1,21 @@
+'24 - Plotly Express - Introdução e Estrutura.txt'
+
+O Plotly Express é um módulo de alto nível da biblioteca Plotly que permite criar gráficos interativos com poucas linhas de código.
+Diferentemente dos gráficos estáticos, ele permite realizar zoom, selecionar regiões, visualizar informações ao passar o mouse e ocultar categorias pela legenda.
+
+Importando as bibliotecas e carregando a base de dados:
+import pandas as pd # importa a biblioteca pandas
+import plotly.express as px # importa a plotly
+
+df = pd.read_csv("basededados/vendas_industriais_500.csv") # importa a base de dados
+print(df.head())
+
+Estrutura básica de código:
+fig = px.tipo_do_grafico(
+    df,
+    x="coluna_x",
+    y="coluna_y",
+    title="Título do gráfico"
+)
+fig.show()
+# O objeto fig representa a figura criada pelo Plotly, enquanto fig.show() permite exibir o gráfico.

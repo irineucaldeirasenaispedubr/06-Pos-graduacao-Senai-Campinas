@@ -1,0 +1,64 @@
+'54 - Exercícios e Entrega.txt'
+
+Ex 1) A empresa precisa armazenar os valores das vendas realizadas durante o dia.
+Desenvolva um programa em Python que permita:
+- Solicitar ao usuário o valor de cinco vendas.
+- Armazenar os valores em uma lista.
+- Exibir todas as vendas cadastradas.
+- Exibir a quantidade de vendas realizadas.
+
+Ex 2) Utilizando a lista de vendas desenvolvida na atividade anterior, implemente um programa que apresente os seguintes indicadores:
+- Valor total das vendas.
+- Valor médio das vendas.
+- Maior valor de venda.
+- Menor valor de venda.
+Exemplo de dados: vendas = [150, 350, 280, 500, 720]
+
+Ex 3) A empresa deseja identificar quais vendas atingiram a meta comercial estabelecida de R$ 500,00 por venda. Utilizando uma lista e estruturas de repetição e condicionais, desenvolva um programa que permita:
+- Exibir as vendas que atingiram a meta.
+- Exibir as vendas que não atingiram a meta.
+- Contabilizar quantas vendas atingiram a meta.
+- Calcular o percentual de vendas que atingiram a meta.
+
+Ex 4) A empresa possui cinco categorias fixas de produtos: Sensores, Motores elétricos, Controladores industriais, Inversores de frequência, Equipamentos de automação.
+Desenvolva um programa que permita:
+- Armazenar as categorias em uma tupla.
+- Exibir todas as categorias disponíveis.
+- Solicitar ao usuário o índice de uma categoria.
+- Verificar se o índice informado é válido.
+- Exibir a categoria selecionada.
+
+Ex 5) A empresa necessita armazenar informações mais detalhadas sobre seus produtos.
+Desenvolva um programa que solicite ao usuário: Código do produto, Nome do produto, Categoria, Preço unitário, Quantidade em estoque.
+Armazene essas informações em um dicionário e, posteriormente, exiba os dados cadastrados.
+
+Ex 6) A empresa precisa registrar diferentes vendas realizadas durante o dia.
+Desenvolva um programa que permita cadastrar três vendas, contendo as seguintes informações: Nome do produto, Quantidade vendida, Preço unitário.
+Cada venda deverá ser representada por um dicionário e armazenada em uma lista. Ao final, exiba todas as vendas cadastradas.
+
+Ex 7) Utilizando a lista de dicionários desenvolvida na atividade anterior, calcule e exiba:
+- O valor total de cada venda, multiplicando a quantidade pelo preço unitário.
+- O faturamento total da empresa.
+- A quantidade total de produtos vendidos.
+
+Ex 8) Para melhorar a organização e permitir a reutilização do código, implemente as seguintes funções:
+- calcular_faturamento(vendas): retorna o faturamento total.
+- calcular_quantidade(vendas): retorna a quantidade total de produtos vendidos.
+- calcular_ticket_medio(vendas): retorna o valor médio por registro de venda.
+As funções deverão receber a lista de vendas como parâmetro e retornar os resultados utilizando o comando return.
+
+Ex 9) A empresa deseja identificar qual registro de venda apresentou o maior valor financeiro.
+Desenvolva uma função denominada identificar_maior_venda(vendas) que receba a lista de vendas e retorne:
+- O nome do produto associado à maior venda.
+- O valor total dessa venda.
+
+Ex 10) Utilizando as funções desenvolvidas nas atividades anteriores, implemente um relatório gerencial contendo:
+- Quantidade de vendas realizadas.
+- Quantidade total de produtos vendidos.
+- Faturamento total.
+- Ticket médio por registro de venda.
+- Produto associado à maior venda.
+- Valor da maior venda.
+
+Entrega:
+Disponibilizar os códigos-fonte das atividades desenvolvidas em um repositório do GitHub, identificando cada atividade em um arquivo Python e entregar no Teams na atividade criada.

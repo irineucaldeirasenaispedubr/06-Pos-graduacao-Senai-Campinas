@@ -1,0 +1,639 @@
+================================================================================
+Pós-Graduação: Data Science e Big Data na Indústria
+Disciplina: Python para Data Science
+Aula 03
+Prof. Me Daniel Vieira
+Instituição: UNISENAI - Inovação no Ensino Superior para a Indústria
+================================================================================
+
+--------------------------------------------------------------------------------
+[Página 2] Estruturas de repetição
+--------------------------------------------------------------------------------
+As estruturas de repetição, também chamadas de laços ou loops, permitem executar um bloco de código várias vezes, sem precisar reescrever as mesmas instruções.
+
+- while: Repete um bloco enquanto uma condição for verdadeira.
+- for: Percorre elementos de uma sequência ou outro objeto iterável.
+
+--------------------------------------------------------------------------------
+[Página 3] Estruturas de repetição - Estrutura while
+--------------------------------------------------------------------------------
+O while executa um bloco de código enquanto a condição estabelecida for verdadeira.
+
+Exemplo:
+contador = 1 # inicia a variável contador com o valor 1
+
+while contador <= 5: # loop while que continua enquanto contador for menor ou igual a 5
+    print(f"Contador: {contador}") # exibe o valor atual do contador usando f-string para formatação da saída.
+    contador += 1 # incrementa o valor do contador em 1 a cada iteração do loop
+
+--------------------------------------------------------------------------------
+[Página 4] Estruturas de repetição - Estrutura for
+--------------------------------------------------------------------------------
+O for permite percorrer uma sequência de valores.
+
+Exemplo:
+for numero in range(1, 6): # loop for que itera de 1 a 5 (inclusive)
+    print(numero) # exibe o valor atual de 'numero' a cada iteração do loop
+
+--------------------------------------------------------------------------------
+[Página 5] Estruturas de repetição - Exemplo: Média de 5 temperaturas
+--------------------------------------------------------------------------------
+Exemplo: Digitar 5 valores de temperatura para calcular a média
+
+soma = 0 # Inicializa a variável 'soma' com o valor 0 para armazenar a soma das temperaturas
+
+for i in range(5): # loop for que itera 5 vezes (de 0 a 4) para solicitar a entrada de 5 temperaturas
+    temperatura = float(input(f"Temperatura {i + 1}: ")) # Solicita ao usuário que digite a temperatura e converte a entrada para float
+    soma += temperatura # Adiciona a temperatura digitada à variável 'soma' para calcular a soma total das temperaturas
+
+# Calcula a média das temperaturas dividindo a soma total por 5 (número de temperaturas)
+media = soma / 5
+
+# Exibe a temperatura média formatada com duas casas decimais usando f-string para formatação da saída.
+print(f"Temperatura média: {media:.2f} °C")
+
+--------------------------------------------------------------------------------
+[Página 6] Estruturas de repetição - Exemplo: Validação de senha
+--------------------------------------------------------------------------------
+Exemplo: Digitar a senha e se for correta exibe acesso permitido
+
+while True: # loop infinito que continua até que a senha correta seja digitada
+    senha = input("Digite a senha: ") # Solicita ao usuário que digite a senha e armazena na variável 'senha'
+
+    if senha == "1234": # Verifica se a senha digitada é igual a "1234"
+        print("Acesso permitido!") # Exibe mensagem de acesso permitido se a senha estiver correta
+        break # Encerra o loop se a senha estiver correta
+
+    print("Senha incorreta!") # Exibe mensagem de senha incorreta se a senha digitada não for igual a "1234"
+
+--------------------------------------------------------------------------------
+[Páginas 7 e 8] Estruturas de repetição - Exemplo: Monitoramento de máquinas (ex16.py)
+--------------------------------------------------------------------------------
+Exemplo: Digitar a quantidade de máquinas para digitar o valor de temperatura
+
+# Solicita ao usuário que digite a quantidade de máquinas a serem analisadas e converte a entrada para um número inteiro
+quantidade = int(input("Quantas máquinas deseja analisar? "))
+alertas = 0 # Inicializa a variável 'alertas' com o valor 0 para contar a quantidade de alertas de temperatura elevada
+soma = 0 # Inicializa a variável 'soma' com o valor 0 para armazenar a soma das temperaturas
+
+# Loop que itera de 0 até a quantidade de máquinas digitada pelo usuário
+for i in range(quantidade):
+    temperatura = float(
+        input(f"Temperatura da máquina {i + 1}: ") # Solicita ao usuário que digite a temperatura da máquina e converte a entrada para float
+    )
+
+    soma += temperatura # Adiciona a temperatura digitada à variável 'soma' para calcular a soma total das temperaturas
+
+    if temperatura > 80: # Verifica se a temperatura digitada é maior que 80
+        alertas += 1 # Incrementa a variável 'alertas' em 1 para contar a quantidade de alertas de temperatura elevada
+        print("ALERTA: temperatura elevada!") # Exibe mensagem de alerta se a temperatura digitada for maior que 80
+    else: # Se a temperatura digitada for menor ou igual a 80, exibe mensagem de temperatura normal
+        print("Temperatura normal.") # Exibe mensagem de temperatura normal se a temperatura digitada for menor ou igual a 80
+
+if quantidade > 0: # Verifica se a quantidade de máquinas digitada pelo usuário é maior que 0
+    media = soma / quantidade # Calcula a média das temperaturas dividindo a soma total pela quantidade de máquinas digitada pelo usuário
+    # Exibe a temperatura média formatada com duas casas decimais usando f-string para formatação da saída.
+    print(f"Temperatura média: {media:.2f} °C")
+    # Exibe a quantidade de alertas de temperatura elevada usando f-string para formatação da saída.
+    print(f"Quantidade de alertas: {alertas}")
+else: # Se a quantidade de máquinas digitada pelo usuário for menor ou igual a 0, exibe mensagem informando que nenhuma máquina foi analisada
+    # Exibe mensagem informando que nenhuma máquina foi analisada se a quantidade de máquinas digitada pelo usuário for menor ou igual a 0
+    print("Nenhuma máquina analisada.")
+
+--------------------------------------------------------------------------------
+[Página 9] Estruturas de dados
+--------------------------------------------------------------------------------
+As principais estruturas de dados nativas do Python são: lista, tupla, dicionário e conjunto.
+Sendo a lista, a tupla e o dicionário as principais utilizadas em Data Science.
+
+1. Lista: Ordenada e mutável -> Ex: [100, 200, 300]
+2. Tupla: Ordenada e imutável -> Ex: (101, 'Mouse')
+3. Dicionário: Chave e valor -> Ex: {'preco': 150}
+4. Conjunto: Elementos únicos -> Ex: {100, 200, 300}
+
+--------------------------------------------------------------------------------
+[Página 10] Características dos tipos de estrutura de dados
+--------------------------------------------------------------------------------
+Característica      | Lista               | Tupla           | Dicionário
+--------------------|---------------------|-----------------|---------------------------
+Sintaxe             | []                  | ()              | {}
+Mutável             | Sim                 | Não             | Sim
+Permite duplicidade | Sim                 | Sim             | Valores, sim; chaves, não
+Acesso              | Índice              | Índice          | Chave
+Aplicação           | Histórico de vendas | Registro fixo   | Cadastro de produtos
+
+--------------------------------------------------------------------------------
+[Páginas 11 e 12] 1 - Listas (List) - Exemplo 1: Criando uma lista
+--------------------------------------------------------------------------------
+Uma lista é uma estrutura de dados que permite armazenar vários elementos em uma única variável. Seus elementos podem ser inseridos, removidos e modificados durante a execução do programa.
+
+# Ex 1: Criando uma lista
+vendas = [150.00, 280.00, 350.00, 120.00, 500.00] # Cria a lista chamada vendas
+print(vendas) # Exibe a lista no terminal
+
+--------------------------------------------------------------------------------
+[Páginas 13 e 14] 1 - Listas (List) - Exemplo 2: Acessando os elementos da lista
+--------------------------------------------------------------------------------
+Representação dos índices:
+Índices positivos:   0     1     2     3     4
+Valores da lista:  [150,  280,  350,  120,  500]
+Índices negativos:  -5    -4    -3    -2    -1
+
+Código:
+# Ex 1: Criando uma lista
+vendas = [150.00, 280.00, 350.00, 120.00, 500.00] # Cria a lista chamada vendas
+print(vendas) # Exibe a lista no terminal
+
+# Ex 2: Acessando elementos da lista
+print(vendas[0]) # Acessa o índice 0 da lista, que é o primeiro elemento
+print(vendas[2]) # Acessa o índice 2 da lista, que é o terceiro elemento
+print(vendas[-1]) # Acessa o índice -1 da lista, que é o último elemento
+
+--------------------------------------------------------------------------------
+[Página 15] 1 - Listas (List) - Exemplo 3: Modificando elementos da lista
+--------------------------------------------------------------------------------
+# Ex 3: Alterando elementos da lista
+vendas[0] = 180.00 # Altera o valor do primeiro elemento da lista para 180.00
+print(vendas) # Exibe a lista no terminal com o valor alterado do primeiro elemento
+
+--------------------------------------------------------------------------------
+[Páginas 16 e 17] 1 - Listas (List) - Exemplo 4: Principais métodos de listas
+--------------------------------------------------------------------------------
+Principais métodos:
+- append()  : Adiciona um elemento ao final da lista
+- insert()  : Insere em uma posição específica
+- remove()  : Remove pelo valor
+- pop()     : Remove pelo índice
+- sort()    : Ordena os elementos
+- reverse() : Inverte a ordem
+- clear()   : Limpa a lista
+- count()   : Conta ocorrências
+- index()   : Localiza um elemento
+
+Código:
+# Ex 4: Adicionando, removendo e ordenando elementos da lista
+vendas = [150, 280, 350, 120, 500] # cria a lista chamada vendas
+vendas.append(600) # Adiciona o valor 600 ao final da lista
+vendas.remove(120) # Remove o valor 120 da lista
+vendas.sort() # Ordena a lista em ordem crescente
+
+print(vendas) # Exibe a lista no terminal com os valores adicionados, removidos e ordenados
+
+--------------------------------------------------------------------------------
+[Página 18] 1 - Listas (List) - Exemplo 5: Análise de dados utilizando lista
+--------------------------------------------------------------------------------
+# Ex 5: Calculando estatísticas de vendas
+vendas = [150, 280, 350, 120, 500] # Cria a lista chamada vendas
+total = sum(vendas) # Calcula o total das vendas
+quantidade = len(vendas) # Calcula a quantidade de elementos na lista
+media = total / quantidade # Calcula a média das vendas
+maior = max(vendas) # Calcula o maior valor da lista
+menor = min(vendas) # Calcula o menor valor da lista
+
+print(f"Total: R$ {total:.2f}") # Exibe o total das vendas no terminal com duas casas decimais
+print(f"Quantidade: {quantidade}") # Exibe a quantidade de elementos na lista no terminal
+print(f"Média: R$ {media:.2f}") # Exibe a média das vendas no terminal com duas casas decimais
+print(f"Maior venda: R$ {maior:.2f}") # Exibe o maior valor da lista no terminal com duas casas decimais
+print(f"Menor venda: R$ {menor:.2f}") # Exibe o menor valor da lista no terminal com duas casas decimais
+
+--------------------------------------------------------------------------------
+[Página 19] 1 - Listas (List) - Exemplo 6: Listas com estruturas de repetição
+--------------------------------------------------------------------------------
+# Ex 6: Cadastrando vendas e verificando se atingiram a meta
+vendas = [] # Cria a lista chamada vendas
+
+for i in range(5): # Solicita ao usuário que digite o valor da venda e adiciona à lista
+    valor = float(input("Digite o valor da venda: ")) # Lê o valor da venda do usuário
+    vendas.append(valor) # Adiciona o valor da venda à lista
+
+print("Vendas cadastradas:", vendas) # Exibe a lista de vendas cadastradas no terminal
+
+for valor in vendas: # Verifica se cada venda atingiu a meta de R$ 300,00
+    if valor >= 300: # Verifica se o valor da venda é maior ou igual a 300
+        print(f"Venda acima da meta: R$ {valor:.2f}") # Exibe no terminal que a venda atingiu a meta com duas casas decimais
+    else: # Caso contrário
+        print(f"Venda abaixo da meta: R$ {valor:.2f}") # Exibe no terminal que a venda não atingiu a meta com duas casas decimais
+
+--------------------------------------------------------------------------------
+[Páginas 20 e 21] 2 - Tuplas (Tuple) - Criando uma Tuple
+--------------------------------------------------------------------------------
+Uma tupla é uma estrutura de dados semelhante a uma lista, porém seus elementos não podem ser modificados após sua criação.
+
+# Ex 1: Criando uma tupla
+produto = (101, "Notebook", 3500.00) # Cria a tupla chamada produto com três elementos: um inteiro, uma string e um float
+
+print(produto) # Exibe a tupla no terminal
+print(produto[0]) # Acessa o índice 0 da tupla, que é o primeiro elemento
+print(produto[1]) # Acessa o índice 1 da tupla, que é o segundo elemento
+print(produto[2]) # Acessa o índice 2 da tupla, que é o terceiro elemento
+
+--------------------------------------------------------------------------------
+[Página 22] 2 - Tuplas (Tuple) - Ex 2: Desempacotando tuplas
+--------------------------------------------------------------------------------
+# Ex 2: Desempacotando uma tupla
+produto = (101, "Notebook", 3500.00) # Cria a tupla chamada produto com três elementos: um inteiro, uma string e um float
+
+codigo, nome, preco = produto # Desempacota a tupla em três variáveis: codigo, nome e preco
+
+print(f"Código: {codigo}") # Exibe o valor da variável codigo no terminal
+print(f"Produto: {nome}") # Exibe o valor da variável nome no terminal
+print(f"Preço: R$ {preco:.2f}") # Exibe o valor da variável preco no terminal com duas casas decimais
+
+--------------------------------------------------------------------------------
+[Página 23] 2 - Tuplas (Tuple) - Ex 3: Imutabilidade
+--------------------------------------------------------------------------------
+# Ex 3: Tuplas imutabilidade
+produto = (101, "Notebook", 3500.00) # Cria a tupla chamada produto com três elementos: um inteiro, uma string e um float
+
+produto[2] = 4000.00 # Tenta alterar o valor do terceiro elemento da tupla, mas isso não é permitido, pois tuplas são imutáveis
+
+# Erro apresentado ao executar o script:
+# TypeError: 'tuple' object does not support item assignment
+
+--------------------------------------------------------------------------------
+[Página 24] 2 - Tuplas (Tuple) - Ex 4: Lista de tuplas
+--------------------------------------------------------------------------------
+# Ex 4: Lista de tuplas com produtos e seus valores
+
+# Cria a lista chamada vendas, onde cada elemento é uma tupla contendo o nome do produto e seu valor
+vendas = [
+    ("Notebook", 3500), # Cria a tupla com o nome do produto e seu valor
+    ("Mouse", 150),
+    ("Monitor", 1200),
+    ("Teclado", 250)
+]
+
+# Laço de repetição para percorrer a lista de tuplas e exibir o nome do produto e seu valor formatado com duas casas decimais
+for produto, valor in vendas:
+    print(f"{produto}: R$ {valor:.2f}")
+
+--------------------------------------------------------------------------------
+[Páginas 25 e 26] 3 - Dicionários (Dictionary) - Criando e acessando elementos
+--------------------------------------------------------------------------------
+Um dicionário permite armazenar informações organizadas em pares de chaves (key) e valores (value).
+
+Exemplo visual (produto):
+- codigo -> 101
+- nome -> Notebook
+- preco -> 3500.00
+- estoque -> 15
+
+Código:
+# Criando dicionários em Python
+produto = {
+    "codigo": 101,
+    "nome": "Notebook",
+    "preco": 3500.00,
+    "estoque": 15
+}
+
+print(produto)
+
+# Acessando elementos do dicionário
+print(produto["nome"])
+print(produto["preco"])
+print(produto["estoque"])
+
+--------------------------------------------------------------------------------
+[Página 27] 3 - Dicionários (Dictionary) - Ex 2: Alterando e adicionando elementos
+--------------------------------------------------------------------------------
+# Alterando elementos do dicionário e adicionando informações
+produto["preco"] = 3800.00
+produto["categoria"] = "Informática"
+
+print(produto)
+
+--------------------------------------------------------------------------------
+[Páginas 28 e 29] 3 - Dicionários (Dictionary) - Principais métodos e iteração
+--------------------------------------------------------------------------------
+Principais métodos de dicionários:
+- keys()   : Retorna as chaves
+- values() : Retorna os valores
+- items()  : Retorna chaves e valores
+- get()    : Consulta um valor pela chave
+- update() : Atualiza informações
+- pop()    : Remove uma chave
+- clear()  : Limpa o dicionário
+
+# Ex 3: Exibindo todos os elementos do dicionário
+for chave, valor in produto.items():
+    print(f"{chave}: {valor}")
+
+--------------------------------------------------------------------------------
+[Páginas 30 e 31] 3 - Dicionários (Dictionary) - Ex 4 e Ex 5: Lista de dicionários
+--------------------------------------------------------------------------------
+# Ex 4: Lista de dicionários com produtos, quantidade e preço
+vendas = [
+    {
+        "produto": "Notebook",
+        "quantidade": 2,
+        "preco": 3500.00
+    },
+    {
+        "produto": "Mouse",
+        "quantidade": 10,
+        "preco": 150.00
+    },
+    {
+        "produto": "Monitor",
+        "quantidade": 3,
+        "preco": 1200.00
+    }
+]
+
+print(vendas) # Exibe a lista de dicionários no terminal
+
+# Ex 5: Processando a lista de dicionários para calcular o faturamento total
+faturamento = 0 # Inicializa a variável faturamento com o valor 0
+
+for venda in vendas: # Laço de repetição para percorrer a lista de dicionários
+    total = venda["quantidade"] * venda["preco"] # Calcula o total de cada venda multiplicando a quantidade pelo preço
+    faturamento += total # Acumula o total de cada venda na variável faturamento
+    print(venda["produto"], total) # Exibe o nome do produto e o total da venda no terminal
+
+print(f"Faturamento: R$ {faturamento:.2f}") # Exibe o faturamento total no terminal com duas casas decimais
+
+--------------------------------------------------------------------------------
+[Páginas 32 a 35] Quando utilizar cada tipo de estrutura de dado?
+--------------------------------------------------------------------------------
+1. Lista: Utilizamos listas quando precisamos trabalhar com dados dinâmicos, ou seja, quando precisamos adicionar, remover ou modificar elementos. Ex: registros de vendas de uma empresa.
+
+Exemplo:
+vendas = [100, 250, 300]
+
+# Adicionar uma nova venda
+vendas.append(450)
+
+# Corrigir o valor de uma venda
+vendas[0] = 150
+
+# Remover uma venda
+vendas.remove(250)
+print(vendas)
+
+2. Tupla: Utilizamos tuplas quando queremos representar uma sequência fixa de informações, evitando alterações acidentais em seus elementos (estrutura imutável).
+
+Exemplo (meses do ano):
+meses = (
+    "Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho",
+    "Julho", "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro"
+)
+print(meses[0])
+
+--------------------------------------------------------------------------------
+[Páginas 36 e 37] Comparação entre listas e tuplas e Aplicações práticas
+--------------------------------------------------------------------------------
+Característica               | Lista            | Tupla
+-----------------------------|------------------|-----------------
+Sintaxe                      | []               | ()
+Mutável                      | Sim              | Não
+Permite adicionar elementos  | Sim              | Não
+Permite remover elementos    | Sim              | Não
+Permite modificar elementos  | Sim              | Não
+Permite valores duplicados   | Sim              | Sim
+Acesso por índice            | Sim              | Sim
+Permite utilizar for         | Sim              | Sim
+Consumo de memória           | Geralmente maior | Geralmente menor
+Quantidade de métodos        | Maior            | Menor
+
+Exemplos de aplicações práticas:
+- Histórico de vendas -> Lista
+- Cadastro de clientes -> Lista
+- Leituras de sensores industriais -> Lista
+- Produtos no carrinho de compras -> Lista
+- Histórico de temperaturas -> Lista
+- Dias da semana -> Tupla
+- Meses do ano -> Tupla
+- Coordenadas geográficas (latitude, longitude) -> Tupla
+- Resolução de uma imagem (largura, altura) -> Tupla
+- Componentes de uma cor RGB -> Tupla
+
+--------------------------------------------------------------------------------
+[Páginas 38 a 40] Utilizando listas e tuplas em conjunto
+--------------------------------------------------------------------------------
+Uma empresa precisa armazenar as vendas realizadas. Cada venda representa um registro histórico composto pelo nome do produto, quantidade e preço unitário.
+- A lista armazena o conjunto de vendas, que pode crescer ao longo do dia.
+- Cada tupla representa um registro individual de venda, cujos campos não podem ser alterados diretamente.
+
+# Ex: Lista de tuplas com produtos, quantidade e preço
+vendas = [
+    ("Notebook", 2, 3500.00),
+    ("Mouse", 10, 150.00),
+    ("Monitor", 3, 1200.00)
+]
+
+# Adicionar uma nova venda
+vendas.append(("Teclado", 5, 250.00))
+
+# Processar as vendas
+for produto, quantidade, preco in vendas:
+    total = quantidade * preco
+    print(f"{produto}: R$ {total:.2f}")
+
+--------------------------------------------------------------------------------
+[Páginas 41 e 42] Como decidir qual estrutura utilizar?
+--------------------------------------------------------------------------------
+Fluxograma de decisão:
+[Preciso armazenar vários dados] -> <Preciso modificar os elementos?>
+  - Se SIM -> Lista []
+  - Se NÃO -> Tupla ()
+
+Resumo:
+Listas representam coleções de dados que podem mudar. Tuplas representam sequências de dados que devem permanecer fixas.
+No contexto de Data Science, as listas serão utilizadas com maior frequência no armazenamento e processamento de conjuntos de dados, enquanto as tuplas são úteis para representar registros fixos, coordenadas, dimensões e até retornar múltiplos valores de uma função.
+
+--------------------------------------------------------------------------------
+[Páginas 43 a 46] Funções em Python
+--------------------------------------------------------------------------------
+Uma função é um bloco de código reutilizável, desenvolvido para executar uma determinada tarefa. As funções permitem organizar o programa, reduzir a repetição de código e facilitar sua manutenção.
+
+Exemplo conceitual:
+Entrada: Quantidade = 5, Preço = 150 -> Função: quantidade * preco -> Retorno: R$ 750
+
+Estrutura de uma função em Python:
+def nome_da_funcao(parametros_opcionais):
+    acao_a_ser_realizada
+
+Elementos da sintaxe:
+- def            : Palavra reservada utilizada para definir uma função (do inglês define).
+- nome_da_funcao : Identificador utilizado para chamar a função.
+- ()             : Local onde são definidos os parâmetros, quando necessários.
+- :              : Indica o início do bloco de instruções.
+- Indentação     : Identifica quais instruções pertencem à função. Recomenda-se utilizar quatro espaços.
+- Corpo da função: Conjunto de instruções que serão executadas.
+
+--------------------------------------------------------------------------------
+[Páginas 47 a 50] Exemplos de Funções e Diferença entre print e return
+--------------------------------------------------------------------------------
+Exemplo 1 - Função sem parâmetros:
+def mensagem():
+    print("Sistema de análise de vendas") # Exibe a mensagem no terminal
+
+mensagem() # Chama a função mensagem() para exibir a mensagem no terminal
+
+Exemplo 2 - Função com parâmetros:
+def exibir_produto(nome, preco):
+    print(f"Produto: {nome}") # Exibe o nome do produto no terminal
+    print(f"Preço: R$ {preco:.2f}") # Exibe o preço do produto no terminal com duas casas decimais
+
+exibir_produto("Notebook", 3500)
+
+Exemplo 3 - Função com retorno (return):
+def calcular_venda(quantidade, preco): # parâmetros quantidade e preço são passados para a função calcular_venda()
+    total = quantidade * preco # calcula o total da venda multiplicando a quantidade pelo preço
+    return total # retorna o valor total da venda para a função calcular_venda() e encerra a execução da função
+
+resultado = calcular_venda(5, 150)
+print(f"Total: R$ {resultado:.2f}") # Exibe o total da venda no terminal com duas casas decimais
+
+Diferença entre print e return:
+print()                               | return
+--------------------------------------|--------------------------------------
+Exibe uma informação                  | Retorna uma informação
+Apresenta o resultado no terminal     | Permite reutilizar o resultado
+Utilizado para comunicação            | Utilizado para processamento
+
+--------------------------------------------------------------------------------
+[Páginas 51 a 53] Exemplos 4 e 5 - Funções com listas e dicionários
+--------------------------------------------------------------------------------
+Exemplo 4 - Função recebendo lista como parâmetros:
+def calcular_total(vendas): # cria a função calcular_total() que recebe uma lista de vendas como parâmetro
+    return sum(vendas) # retorna a soma de todos os elementos da lista de vendas
+
+def calcular_media(vendas): # cria a função calcular_media() que recebe uma lista de vendas como parâmetro
+    return sum(vendas) / len(vendas) # retorna a média das vendas
+
+vendas = [150, 280, 350, 120, 500] # cria a lista chamada vendas com os valores das vendas
+
+print(calcular_total(vendas)) # exibe o total das vendas no terminal
+print(calcular_media(vendas)) # exibe a média das vendas no terminal
+
+Exemplo 5 - Função recebendo lista de dicionários:
+def calcular_faturamento(vendas):
+    total = 0 # Inicializa a variável total com o valor 0
+    for venda in vendas: # Laço de repetição para percorrer a lista de dicionários
+        total += venda["quantidade"] * venda["preco"]
+    return total
+
+vendas = [
+    {"produto": "Sensor de temperatura", "quantidade": 10, "preco": 85.00},
+    {"produto": "Sensor de vibração", "quantidade": 5, "preco": 250.00},
+    {"produto": "CLP", "quantidade": 3, "preco": 1800.00},
+    {"produto": "Motor elétrico", "quantidade": 4, "preco": 950.00},
+    {"produto": "Inversor de frequência", "quantidade": 2, "preco": 1500.00}
+]
+
+resultado = calcular_faturamento(vendas)
+print(f"Faturamento: R$ {resultado:.2f}")
+
+--------------------------------------------------------------------------------
+[Páginas 54 a 65] Exercícios e Entrega
+--------------------------------------------------------------------------------
+Ex 1) A empresa precisa armazenar os valores das vendas realizadas durante o dia.
+Desenvolva um programa em Python que permita:
+- Solicitar ao usuário o valor de cinco vendas.
+- Armazenar os valores em uma lista.
+- Exibir todas as vendas cadastradas.
+- Exibir a quantidade de vendas realizadas.
+
+Ex 2) Utilizando a lista de vendas desenvolvida na atividade anterior, implemente um programa que apresente os seguintes indicadores:
+- Valor total das vendas.
+- Valor médio das vendas.
+- Maior valor de venda.
+- Menor valor de venda.
+Exemplo de dados: vendas = [150, 350, 280, 500, 720]
+
+Ex 3) A empresa deseja identificar quais vendas atingiram a meta comercial estabelecida de R$ 500,00 por venda. Utilizando uma lista e estruturas de repetição e condicionais, desenvolva um programa que permita:
+- Exibir as vendas que atingiram a meta.
+- Exibir as vendas que não atingiram a meta.
+- Contabilizar quantas vendas atingiram a meta.
+- Calcular o percentual de vendas que atingiram a meta.
+
+Ex 4) A empresa possui cinco categorias fixas de produtos: Sensores, Motores elétricos, Controladores industriais, Inversores de frequência, Equipamentos de automação.
+Desenvolva um programa que permita:
+- Armazenar as categorias em uma tupla.
+- Exibir todas as categorias disponíveis.
+- Solicitar ao usuário o índice de uma categoria.
+- Verificar se o índice informado é válido.
+- Exibir a categoria selecionada.
+
+Ex 5) A empresa necessita armazenar informações mais detalhadas sobre seus produtos.
+Desenvolva um programa que solicite ao usuário: Código do produto, Nome do produto, Categoria, Preço unitário, Quantidade em estoque.
+Armazene essas informações em um dicionário e, posteriormente, exiba os dados cadastrados.
+
+Ex 6) A empresa precisa registrar diferentes vendas realizadas durante o dia.
+Desenvolva um programa que permita cadastrar três vendas, contendo as seguintes informações: Nome do produto, Quantidade vendida, Preço unitário.
+Cada venda deverá ser representada por um dicionário e armazenada em uma lista. Ao final, exiba todas as vendas cadastradas.
+
+Ex 7) Utilizando a lista de dicionários desenvolvida na atividade anterior, calcule e exiba:
+- O valor total de cada venda, multiplicando a quantidade pelo preço unitário.
+- O faturamento total da empresa.
+- A quantidade total de produtos vendidos.
+
+Ex 8) Para melhorar a organização e permitir a reutilização do código, implemente as seguintes funções:
+- calcular_faturamento(vendas): retorna o faturamento total.
+- calcular_quantidade(vendas): retorna a quantidade total de produtos vendidos.
+- calcular_ticket_medio(vendas): retorna o valor médio por registro de venda.
+As funções deverão receber a lista de vendas como parâmetro e retornar os resultados utilizando o comando return.
+
+Ex 9) A empresa deseja identificar qual registro de venda apresentou o maior valor financeiro.
+Desenvolva uma função denominada identificar_maior_venda(vendas) que receba a lista de vendas e retorne:
+- O nome do produto associado à maior venda.
+- O valor total dessa venda.
+
+Ex 10) Utilizando as funções desenvolvidas nas atividades anteriores, implemente um relatório gerencial contendo:
+- Quantidade de vendas realizadas.
+- Quantidade total de produtos vendidos.
+- Faturamento total.
+- Ticket médio por registro de venda.
+- Produto associado à maior venda.
+- Valor da maior venda.
+
+Entrega:
+Disponibilizar os códigos-fonte das atividades desenvolvidas em um repositório do GitHub, identificando cada atividade em um arquivo Python e entregar no Teams na atividade criada.
+
+--------------------------------------------------------------------------------
+[Páginas 66 a 72] Projeto Final: Dashboard com Machine Learning (K-Means)
+--------------------------------------------------------------------------------
+Título: Construção de Dashboard com Machine Learning com algoritmo K-Means
+Aplicação: S&M Business Analytics - Dashboard de análise de vendas industriais
+Objetivo: Realizar a análise de dados de vendas industriais, utilizando técnicas de visualização de dados e aprendizado de máquina com o algoritmo K-Means.
+Data: 28/11/2026
+
+Tecnologias utilizadas:
+- Python
+- Pandas
+- Plotly
+- Streamlit
+- Scikit-learn
+
+Funcionalidades e Elementos do Dashboard apresentados nas telas:
+1. Barra lateral (Configurações da análise):
+   - Upload da base de vendas em CSV (ex: vendas_mensais_100.csv, limite 200MB).
+   - Filtro de seleção do mês (ex: 2018-01).
+   - Controle deslizante (slider) para definir o número de clusters (de 2 a 6, ex: 3).
+
+2. Indicadores principais (KPIs - Exemplo 2018-01):
+   - Faturamento mensal: R$ 7780.50
+   - Unidades vendidas: 195
+   - Produtos diferentes: 1
+
+3. Visualizações gráficas:
+   - Gráfico de barras: Quantidade vendida por produto (ex: Produto A - 195 unidades).
+   - Gráfico de pizza/setores: Participação no faturamento (ex: Produto A - 100%).
+   - Método do cotovelo (Elbow Method): Gráfico de Inércia vs. Número de clusters (1 a 10), destacando o ponto ideal em K = 3.
+   - Gráfico de dispersão (Scatter Plot): Agrupamento de vendas (K = 3) relacionando unidades_vendidas (eixo X) e faturamento_rs (eixo Y), segmentado por cluster (0, 1, 2).
+
+4. Tabelas de dados:
+   - Visualização da base de dados original (colunas: mes, produto, unidades_vendidas, preco_unitario_rs, faturamento_rs).
+   - Visualização dos resultados do agrupamento (adicionando a coluna 'cluster' com a classificação de cada registro).
+
+--------------------------------------------------------------------------------
+[Página 73] Contato
+--------------------------------------------------------------------------------
+Obrigado!
+Prof. Me Daniel Vieira
+Email: danielvieira2006@gmail.com
+LinkedIn: Daniel Vieira
+Instagram: Prof daniel.vieira95
+UNISENAI - Inovação no Ensino Superior para a Indústria

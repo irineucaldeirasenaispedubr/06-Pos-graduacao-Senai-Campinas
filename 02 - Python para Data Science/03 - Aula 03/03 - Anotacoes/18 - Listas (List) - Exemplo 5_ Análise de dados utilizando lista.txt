@@ -1,0 +1,15 @@
+'18 - Listas (List) - Exemplo 5: Análise de dados utilizando lista.txt'
+
+# Ex 5: Calculando estatísticas de vendas
+vendas = [150, 280, 350, 120, 500] # Cria a lista chamada vendas
+total = sum(vendas) # Calcula o total das vendas
+quantidade = len(vendas) # Calcula a quantidade de elementos na lista
+media = total / quantidade # Calcula a média das vendas
+maior = max(vendas) # Calcula o maior valor da lista
+menor = min(vendas) # Calcula o menor valor da lista
+
+print(f"Total: R$ {total:.2f}") # Exibe o total das vendas no terminal com duas casas decimais
+print(f"Quantidade: {quantidade}") # Exibe a quantidade de elementos na lista no terminal
+print(f"Média: R$ {media:.2f}") # Exibe a média das vendas no terminal com duas casas decimais
+print(f"Maior venda: R$ {maior:.2f}") # Exibe o maior valor da lista no terminal com duas casas decimais
+print(f"Menor venda: R$ {menor:.2f}") # Exibe o menor valor da lista no terminal com duas casas decimais

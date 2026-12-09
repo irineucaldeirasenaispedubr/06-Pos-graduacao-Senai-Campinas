@@ -1,0 +1,14 @@
+'29 - Dicionários (Dictionary) - Principais métodos e iteração.txt'
+
+Principais métodos de dicionários:
+- keys()   : Retorna as chaves
+- values() : Retorna os valores
+- items()  : Retorna chaves e valores
+- get()    : Consulta um valor pela chave
+- update() : Atualiza informações
+- pop()    : Remove uma chave
+- clear()  : Limpa o dicionário
+
+# Ex 3: Exibindo todos os elementos do dicionário
+for chave, valor in produto.items():
+    print(f"{chave}: {valor}")

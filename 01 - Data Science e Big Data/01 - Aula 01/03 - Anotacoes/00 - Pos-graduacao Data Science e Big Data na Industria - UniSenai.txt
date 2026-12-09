@@ -1,0 +1,14 @@
+'00 - Pos-graduacao Data Science e Big Data na Industria - UniSenai.txt'
+
+================================================================================
+          PÓS-GRADUAÇÃO DATA SCIENCE E BIG DATA NA INDÚSTRIA - UNISENAI
+================================================================================
+Disciplina : Data Science e Big Data na Indústria
+Aula       : 01
+Professor  : Me. Daniel Vieira
+E-mail     : danielvieira2006@gmail.com
+LinkedIn   : Daniel Vieira
+Instagram  : @prof.daniel.vieira95
+================================================================================
+
+

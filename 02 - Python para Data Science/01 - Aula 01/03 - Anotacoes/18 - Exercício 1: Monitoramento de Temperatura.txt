@@ -1,0 +1,27 @@
+'18 - Exercício 1: Monitoramento de Temperatura.txt'
+
+Criar pasta "19 - Aula01-Ex1", venv, instalar bibliotecas e ativar ambiente.
+
+Uma indústria utiliza sensores para monitorar a temperatura de uma máquina durante seu funcionamento.
+
+Os registros são coletados em intervalos de uma hora.
+
+Desenvolva um programa em Python, no arquivo '20 - Industria utiliza sensores para monitorar de hora em hora a temperatura de uma maquina durante seu funcionamento.py', e que organize os dados em um DataFrame e apresente um gráfico de linhas.
+
+Dados:
+
+dados = {
+    "tempo": ["08:00", "09:00", "10:00", "11:00", "12:00", "13:00", "14:00", "15:00", "16:00", "17:00"],
+    "temperatura": [25, 28, 32, 35, 38, 42, 45, 41, 37, 33]
+}
+
+
+Perguntas:
+
+a) Em qual horário foi registrada a maior temperatura?
+
+b) Qual foi a menor temperatura registrada?
+
+c) Em qual intervalo ocorreu a maior elevação de temperatura?
+
+d) Como calcular a temperatura média utilizando df["temperatura"].mean()?

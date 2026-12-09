@@ -1,0 +1,773 @@
+'03 - Uma introducao informal ao Python.txt'
+
+Uma introducao informal ao Python.
+
+Nos exemplos seguintes, pode-se distinguir entrada e saida pela presenca ou ausencia dos prompts (>>> e ...): para repetir o exemplo, voce deve digitar tudo apos o prompt, quando o mesmo aparece; linhas que nao comecarem com um prompt sao na verdade as saidas geradas pelo interpretador. Observe que quando aparece uma linha contendo apenas o prompt secundario voce deve digitar uma linha em branco; eh assim que se encerra um comando de multiplas linhas.
+
+Voce pode usar o botao "Copy" (que aparece no canto superior direito ao passar o mouse ou tocar em um exemplo de codigo), que remove os prompts e omite a saida, para copiar e colar as linhas de entrada no seu interpretador.
+
+Muitos exemplos neste manual, mesmo aqueles inscritos na linha de comando interativa, incluem comanetarios. Comentarios em Python comecam com o caractere cerquilha # e estende ate o final da linha. Um comentario pode aparecer no inicio da linha ou apos espacos em branco ou codigo, mas dentro de uma string literal. O caractere cerquilha dentro de uma string literal eh apenas uma cerquilha. Como os comentarios sao para esclarecer o codigo e nao sao interpretados pelo Python, eles podem ser omitidos ao digitar exemplos.
+
+Alguns exemplos:
+
+# este eh o primeiro comentario
+spam = 1 	# e este eh o segundo comentario
+		# ... e agora um terceiro!
+texto = "# Este nao eh um comentario por estar entre aspas. "
+
+3.1 Usando Python como uma calculadora.
+
+Vamos experimentar alguns comandos simples em Python. Inicie o interpretador e aguarde o prompt primario, >>>. (Nao deve demorar muito).
+
+3.1.1 Numeros
+
+O interpretador funciona como uma calculadora bem simples: voce pode digitar uma expressao nele e o resultado sera apresentado. A sintaxe de expressoes eh a usual: operadores +, -, * e / podem ser usadas para realizar operacoes aritmeticas; parenteses (()) podem ser usados para agrupar expressoes. Por exemplo:
+
+>>> 2 + 2
+4
+>>> 50 - 5*6
+20
+>>> (50 - 5*6) / 4
+5.0
+>>> 8 / 5 # divisao sempre retorna um numero de ponto flutuante
+1.6
+
+Os numeros inteiros (por exemplo, 2, 4 e 20) sao do tipo int, aqueles com parte fracionaria (por exemplo, 5.0 e 1.6) sao do tipo float. Veremos mais sobre tipos numericos posteriormente neste tutorial.
+
+Divisao (/) sempre retorna ponto flutuante (float). Para fazer uma divisao pelo piso e receber um inteiro como resultado voce pode usar o operador //; para calcular o resto voce pode usar o %:
+
+>>> 17 / 3 # divisao classica retorna um ponto flutuante
+5.6666666666666667
+>>>
+>>> 17 // 3 # divisao pelo piso descarta a parte fracionaria
+5
+>>> 17 % 3 # o operador % retorna o resto da divisao
+2
+>>> 5 * 3 + 2 # quociente do piso * divisor + restante
+17
+
+Com Python, eh possivel usar o operador ** para calcular potencias [1]:
+
+>>> 5 ** 2 # 5 ao quadrado
+25
+>>> 2 ** 7 # 2 a potencia de 7
+128
+
+O sinal de igual ('=') eh usado para atribuir um valor a uma variavel. Depois de uma atribuicao, nenhum resultado eh exibido antes do proximo prompt:
+
+>>> largura = 20 
+>>> altura = 5 * 9
+>>> largura * altura
+
+Se uma variavel nao eh "definida" (nao tem um valor atribuido), tentar utiliza-la levantara um erro:
+
+>>> n # tentar acessar uma variavel nao definida
+Traceback (most recent call last):
+ File "<stdin>", line 1, in <module>
+NameError: name 'n' is not defined
+
+Ha suporte completo para ponto flutuante (float); operadores com operandos de diferentes tipos convertem o inteiro para ponto flutuante:
+
+>>> 4 * 3.75 - 1
+14.0
+
+No modo interativo, o valor da ultima expressao exibida eh atribuida a variavel _. Assim, ao utilizar Python como uma calculadora, fica mais facil prosseguir com os calculos, por exemplo:
+
+>>> taxa = 12.5 / 100
+>>> preco = 100.50
+>>> preco * taxa
+12.5625
+>>> preco + _
+113.0625
+>>> round(_, 2)
+113.06
+
+Essa variavel especial deve ser tratada como somente para leitura pelo usuario. Nunca lhe atribua explicitamente um valor - do contrario, estaria criando uma outra variavel (homonima) independente, que mascararia a variavel especial com seu comportamento magico.
+
+Alem de int e float, o Python oferece suporte a outros tipos de numeros, tais como Decimal e Fraction. O Python tambem possui suporte embutido a numeros complexos, e usa os sufixos j ou J para indicar a parte imaginaria (por exemplo, 3+5j).
+
+3.1.2. Texto
+
+Python pode manipular texto (representando pelo tipo str, tambem chamado de "strings"), bem como numeros. Isso inclui caracteres "!", palavras "coelho", nomes "Paris", frases "Eu te protejo.", etc, "Oba! :)". Eles podem ser colocados entre aspas simples ('...') ou aspas duplas ("...") com o mesmo resultado [2].
+
+>>> 'spam eggs' # aspas simples
+'spam eggs'
+>>> "Coelho de Paris, eu te protejo :)! Viva!'" # aspas duplas
+'Coelho de Paris, eu te protejo :)! Viva!'
+>>> '1975' # digitos e numerais envoltos em aspas tambem sao strings
+'1975'
+
+Para colocar aspas entre aspas, precisamos "escapa-la", precedendo-as com \. Alternativamente, podemos usar o outro tipo de aspas:
+
+>>> 'd\'agua' # use \' para escapar a aspa simples...
+"d'agua"
+>>> "d'agua" # ...ou use aspas duplas
+"d'agua"
+>>> '"Sim", eles disseram.'
+'"Sim, eles disseram.'
+>>> '"Copo d\'agua", eles pediram.'
+'"Copo d'agua", eles pediram.'
+
+No shell do Python, a definicao de string e a string de saida podem parecer diferentes. A funcao print() produz uma saida mais legivel, omitindo as aspas delimitadoras e imprimindo caracteres de escape e especiais:
+
+>>> s = 'Primeira linha.\nSegunda linha.' # \n significa nova linha
+>>> s # sem print(), caracteres especiais sao incluidos na string
+'Primeira linha.\nSegunda linha.'
+>>> print(s) # com print(), caracteres especiais sao interpretados, entao \n produz nova linha
+Primeira linha
+Segunda linha.
+
+Caso queira que os caracteres precedidos por \ sejam interpretados como caracteres especiais, voce pode usar strings brutas (raw, em ingles) adicionando um r antes da primeira aspa:
+
+>>> print('C:\this\name') # aqui \t significa tabulacao, \n significa nova linha
+C:	his
+ame
+>>> print(r'C:\this\name') # note o r antes da aspa
+c:\this\name
+
+Ha um aspecto sutil nas strings brutas: uma string bruta nao pode terminar em um numero impar de caracteres \; consulte o FAQ relacionado para mais informacoes e solucoes alternativas.
+
+As strings literais podem abranger varias linhas. Uma maneira eh usar as aspas triplas: """...""" ou '''...'''. Caracteres de fim de linha sao incluidos automaticamente na string, mas eh possivel evitar isso adicionando uma \ no final. No exemplo a seguir, a nova linha no inicio nao eh incluida:
+
+>>> print("""\
+... Uso: coisinha [OPCOES]
+...	-h		Exibe esta mensagem de uso
+...	-H hostname	Hostname para se conectar
+... """)
+Usage: coisinha [OPCOES]
+	-h 		Exibe esta mensagem de ajuda
+	-H		Hostname para se conectar
+>>>
+
+Strings podem ser concatenadas (coladas) com o operador +, e repetidas com *:
+
+>>> # 3 vezes 'un', seguido por 'ium'
+>>> 3 * 'un' + ium
+'unununium'
+
+Duas ou mais strings literais (ou seja, entre aspas) ao lado da outra sao automaticamente concatenados.
+
+>>> 'Py' 'thon'
+'Python'
+
+Esse recurso eh particularmente util quando voce quer quebrar strings longas:
+
+>>> texto = 	('Coloque varias strings dentro de parenteses '
+...		'para fazer com que elas sejam concatenadas.')
+>>> texto
+'Coloque varias strings dentro de parenteses para fazer com que elas sejam concatenadas.'
+
+Isso so funciona com duas strings literais, nao com variaveis ou expressoes:
+
+>>> prefixo = 'Py'
+>>> prefixo 'thon' # nao eh possivel concatenar uma variavel e um literal de string
+	File "<stdin>", line 1
+		prefixi 'thon'
+			^^^^^^
+SyntaxeError: invalid syntax
+>>> ('un' * 3) 'ium'
+	File "<stdin>", line 1
+	('un' * 3) 'ium'
+		   ^^^^^
+
+SyntaxeError: invalid syntax
+
+Se voce quizer concatenar variaveis ou uma variavel e uma literal, use +:
+
+>>> prefixo + 'thon'
+'Python'
+
+As strings podem ser indexadas (subscritas), com o primeiro caractere como indice 0. Nao existe um tipo especifico para caracteres; um caractere eh simplesmente uma string cujo tamanho eh 1:
+
+>>> palavra = 'Python'
+>>> palavra[0] # caractere na posicao 0
+'p'
+>>> palavra[5] # caractere na posicao 5
+'n'
+
+Indices tambem podem ser numeros negativos para iniciar a contagem pela direita:
+
+>>> palavra[-1] # ultimo caractere
+'n'
+>>> palavra[-2] # penultimo
+'o'
+>>> palavra[-6]
+'p'
+
+Note que dado que -0 eh o mesmo que 0, indices negativos comecam em -1.
+
+Alem da indexacao, o fatiamento tambem eh permitido. Embora a indexacao seja usada para obter caracteres individuais, fatiar permite que voce obtenha uma sbstring:
+
+>>> palavra[0:2] # caracteres da posicao 0 (incluida) ate 2 (excluida)
+'Py'
+>>> palavra[2:5] # caractere da posicao 2 (incluida) ate 5 (excluida)
+'tho'
+
+Os indices do fatiamento possuem padroes uteis; um primeiro indice omitido padrao eh zero, um segundo indice omitido eh por padrao o tamanho da string sendo fatiada:
+
+>>> palavra[:2] # caracteres do inicio ate a posicao 2 (excluida)
+'Py'
+>>> palavra[4:] # caracteres da posicao 4 (incluida) ate o fim
+'on'
+>>> palavra[-2:] # caracteres da penultima (incluida) ate o fim
+'on'
+
+Observe como o inicio sempre esta incluido, e o fim sempre eh excluido. Isso garante que s[:i] + s[i:] seja sempre igual a s:
+
+>>> palavra[:2] + palavra[2:]
+'Python'
+>>> palavra[:4] + palavra[4:]
+'Python'
+
+Uma maneira de lembrar como fatias funcionam eh pensar que os indices indicam posicoes entre caracteres, onde a borda esquerda do primeiro caractere eh 0. Assim, a borda direita do ultimo caractere de uma string de comprimento n tem indice n, por exemplo:
+
+ +---+---+---+---+---+---+
+ | P | y | t | h | o | n |
+ +---+---+---+---+---+---+
+ 0   1   2   3   4   5   6
+-6  -5  -4  -3  -2  -1   
+
+A primeira fileira de numeors indica a posicao dos indices 0...6 na string; a segunda fileira indica a posicao dos respectivos indices negativos. Uma fatia de i a j consiste em todos os caracteres entre as bordas i e j, respectivamente.
+
+Para indices positivos, o comprimento da fatia eh a diferenca entre os indices, se ambos estao dentro dos limites da string. Por exemplo, o comprimento de word[1:3] eh 2.
+
+A tentativa de usar um indice que seja muito grande resultara em um erro:
+
+>>> palavra[42] # a palavra so tem 6 caracteres
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+IndexError: string index out of range
+
+No entando, os indices de fatiamento dora do alcance sao tratados graciosamente (N.d.T: o termo originao "gracefully" indica robustez no tratamento de erros) quando usados para fatiamento. Um indice maior que o comprimento eh trocado pelo comprimento, um limite superior que o limite inferior produz uma string vazia:
+
+>>> palavra[4:42]
+'on'
+>>> palavra[42:]
+''
+
+As strings do Python nao podem ser alteradas - uma string eh imutavel. Portanto, atribuir a uma posicao indexada na sequencia resulta em um erro:
+
+>>> palavra[0] = 'j'
+Traceback ( most recent call last):
+   File "<stdin>", line 1, in <module>
+TypeError: 'str' object does not support item assignment
+>>> palavra[2:] = 'py'
+Traceback (most recent call last):
+   File "<stdin>", line 1, in <module>
+TypeError: 'str' object does not support item assignment
+
+Se voce precisar de uma string diferente, devera criar uma nova:
+
+>>> 'J' + palavra[1:]
+"Jython'
+>>> palavra[:2] + 'py'
+'Pypy'
+
+A funcao embutida len() devolve o comprimento de uma string:
+
+>>> s = 'supercalifragilisticexpialidoce'
+>>> len(s)
+31
+
+Ver tambem:
+
+Tipo sequencia de texto - str
+
+As strings sao exemplos de tipos de sequencia e suportam as operacoes comumente suportadas por esses tipos.
+
+String Methods
+
+As strings suportam uma grande quantidade de metodos para transformacoes basicas e busca.
+
+Literais de strings formatadas
+
+Strings literais que possuem expressoes embutidas.
+
+Sintaxe das strings de formato
+
+Informacoes sobre formatacao de string com metodo str.format().
+
+Formatacao de string no estilo printf
+
+As antigas operacoes de formatacao invocadas quando as strings sao o operando esquerdo do operador % sao descritas com mais detalhes aqui.
+
+
+Ver tambem:
+
+Tipo sequencia de texto - str
+
+As strings sao exemplos de tipos de sequencia e suportam as operacoes comumente suportadas por esses tipos.
+
+String Methods
+
+As strings suportam uma grande quantidade de metodos para transformacoes basicas e busca.
+
+Literais de strings formatadas
+
+Strings literais que possuem expressoes embutidas.
+
+Sintaxe das strings de formato
+
+Informacoes sobre formatacao de string com metodo str.format().
+
+Formatacao de string no estilo printf
+
+As antigas operacoes de formatacao invocadas quando as strings sao o operando esquerdo do operador % sao descritas com mais detalhes aqui.
+
+
+Ver tambem:
+
+Tipo sequencia de texto - str
+
+As strings sao exemplos de tipos de sequencia e suportam as operacoes comumente suportadas por esses tipos.
+
+String Methods
+
+As strings suportam uma grande quantidade de metodos para transformacoes basicas e busca.
+
+Literais de strings formatadas
+
+Strings literais que possuem expressoes embutidas.
+
+Sintaxe das strings de formato
+
+Informacoes sobre formatacao de string com metodo str.format().
+
+Formatacao de string no estilo printf
+
+As antigas operacoes de formatacao invocadas quando as strings sao o operando esquerdo do operador % sao descritas com mais detalhes aqui.
+
+
+Ver tambem:
+
+Tipo sequencia de texto - str
+
+As strings sao exemplos de tipos de sequencia e suportam as operacoes comumente suportadas por esses tipos.
+
+String Methods
+
+As strings suportam uma grande quantidade de metodos para transformacoes basicas e busca.
+
+Literais de strings formatadas
+
+Strings literais que possuem expressoes embutidas.
+
+Sintaxe das strings de formato
+
+Informacoes sobre formatacao de string com metodo str.format().
+
+Formatacao de string no estilo printf
+
+As antigas operacoes de formatacao invocadas quando as strings sao o operando esquerdo do operador % sao descritas com mais detalhes aqui.
+
+
+Ver tambem:
+
+Tipo sequencia de texto - str
+
+As strings sao exemplos de tipos de sequencia e suportam as operacoes comumente suportadas por esses tipos.
+
+String Methods
+
+As strings suportam uma grande quantidade de metodos para transformacoes basicas e busca.
+
+Literais de strings formatadas
+
+Strings literais que possuem expressoes embutidas.
+
+Sintaxe das strings de formato
+
+Informacoes sobre formatacao de string com metodo str.format().
+
+Formatacao de string no estilo printf
+
+As antigas operacoes de formatacao invocadas quando as strings sao o operando esquerdo do operador % sao descritas com mais detalhes aqui.
+
+
+3.1.3 Listas
+
+Python inclui diversas estruturas de dados compostas, usadas para grupar outros valores. A mais versatil eh list (lista), que pode ser escrita como uma lista de valores (itens) separados por virgula, entre colchetes. Os valores contidos na lista nao precisam ser todos do mesmo tipo.
+
+>>> quadrados = [1, 4, 9, 16, 25]
+>>> quadrados
+[1, 4, 9, 16, 25]
+
+Como strings (e todos os tipos embutidos de sequencia), listas pode ser indexados e fatiados:
+
+>>> quadrados[0] # indexacao retorna o item
+1
+>>> quadrados[-1]
+25
+>>> quadrados[-3:] # fatiamento retorna uma nova lista
+[9, 16, 25]
+
+As listas tambem suportam operacoes como concatenacao:
+
+>>> quadrados + [36, 49, 64, 81, 100]
+[1, 4, 9, 16, 25, 36, 49, 64, 81, 100]
+
+Diferente de strings, que sao imutaveis, listas sao mutaveis, ou seja, eh possivel alterar elementos individuais de uma lista:
+
+>>> cubos = [1, 8, 27, 65, 125] # algo errado aqui
+>>> 4 ** 3 # o cubo de 4 eh 64, nao 65!
+64
+>>> cubos[3] = 64 # substitui o valor errado
+>>> cubos
+[1, 8, 27, 64, 125, 216, 343]
+
+A atribuicao simples em Python nunca copia dados. Quando voce atribui uma lista a uma variavel, a variavel se rfere a lista existent. Quaisquer alteracoes que voce fizer na lista por meio de uma variavel serao vistas por todas as outras variaveis que se referem a ela:
+
+>>> rgb = ["Vermelho", "Verde", "Azul"]
+>>> rgba = rgb
+>>> id(rgb) == id(rgba) # elas referenciam o mesmo objetivo
+True
+>>> rgba.append("Alf")
+>>> rgb
+["Vermelho", "Verde", "Azul", "Alf"]
+
+Todas as operacoes de fatiamento devolvem uma nova lista contendo os elementos solicitados. Isso significa que o seguinte fatiamento devolve uma copia rasa da lista.
+
+>>> rgba_correto = rgba[:]
+>>> rgba_correto[-1] = "Alpha"
+>>> rgba_correto
+["Vermelho", "Verde", "Azul", "Alf"]
+
+Atribuicao a fatias tambem eh possivel, e isso pode ate alterar o tamanho da lista ou remover todos os itens dela:
+
+>>> letras = ['a', 'b', 'c', 'd', 'e', 'f', 'g']
+>>> letras
+['a', 'b', 'c', 'd', 'e', 'f', 'g']
+>>> # substitui alguns valores
+>>> letras[2:5] = ['C', 'D', 'E']
+>>> letras
+['a', 'b', 'C', 'D', 'E', 'f', 'g']
+>>> # agora remove-os
+>>> letras[2:5] = []
+>>> letras
+['a', 'b', 'f' 'g']
+>>> # Limpa a lista substituindo todos os elementos por uma lista vazia
+>>> letras[:] = []
+>>> letras
+[]
+
+A funcao embutida len() tambem se aplica a listas:
+
+>>> letras = ['a', 'b', 'c', 'd']
+>>> len(letras)
+4
+
+Eh possivel aninhar listas (criar listas contendo outras listas), por exemplo:
+
+>>> a = ['a', 'b', 'c']
+>>> n = [', 2, 3]
+>>> x = [a, n]
+>>> x
+[['a, 'b', 'c'], [1, 2, 3]]
+>>> x[0]
+['a', 'b', 'c']
+>>> x[0][1]
+'b'
+
+3.2 Primeiros passos para a programacao
+
+Claro, podemos usar o Python para tarefas mais complicadas do que somar 2 + 2. Por exemplo, podemos escrever o inicio da sequencia de Fibonacci assim:
+
+>>> # Sequencia de Fibonacci:
+>>> # a soma de dois elementos define a proxima
+>>> a, b = 0, 1
+>>> while a < 10:
+...	print(a)
+...	a, b = b, a+b
+...
+0
+1
+1
+2
+3
+5
+8
+
+Este exemplo introduz diversas caracteristicas ainda nao mencionadas.
+
+. A primeira linha contem uma atribuicao multipla: as variaveis a e b recebem simultaneamente os novos valores 0 e 1. Na ultima linha ha outro exemplo de atribuicao multipla demonstrando que expressoes do lado direito sao sempre avaliadas primeiro, antes da atribuicao. As expressoes do lado direito sao avaliadas da esquerda para a direita.
+
+. O laço de repeticao while executa enquanto a condicao (aqui: a < 10) permanece verdadeira. Em Python, como em C, qualquer valor inteiro que nao seja zero eh considerado verdadeiro; zero eh considerado falso. A condicao pode tambem ser uma cadeia de caracteres ou uma lista, ou qualquer sequencia; qualquer coisa com um tamanho maior que zero eh verdadeiro, enquanto sequencias vazias sao falsas. O teste usado no exemplo eh uma comparacao simples. Os operadores padroes de comparacao sao os mesmos de C: < (menor que), > (maioor que), == (igual), <= (menor ou igual), >= (maior ou igual) e != (diferente).
+
+. O corpo do laco eh indentado: indentacao em Python eh a maneira de agrupar comandos em blocos. No console interativo padrao voce tera que digitar tab ou espacos para indentar cada linha. Na pratica voce vai preparar scripts Python mais complicados em um editor de texto; a maioria dos editores de texto tem facilidades de indentacao automatica. Quando um comando composto eh digitado interativamente, deve ser finalizado por uma linha em branco (ja que o interpretador nao tem como adivinhar qual eh a ultima linha do comando). Observe que toda linha de um mesmo bloco de comandos deve ter a mesma indentacao.
+
+. A funcao print() escreve o valor dos argumentos fornecidos. Eh differente de apenas escrever a expressao noo interpretador (como fizemos anteriormente nos exemplos da calculadora) pela forma como lida com multiplos argumentos, quantidades de ponto flutuante e strings. As strings sao impressas sem aspas, e um espaco eh inserido entre os itens, assim voce pode formatar bem o resultado, dessa forma:
+
+>>> i = 256*256
+>>> print('O valor de i eh', i)
+O valor de i eh 65536
+
+O argumento nomeado end pode ser usado para evitar uma nova linha apos a saida ou finalizar a saida com uma atring diferente:
+
+>>> a, b = 0, 1
+>>> while a < 1000:
+...	print(a, end=',')
+...	a, b = b, a+b
+...	
+0,1,1,2,3,5,8,13,21,34,55,89,144,233,377,610,987,
+
+Notas de rodape
+
+[1] Uma vez que ** tem precedencia mais alta que -, -3**2 sera interpretado como -(3**2) e assim resultara em -9. Para evitar isso e obter 9, voce pode usar (-3)**2.
+
+[2] Ao contrario de outras linguagens, caracteres especiais como \n tem o mesmo significado com as aspas simples ('...') e duplas ("..."). A unica differenca entre as duas eh que, dentro de aspas simples, voce nao precisa escapar o " (mas voce deve escapar a \') e vice-versa.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

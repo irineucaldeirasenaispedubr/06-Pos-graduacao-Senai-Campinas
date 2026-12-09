@@ -1,0 +1,322 @@
+--------------------------------------------------------------------------------
+PÓS-GRADUAÇÃO DATA SCIENCE E BIG DATA NA INDÚSTRIA
+DISCIPLINA: DATA SCIENCE E BIG DATA - AULA 04
+PROF. ME DANIEL VIEIRA - UNISENAI
+--------------------------------------------------------------------------------
+
+================================================================================
+1. ETAPAS DE UM PROJETO DE DATA SCIENCE
+================================================================================
+
+1. DEFINIÇÃO DO PROBLEMA (OBJETIVO)
+   - Contexto
+   - Objetivos
+   - Questões de Pesquisa
+   - Entregas
+
+2. PREPARAÇÃO (COLETA E TRATAMENTO)
+   - Levantamento de Dados
+   - Limpeza, Transformação e Integração
+   - Carga de Dados
+
+3. ESCOLHA DO ALGORITMO (MODELAGEM)
+   - Classificação
+   - Regressão
+   - Agrupamento (Clustering)
+   - Associação
+   - Redução de Dimensionalidade
+
+4. TESTE (AVALIAÇÃO E VALIDAÇÃO)
+   - Métricas e Validação
+   - Comparação
+   - Ajuste de Hiperparâmetros
+
+5. VISUALIZAÇÃO / INTERPRETAÇÃO (ENTREGA)
+   - Gráficos, Relatórios e Painéis (Dashboards)
+   - Interpretação dos Resultados
+   - Recomendações
+
+================================================================================
+2. EXEMPLO DE MACHINE LEARNING: CLASSIFICAÇÃO DE CONSUMO ENERGÉTICO
+================================================================================
+
+Objetivo: Detectar problemas de qualidade dos dados, preparar os dados para
+modelos de Machine Learning, treinar uma Árvore de Decisão, interpretar métricas
+e aplicar um segundo classificador ao conceito de eficiência energética.
+
+Dataset: `consumo_energetico_alunos.csv` (5.050 linhas e 8 colunas)
+
+--- CÓDIGO 1: IMPORTAÇÃO DE BIBLIOTECAS ---
+
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import seaborn as sns
+from sklearn.model_selection import train_test_split
+from sklearn.impute import SimpleImputer
+from sklearn.pipeline import Pipeline
+from sklearn.compose import ColumnTransformer
+from sklearn.preprocessing import OneHotEncoder
+from sklearn.tree import DecisionTreeClassifier, plot_tree
+from sklearn.ensemble import RandomForestClassifier
+from sklearn.metrics import (
+    accuracy_score, precision_score, recall_score, f1_score,
+    classification_report, ConfusionMatrixDisplay
+)
+
+--- CÓDIGO 2: EXPLORAÇÃO E INSPECÇÃO DOS DADOS ---
+
+# Carregamento da base de dados
+df = pd.read_csv('consumo_energetico_alunos.csv')
+
+# Verificar dimensões
+print(f"Quantidade de linhas: {len(df)} | Quantidade de colunas: {len(df.columns)}")
+
+# Verificar tipos e ausentes
+print("Tipos de dados:")
+print(df.dtypes)
+print("\nAusentes:")
+print(df.isna().sum())
+print("\nDuplicados:", df.duplicated().sum())
+
+# Resumo descritivo das numéricas
+display(df.select_dtypes(include="number").describe().round(2))
+
+--- CÓDIGO 3: LIMPEZA E TRATAMENTO DE OUTLIERS ---
+
+# Limpeza e remoção de duplicatas exatas
+df1 = df.copy()
+df['timestamp'] = pd.to_datetime(df['timestamp'], errors='coerce')
+
+print('Removidas:', len(df) - len(df1), "duplicadas")
+print('Datas inválidas:', df['timestamp'].isna().sum())
+print('Temperaturas acima de 50°C para investigar:', (df['temperatura_ambiente_c'] > 50).sum())
+print('Consumo <= 0:', (df['consumo_kwh'] <= 0).sum())
+
+# Visualização de Outliers via Boxplot
+df[['producao_unidades', 'temperatura_ambiente_c', 'consumo_kwh']].plot(
+    kind='box', subplots=True, layout=(1,3), figsize=(15,5), sharey=False
+)
+plt.suptitle('Distribuição e valores extremos (investigação inicial)')
+plt.tight_layout()
+plt.show()
+
+================================================================================
+3. APRENDIZADO SUPERVISIONADO: CLASSIFICAÇÃO (CONSUMO ALTO / BAIXO)
+================================================================================
+
+Critério Didático de Rotulagem:
+- Consumo Alto: consumo_kwh > 400 kWh (Rótulo = 1)
+- Consumo Baixo: consumo_kwh <= 400 kWh (Rótulo = 0)
+
+* NOTA IMPORTANTE: A variável 'consumo_kwh' nunca deve ser incluída como preditora
+  na entrada do modelo, pois é ela própria a origem do rótulo (Target Leakage).
+
+--- TRATAMENTO DE DADOS AUSENTES: MÉDIA VS. MEDIANA ---
+
+| Critério                        | Média (Mean)            | Mediana (Median)        |
+|---------------------------------|-------------------------|-------------------------|
+| Distribuição Simétrica          | Recomendada             | Também pode ser usada   |
+| Presença de Outliers            | Sensível                | Mais robusta            |
+| Distribuição Assimétrica        | Pode ser distorcida     | Geralmente preferível   |
+| Exemplo Industrial              | Temperatura estável     | Consumo com picos       |
+
+--- CÓDIGO 4: PREPARAÇÃO DA PIPELINE E TREINAMENTO DA ÁRVORE DE DECISÃO ---
+
+# Criação do rótulo
+df["consumo_alto"] = (df["consumo_kwh"] > 400).astype(int)
+
+# Separação de atributos preditores e alvo
+numericas = ["producao_unidades", "temperatura_ambiente_c", "maquinas_ativas", "horas_operacao_turno"]
+categoricas = ["turno"]
+atributos = numericas + categoricas
+
+X = df[atributos]
+y = df["consumo_alto"]
+
+# Divisão Treino/Teste
+X_treino, X_teste, y_treino, y_teste = train_test_split(
+    X, y, test_size=0.20, random_state=42, stratify=y
+)
+
+# Pré-processamento via ColumnTransformer
+preprocessamento = ColumnTransformer([
+    ("num", SimpleImputer(strategy="median"), numericas),
+    ("cat", OneHotEncoder(handle_unknown="ignore"), categoricas)
+])
+
+# Pipeline com Árvore de Decisão
+modelo_consumo = Pipeline([
+    ("preparacao", preprocessamento),
+    ("arvore", DecisionTreeClassifier(max_depth=4, random_state=42))
+])
+
+modelo_consumo.fit(X_treino, y_treino)
+previsoes = modelo_consumo.predict(X_teste)
+
+--- CÓDIGO 5: FUNÇÃO DE AVALIAÇÃO DO DESEMPENHO ---
+
+def avaliar(nome, verdadeiro, previsto, rotulos=("Baixo", "Alto")):
+    print(f"\n== {nome} ==")
+    print(f"Acurácia: {accuracy_score(verdadeiro, previsto):.3f}")
+    print(f"Precisão (classe 1): {precision_score(verdadeiro, previsto, zero_division=0):.3f}")
+    print(f"Recall (classe 1): {recall_score(verdadeiro, previsto, zero_division=0):.3f}")
+    print(f"F1 (classe 1): {f1_score(verdadeiro, previsto, zero_division=0):.3f}")
+    print(classification_report(verdadeiro, previsto, target_names=rotulos, zero_division=0))
+    ConfusionMatrixDisplay.from_predictions(verdadeiro, previsto, display_labels=rotulos, cmap="Blues")
+    plt.title(nome)
+    plt.show()
+
+avaliar("Consumo ALTO/BAIXO (Árvore de Decisão)", y_teste, previsoes)
+
+--- CÓDIGO 6: SEGUNDO CLASSIFICADOR (RANDOM FOREST) ---
+
+modelo_rf = Pipeline([
+    ("preparacao", preprocessamento),
+    ("floresta", RandomForestClassifier(n_estimators=100, max_depth=5, random_state=42))
+])
+
+modelo_rf.fit(X_treino, y_treino)
+previsoes_rf = modelo_rf.predict(X_teste)
+avaliar("Consumo ALTO/BAIXO (Random Forest)", y_teste, previsoes_rf)
+
+--- COMPARAÇÃO DE RESULTADOS ---
+
+• Árvore de Decisão: Acurácia 96,9% | Precisão (Alto) 97,4% | Recall (Alto) 96,0%
+• Random Forest: Acurácia 97,1% | Precisão (Alto) 96,7% | Recall (Alto) 97,3%
+
+================================================================================
+4. APRENDIZADO NÃO SUPERVISIONADO: AGRUPAMENTO (K-MEANS)
+================================================================================
+
+Diferença entre Classificação e Agrupamento (Clustering):
+- Classificação: Aprende a partir de dados e categorias previamente rotulados.
+- Agrupamento: Identifica padrões e agrupa dados semelhantes sem rótulos prévios.
+
+Métrica de Inércia / WCSS (Within-Cluster Sum of Squares):
+Mede o grau de proximidade entre os pontos de cada grupo e o seu respetivo centroide.
+Quanto menor o WCSS, mais compactos são os grupos.
+
+--- EXEMPLO GUIADO K-MEANS: MÁQUINAS INDUSTRIAIS ---
+
+import pandas as pd
+import matplotlib.pyplot as plt
+from sklearn.cluster import KMeans
+from sklearn.preprocessing import StandardScaler
+
+# 1. Conjunto de Dados
+dados = {
+    "maquina": ["M01", "M02", "M03", "M04", "M05", "M06", "M07", "M08", "M09"],
+    "producao": [100, 120, 110, 500, 520, 490, 900, 920, 880],
+    "energia": [50, 55, 52, 200, 210, 195, 400, 410, 390]
+}
+df = pd.DataFrame(dados)
+
+# 2. Padronização dos Dados (StandardScaler)
+scaler = StandardScaler()
+X = scaler.fit_transform(df[["producao", "energia"]])
+
+# 3. Treinamento do K-Means (K=3)
+modelo = KMeans(n_clusters=3, random_state=42, n_init=10)
+df["grupo"] = modelo.fit_predict(X)
+
+# 4. Cálculo de Eficiência
+df["eficiencia"] = df["producao"] / df["energia"]
+
+# 5. Visualização dos Grupos
+plt.figure(figsize=(10, 8))
+plt.scatter(df["producao"], df["energia"], c=df["grupo"], cmap="viridis", s=120)
+plt.xlabel("Produção (unidades)")
+plt.ylabel("Energia (kWh)")
+plt.title("Agrupamento de Máquinas K-Means")
+plt.grid(alpha=0.3)
+plt.show()
+
+# 6. Método do Cotovelo (Elbow Method)
+inercias = []
+for k in range(1, 9):
+    modelo_k = KMeans(n_clusters=k, random_state=42, n_init=10)
+    modelo_k.fit(X)
+    inercias.append(modelo_k.inertia_)
+
+plt.figure(figsize=(8, 5))
+plt.plot(range(1, 9), inercias, marker="o")
+plt.xlabel("Número de clusters (K)")
+plt.ylabel("Inércia (WCSS)")
+plt.title("Método do Cotovelo")
+plt.xticks(range(1, 9))
+plt.grid(alpha=0.3)
+plt.show()
+
+================================================================================
+5. EXERCÍCIOS PROPOSTOS (APRENDIZADO NÃO SUPERVISIONADO)
+================================================================================
+
+--------------------------------------------------------------------------------
+EXERCÍCIO 1: AGRUPAMENTO DE VIAGENS UTILIZANDO K-MEANS
+--------------------------------------------------------------------------------
+
+Tabela de Dados:
+Viagem | Distância (km) | Tempo (horas)
+-------+----------------+--------------
+V01    | 15             | 0,5
+V02    | 20             | 0,7
+V03    | 18             | 0,6
+V04    | 25             | 0,8
+V05    | 150            | 2,5
+V06    | 180            | 3,0
+V07    | 160            | 2,8
+V08    | 200            | 3,5
+V09    | 650            | 9,0
+V10    | 700            | 10,0
+V11    | 680            | 9,5
+V12    | 750            | 11,0
+
+Tarefas:
+1. Criar DataFrame com as variáveis distancia e tempo.
+2. Padronizar com StandardScaler.
+3. Aplicar K-Means com K=3 e adicionar a coluna 'grupo'.
+4. Gerar gráfico de dispersão (distancia x tempo).
+5. Aplicar o Método do Cotovelo para avaliar a escolha do número de grupos.
+
+Questões de Análise:
+a) Quantos grupos de viagens foram identificados?
+b) Quais viagens apresentam características semelhantes?
+c) Qual grupo apresenta as maiores distâncias e maiores tempos de deslocamento?
+d) Como esses agrupamentos ajudam no planejamento logístico da empresa?
+e) O método do cotovelo indica que K=3 é adequado? Justifique.
+
+--------------------------------------------------------------------------------
+EXERCÍCIO 2: AGRUPAMENTO DE MÁQUINAS (VIBRAÇÃO E CORRENTE ELÉTRICA)
+--------------------------------------------------------------------------------
+
+Tabela de Dados:
+Máquina | Vibração (mm/s) | Corrente (A)
+--------+-----------------+-------------
+M01     | 1,2             | 5,0
+M02     | 1,5             | 5,5
+M03     | 1,3             | 5,2
+M04     | 1,7             | 6,0
+M05     | 3,5             | 10,0
+M06     | 3,8             | 11,0
+M07     | 4,0             | 10,5
+M08     | 4,2             | 12,0
+M09     | 7,5             | 18,0
+M10     | 8,0             | 19,0
+M11     | 8,5             | 20,0
+M12     | 9,0             | 21,0
+
+Tarefas:
+1. Criar DataFrame com as variáveis vibracao e corrente.
+2. Padronizar com StandardScaler.
+3. Aplicar K-Means com K=3 e criar coluna 'grupo'.
+4. Gerar gráfico de dispersão (vibracao x corrente).
+5. Aplicar o Método do Cotovelo para avaliar a escolha de K.
+
+Questões de Análise:
+a) Quantos grupos foram identificados?
+b) Quais máquinas apresentam os menores valores de vibração e corrente?
+c) Qual grupo apresenta os maiores valores dessas variáveis?
+d) Como os agrupamentos ajudam a equipe de manutenção preventiva/preditiva?
+e) Uma máquina com vibração e corrente elevadas necessariamente apresenta falha? Justifique.
+f) O método do cotovelo confirma K=3 como escolha adequada?

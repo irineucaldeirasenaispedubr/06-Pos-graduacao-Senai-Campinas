@@ -1,0 +1,15 @@
+'05 - Estruturas de repetição - Exemplo: Média de 5 temperaturas.txt'
+
+Exemplo: Digitar 5 valores de temperatura para calcular a média
+
+soma = 0 # Inicializa a variável 'soma' com o valor 0 para armazenar a soma das temperaturas
+
+for i in range(5): # loop for que itera 5 vezes (de 0 a 4) para solicitar a entrada de 5 temperaturas
+    temperatura = float(input(f"Temperatura {i + 1}: ")) # Solicita ao usuário que digite a temperatura e converte a entrada para float
+    soma += temperatura # Adiciona a temperatura digitada à variável 'soma' para calcular a soma total das temperaturas
+
+# Calcula a média das temperaturas dividindo a soma total por 5 (número de temperaturas)
+media = soma / 5
+
+# Exibe a temperatura média formatada com duas casas decimais usando f-string para formatação da saída.
+print(f"Temperatura média: {media:.2f} °C")

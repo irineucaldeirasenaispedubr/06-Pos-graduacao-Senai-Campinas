@@ -1,0 +1,23 @@
+'09 - Resumo dos Comandos Pandas Apresentados na Aula.txt'
+
+--------------------------------------------------------------------------------
+9. RESUMO DOS COMANDOS PANDAS APRESENTADOS NA AULA
+--------------------------------------------------------------------------------
+Função                | Descrição / Finalidade
+----------------------+---------------------------------------------------------
+pd.DataFrame()        | Cria um DataFrame a partir de dicionários/listas.
+pd.read_csv()         | Lê arquivo no formato CSV.
+df.head() / df.tail() | Mostra as primeiras / últimas linhas.
+df.shape              | Retorna a quantidade de linhas e colunas (tupla).
+df.info()             | Exibe tipos de dados e contagem de não-nulos.
+df.describe()         | Gera estatísticas descritivas básicas.
+df['coluna']          | Seleciona uma coluna (Series).
+df[['c1', 'c2']]      | Seleciona múltiplas colunas (DataFrame).
+df[df['col'] > x]     | Filtro condicional de linhas.
+df.sort_values()      | Ordena o DataFrame por uma ou mais colunas.
+df.groupby()          | Agrupa os dados por categorias.
+df.mean() / df.sum()  | Calcula a média / soma das colunas numéricas.
+df.min() / df.max()   | Retorna valor mínimo / máximo.
+df.corr()             | Calcula a matriz de correlação de Pearson.
+
+

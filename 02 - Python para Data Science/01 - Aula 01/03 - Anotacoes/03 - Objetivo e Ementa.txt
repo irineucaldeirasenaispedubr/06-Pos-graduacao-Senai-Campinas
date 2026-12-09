@@ -1,0 +1,23 @@
+'03 - Objetivo e Ementa.txt'
+
+--- OBJETIVO E EMENTA ---
+
+
+
+Objetivo:
+
+Desenvolver a competência para a utilização da Linguagem de programação Python em ambientes industriais.
+
+
+
+Ementa:
+
+1. A linguagem de programação Python
+
+2. Sintaxe básica, tipos de variáveis, operadores, desvio condicional, laços de repetição, números, strings, listas, tuplas, dicionário, data e hora, funções e arquivos.
+
+3. Leitura e Gravação de dados (CSV, Flat Files, Excel, JSON)
+
+4. Geração de gráficos (pizza, barra, caixa, histograma, linha, dispersão etc.)
+
+5. Criação de interface gráfica com Streamlit

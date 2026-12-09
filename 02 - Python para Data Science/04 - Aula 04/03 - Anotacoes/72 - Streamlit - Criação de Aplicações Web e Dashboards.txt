@@ -1,0 +1,62 @@
+'61 - Streamlit - Criação de Aplicações Web e Dashboards.txt'
+
+O Streamlit é um framework de código aberto da linguagem Python que permite desenvolver aplicações web interativas, dashboards e interfaces para projetos de Data Science, Inteligência Artificial e Machine Learning.
+Sua principal característica é permitir a criação de interfaces gráficas utilizando apenas Python, sem a necessidade de conhecimentos em HTML, CSS e JavaScript.
+
+Principais aplicações:
+- Desenvolvimento de dashboards interativos.
+- Visualização e análise de dados.
+- Criação de interfaces para modelos de Machine Learning.
+- Monitoramento de processos industriais.
+- Desenvolvimento de aplicações de Inteligência Artificial.
+- Prototipagem rápida de aplicações web.
+
+Arquitetura de execução:
+Código Python (app.py) -> Streamlit (Servidor web) -> Navegador web (Gráficos, tabelas e componentes interativos)
+
+Instalação e execução:
+- Instalação: pip install streamlit pandas plotly
+- Exemplo mínimo (app.py):
+  import streamlit as st
+  st.title("Minha primeira aplicação")
+  st.write("Olá, mundo!")
+- Comando para executar: streamlit run app.py (ou python -m streamlit run app.py)
+- Endereço padrão: http://localhost:8501
+
+Comandos básicos de exibição:
+- st.title()     : Título principal
+- st.header()    : Cabeçalho
+- st.subheader() : Subtítulo
+- st.text()      : Texto simples
+- st.write()     : Exibição de textos, variáveis e objetos
+- st.markdown()  : Texto com formatação Markdown
+- st.caption()   : Legenda
+- st.divider()   : Linha divisória
+- st.code()      : Exibição de código-fonte
+- st.latex()     : Exibição de fórmulas matemáticas
+
+Exemplo de uso de textos:
+import streamlit as st
+st.title("S&M Business Analytics")
+st.header("Análise de dados")
+st.subheader("Relatório de vendas")
+st.write("Dashboard de monitoramento de vendas.")
+st.markdown("**Faturamento mensal da empresa**")
+st.caption("Fonte: Departamento Comercial")
+st.divider()
+
+Comandos de entrada e interação (Widgets):
+- st.text_input()    : Entrada de texto
+- st.number_input()  : Entrada de números
+- st.text_area()     : Entrada de textos longos
+- st.button()        : Botão
+- st.checkbox()      : Caixa de seleção
+- st.radio()         : Seleção de uma opção
+- st.selectbox()     : Lista suspensa
+- st.multiselect()   : Seleção de múltiplas opções
+- st.slider()        : Controle deslizante
+- st.date_input()    : Seleção de data
+- st.time_input()    : Seleção de horário
+- st.file_uploader() : Carregamento de arquivos
+- st.toggle()        : Controle de ativação
+

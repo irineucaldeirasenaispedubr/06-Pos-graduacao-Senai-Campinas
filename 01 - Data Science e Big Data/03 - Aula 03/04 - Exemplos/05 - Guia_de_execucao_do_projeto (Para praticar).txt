@@ -1,0 +1,65 @@
+================================================================================
+GUIA PRÁTICO: PIPELINE DE DATA SCIENCE E BIG DATA (S&M INDUSTRY TECH)
+================================================================================
+
+1. ESTRUTURAÇÃO DO AMBIENTE E DIRETÓRIOS
+--------------------------------------------------------------------------------
+No terminal do Cloud Shell/Debian, crie e organize os diretórios:
+
+$ cd ~
+$ mkdir -p "06 - Pos-graduacao Senai Campinas/03 - Aula 03/01 - Arquivos"
+$ mkdir -p "06 - Pos-graduacao Senai Campinas/03 - Aula 03/04 - Exemplos"
+
+Ative o ambiente virtual para gerenciar dependências de forma isolada:
+$ source ~/env/bin/activate
+
+Instalação das bibliotecas necessárias (evitando problemas de espaço em disco):
+$ pip install pandas scikit-learn pyspark jupytext --no-cache-dir
+
+
+2. ETAPAS DO PIPELINE DE CÓDIGO (SCRIPT PYTHON)
+--------------------------------------------------------------------------------
+Arquivo principal: 02 - 02_projeto_sm_industry_manutencao_preditiva.py
+
+[ETAPA 1] COMPREENSÃO E ANÁLISE EXPLORATÓRIA
+- Importação do dataset via Pandas (read_csv).
+- Verificação do número de registros, colunas e distribuição da variável target (falha).
+
+[ETAPA 2] PREPARAÇÃO E TRATAMENTO DE DADOS
+- Remoção de duplicadas (drop_duplicates).
+- Preenchimento de valores ausentes/nulos (fillna) utilizando a mediana das variáveis numéricas.
+
+[ETAPA 3] MACHINE LEARNING SUPERVISIONADO (SCIKIT-LEARN)
+- Divisão em conjunto de Treino e Teste (train_test_split).
+- Normalização/Escalonamento dos dados (StandardScaler).
+- Treinamento do modelo de classificação (RandomForestClassifier).
+- Avaliação do desempenho (classification_report / F1-Score).
+
+[ETAPA 4] MACHINE LEARNING NÃO SUPERVISIONADO (K-MEANS)
+- Escalonamento global das features operacionais.
+- Agrupamento das máquinas em clusters de comportamento (KMeans com K=3).
+- Avaliação da qualidade do agrupamento via Coeficiente de Silhueta.
+- Identificação de perfis: Operação Normal, Desgaste Severo e Anomalia Térmica.
+
+[ETAPA 5] PROCESSAMENTO DISTRIBUÍDO EM BIG DATA (PYSPARK)
+- Inicialização da SparkSession.
+- Limpeza distribuída de nulos (dropna) e vetorização das variáveis (VectorAssembler).
+- Treinamento do modelo RandomForest em ambiente distribuído (pyspark.ml).
+- Avaliação com MulticlassClassificationEvaluator (Acurácia e F1-Score).
+
+
+3. COMANDOS ÚTEIS NO TERMINAL
+--------------------------------------------------------------------------------
+- Abrir/Editar o script Python no editor vi:
+  $ vi "02 - 02_projeto_sm_industry_manutencao_preditiva.py"
+
+- Executar o script completo:
+  $ python3 "02 - 02_projeto_sm_industry_manutencao_preditiva.py"
+
+- Sincronizar o script .py para Notebook .ipynb (para entrega acadêmica):
+  $ jupytext --to notebook "02 - 02_projeto_sm_industry_manutencao_preditiva.py" -o "02 - 02_projeto_sm_industry_manutencao_preditiva.ipynb"
+
+- Limpeza de cache (em caso de erro de espaço em disco):
+  $ pip cache purge
+  $ rm -rf ~/.cache/pip /tmp/*
+================================================================================

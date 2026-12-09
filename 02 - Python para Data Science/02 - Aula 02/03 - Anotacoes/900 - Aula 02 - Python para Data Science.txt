@@ -1,0 +1,529 @@
+================================================================================
+Pós-Graduação: Data Science e Big Data na Indústria
+Disciplina: Python para Data Science
+Aula 02
+Prof. Me Daniel Vieira
+Instituição: UNISENAI - Inovação no Ensino Superior para a Indústria
+================================================================================
+
+--------------------------------------------------------------------------------
+[Página 2] Sistema de versionamento de código - Git
+--------------------------------------------------------------------------------
+Para utilizá-lo é necessário instalar através do site:
+https://git-scm.com/
+
+Detalhes do site:
+- About: Git's performance and ecosystem
+- Learn: Pro Git book, videos, tutorials, and cheat sheet
+- Tools: Command line tools, GUIs, and hosting services
+- Reference: Git's reference documentation
+- Install: Binary releases for all major platforms (Ex: Latest source release 2.56.0 - Install for Windows / Source code)
+- Community: Get involved! Bug reporting, mailing list, chat, development and more.
+
+--------------------------------------------------------------------------------
+[Página 3] GitHub
+--------------------------------------------------------------------------------
+GitHub - repositório onde os códigos ficam armazenados na nuvem:
+https://github.com/
+
+--------------------------------------------------------------------------------
+[Página 4] Sistema de versionamento de código - Git: Principais Comandos
+--------------------------------------------------------------------------------
+Sistema de controle de versão que registra as alterações dos arquivos ao longo do tempo, facilitando o desenvolvimento, a organização e a colaboração em projetos.
+
+Fluxo de trabalho do Git:
+Working Directory (arquivos do projeto)
+  --[ git add ]--> Staging Area (área de preparação)
+  --[ git commit ]--> Repositório Local (histórico de versões)
+  --[ git push ]--> GitHub (repositório remoto)
+
+Arquivos importantes:
+- .gitignore: Informa ao Git quais arquivos e pastas devem ser ignorados (ex.: venv/, .venv/, __pycache__/).
+- README.md: Arquivo de documentação do projeto (descrição, como executar, dependências, etc.).
+
+Comandos básicos:
+- git --version : Exibe a versão do Git.
+- git config --global user.name "Seu Nome" : Define seu nome de usuário.
+- git config --global user.email "seu@email.com" : Define seu e-mail.
+- git init : Inicializa um repositório Git na pasta do projeto.
+- git clone <url> : Clona um repositório existente.
+- git status : Mostra o estado dos arquivos (modificados, novos, etc.).
+- git add <arquivo> : Adiciona um arquivo à área de preparação (staging).
+- git add . : Adiciona todas as alterações.
+- git commit -m "mensagem" : Registra as alterações no histórico com uma mensagem.
+- git log : Exibe o histórico de commits.
+
+Comandos úteis:
+- git diff : Mostra as diferenças entre versões.
+- git restore <arquivo> : Descarta alterações não commitadas.
+- git rm <arquivo> : Remove um arquivo do repositório.
+- git tag v1.0 : Cria uma tag (ex.: versão do projeto).
+
+Sincronização com o GitHub:
+- git remote add origin <url> : Associa o repositório local ao repositório remoto (GitHub).
+- git push -u origin main : Envia as alterações para o GitHub e define a branch principal.
+- git pull : Baixa e mescla as alterações do GitHub no projeto local.
+
+Trabalhando com branches:
+- git branch : Lista as branches do projeto.
+- git branch <nome> : Cria uma nova branch.
+- git checkout <nome> : Alterna para a branch informada.
+- git merge <nome> : Mescla as alterações de outra branch na branch atual.
+
+Exemplo de fluxo prático:
+1. git init -> Inicializa o repositório.
+2. git add . -> Adiciona as alterações.
+3. git commit -m "Primeira versão" -> Registra a versão.
+4. git remote add origin <url> -> Associa ao GitHub.
+5. git push -u origin main -> Envia o projeto para o GitHub.
+6. git clone <url> -> Clona um repositório existente (ex.: para obter um projeto já criado).
+
+--------------------------------------------------------------------------------
+[Página 5] Tipos de variáveis em Python
+--------------------------------------------------------------------------------
+Tipos de variáveis:
+- int: Armazena números inteiros (ex: 3, 100, -5)
+- float: Números com ponto flutuante (ex: 3.14, 100.0, 0.5)
+- str: Armazena texto (ex: "Senai", "Daniel")
+- boolean: True, False
+
+Função type():
+- type(): função que retorna o tipo da variável utilizada.
+
+Funções para conversão de dados:
+- Inteiros: int(dado para conversão)
+- Float: float(dado para conversão)
+- String: str(dado para conversão)
+- Booleano: bool(dado para conversão)
+
+--------------------------------------------------------------------------------
+[Página 6] Tipos de dados e formatação de saída
+--------------------------------------------------------------------------------
+- f-string: Formatação de string para escrever valores de variáveis.
+
+Operadores de formatação:
+- %s : string
+- %d : inteiro
+- %f : float
+- %c : caractere
+
+--------------------------------------------------------------------------------
+[Página 7] Tipos de dados e formatação de saída (Exemplo: ex1.py)
+--------------------------------------------------------------------------------
+nome_aluno = 'Rocky' # Declaração de variável
+idade_aluno = 15 # Declaração de variável
+media_aluno = 8.45 # Declaração de variável
+
+# Formatação de string com o operador %
+print('Nome do aluno é %s, ele tem %d anos e sua média é %f.' % (nome_aluno, idade_aluno, media_aluno))
+
+# Formatação de string com o operador % e número de casas decimais
+print('Nome do aluno é %s, ele tem %d anos e sua média é %.2f.' % (nome_aluno, idade_aluno, media_aluno))
+
+nome_aluno = 'Daniel'
+idade_aluno = 31
+media_aluno = 10
+
+# Formatação de string com o método format
+print('Nome do aluno é {}, ele tem {} anos e sua média é {}'.format(nome_aluno, idade_aluno, media_aluno))
+
+# Formatação de string com f-string
+print(f'Nome do aluno é {nome_aluno}, ele tem {idade_aluno} anos e sua média é {media_aluno}.')
+
+# Formatação de string com f-string com número de casas decimais
+print(f'Nome do aluno é {nome_aluno}, ele tem {idade_aluno} anos e sua média é {media_aluno:.2f}.')
+
+--------------------------------------------------------------------------------
+[Página 8] Entradas de dados com Python
+--------------------------------------------------------------------------------
+Em Python, existem diferentes maneiras de realizar a entrada de dados, dependendo de onde as informações serão obtidas:
+
+1. Teclado (Dados informados diretamente pelo usuário):
+   nome = input("Digite seu nome:")
+
+2. Arquivos (Dados lidos de arquivos: texto, CSV, etc.):
+   with open('dados.txt') as arq:
+       conteudo = arq.read()
+
+3. Planilhas (Dados de planilhas, ex.: Excel):
+   import pandas as pd
+   dados = pd.read_excel("planilha.xlsx")
+
+4. Bancos de Dados (Dados de bancos de dados, ex.: SQLite, MySQL):
+   import sqlite3
+   conexao = sqlite3.connect("meu_banco.db")
+
+5. APIs (Dados de serviços externos via API, ex.: JSON):
+   import requests
+   resposta = requests.get("https://api.exemplo.com")
+   dados = resposta.json()
+
+--------------------------------------------------------------------------------
+[Página 9] Entradas de dados com Python - 1. Entrada de dados com input()
+--------------------------------------------------------------------------------
+A função input() permite que o usuário digite informações durante a execução do programa.
+
+Exemplo:
+nome = input("Digite seu nome: ") # Variável que recebe o nome do usuário
+print("Olá,", nome)
+
+Observação: A função input() sempre retorna uma string (str), mesmo quando o usuário digita um número.
+
+--------------------------------------------------------------------------------
+[Página 10] Entradas de dados com Python - 2. Entrada de números inteiros - int()
+--------------------------------------------------------------------------------
+Para receber um número inteiro, utilizamos int() para converter o texto digitado.
+
+Exemplo:
+nome = input("Digite o nome do aluno: ") # Armazena o nome do aluno na variável 'nome'
+idade = int(input("Digite a idade: ")) # Armazena a idade do aluno na variável 'idade'
+
+print(f"O aluno {nome} tem {idade} anos.") # Exibe o nome e a idade do aluno usando f-string para formatação da saída.
+
+--------------------------------------------------------------------------------
+[Página 11] Entradas de dados com Python - 3. Entrada de números decimais - float()
+--------------------------------------------------------------------------------
+Para trabalhar com números decimais, utilizamos float().
+
+Exemplo:
+nome_aluno = input("Digite o nome do aluno: ") # Armazena o nome do aluno na variável 'nome_aluno'
+idade_aluno = int(input("Digite a idade: ")) # Armazena a idade do aluno na variável 'idade_aluno'
+media_aluno = float(input("Digite a média: ")) # Armazena a média do aluno na variável 'media_aluno'
+
+print(f"Nome do aluno é {nome_aluno}, "
+      f"ele tem {idade_aluno} anos "
+      f"e sua média é {media_aluno:.2f}.")
+
+--------------------------------------------------------------------------------
+[Página 12] Entradas de dados com Python - 4. Entrada de números decimais com vírgula
+--------------------------------------------------------------------------------
+Como no Brasil utilizamos vírgula para representar números decimais, podemos utilizar o método replace().
+
+Exemplo:
+# Armazena o preço na variável 'preco' e substitui vírgula por ponto para conversão correta para float
+preco = float(input("Digite o preço: ").replace(",", "."))
+print(f"Preço: R$ {preco:.2f}")
+
+--------------------------------------------------------------------------------
+[Página 13] Entradas de dados com Python - 5. Entrada de vários valores
+--------------------------------------------------------------------------------
+É possível receber vários valores na mesma linha utilizando split().
+
+Exemplo:
+nome, idade, cidade = input(
+    "Digite nome, idade e cidade separados por espaço: "
+).split() # Armazena os valores digitados pelo usuário nas variáveis 'nome', 'idade' e 'cidade'
+
+idade = int(idade) # Converte a idade de string para inteiro
+
+# Exibe o nome, idade e cidade do usuário usando f-string para formatação da saída.
+print(f"{nome} tem {idade} anos e mora em {cidade}.")
+
+--------------------------------------------------------------------------------
+[Página 14] Entradas de dados com Python - 6. Entrada de dados com tratamento de erros
+--------------------------------------------------------------------------------
+Podemos utilizar try e except para evitar que o programa seja encerrado quando o usuário informar um valor inválido.
+
+Exemplo:
+try: # Solicita ao usuário que digite sua idade e tenta convertê-la para um número inteiro
+    # a função int() é usada para converter a entrada do usuário (que é uma string) em um número inteiro.
+    idade = int(input("Digite sua idade: "))
+    print(f"Sua idade é {idade} anos.") # a função print() exibe a idade do usuário usando f-string para formatação da saída.
+
+# O bloco except é executado se ocorrer um erro durante a execução do bloco try.
+except ValueError:
+    # O bloco except captura a exceção ValueError, que ocorre quando a conversão para inteiro
+    # falha (por exemplo, se o usuário digitar uma string que não pode ser convertida para inteiro).
+    # Nesse caso, uma mensagem de erro é exibida solicitando ao usuário que digite um número inteiro válido.
+    print("Erro: digite um número inteiro válido.")
+
+--------------------------------------------------------------------------------
+[Páginas 15 e 16] Comentários em Python
+--------------------------------------------------------------------------------
+Comentários são úteis quando precisamos descrever alguma etapa, função ou estrutura dentro do próprio código. Essa descrição precisa ser dada como uma anotação e, por isso, não pode ser considerada um código para ser interpretada dentro do ambiente.
+
+Temos dois tipos de comentários em Python: comentários de uma linha e comentários de várias linhas.
+
+Comentários de uma linha são feitos adicionando um símbolo de hashtag (#) no início de uma linha de código. Tudo o que vier depois do símbolo # em uma linha será considerado um comentário:
+
+Exemplo - Comentário simples:
+# Exemplo de comentário simples em uma linha
+print("Este é um comentário simples em uma linha.")
+
+Exemplo - Comentário com múltiplas linhas (usando aspas triplas """ ou '''):
+"""
+Este é um comentário de múltiplas linhas.
+Data Science e Big Data na Indústria
+"""
+print("Este é um comentário de múltiplas linhas.")
+
+--------------------------------------------------------------------------------
+[Páginas 17 e 18] Estruturas condicionais
+--------------------------------------------------------------------------------
+Nas estruturas condicionais temos o if, o else e o elif.
+
+O if é uma palavra-chave em Python que significa "se". Ele é usado para formar uma estrutura condicional, que permite que você verifique se uma determinada condição é verdadeira ou falsa e, em seguida, executa um bloco de código específico, se a verificação for verdadeira.
+
+Sintaxe - If simples:
+if condição:
+    # faça algo
+
+Sintaxe - If else:
+if condição:
+    # código caso seja verdade
+else:
+    # código caso seja falso
+
+Por fim, temos o elif, uma palavra-chave em Python que significa "senão, se" e pode ser considerado uma união do else com o if. Ela é usada em conjunto com a palavra-chave if para formar uma estrutura condicional encadeada.
+
+Sintaxe - Estrutura encadeada com elif:
+if condição1:
+    # faça algo
+elif condição2:
+    # faça outra coisa
+elif condição3:
+    # faça mais alguma coisa
+
+--------------------------------------------------------------------------------
+[Página 19] Operadores lógicos Python
+--------------------------------------------------------------------------------
+Os operadores lógicos são utilizados para combinar condições e tomar decisões em um programa. São muito utilizados nas estruturas condicionais if, elif e else, permitindo verificar duas ou mais condições simultaneamente.
+
+Em Python, existem três operadores lógicos principais:
+- and (E): Retorna True se todas as condições forem verdadeiras.
+- or (OU): Retorna True se pelo menos uma condição for verdadeira.
+- not (NÃO): Inverte o resultado lógico de uma condição.
+
+--------------------------------------------------------------------------------
+[Páginas 20 e 21] Operadores lógicos Python - 1. Operador and (E)
+--------------------------------------------------------------------------------
+O operador and exige que todas as condições sejam verdadeiras para retornar True.
+
+Tabela-verdade do operador and:
+Condição A | Condição B | A and B
+True       | True       | True
+True       | False      | False
+False      | True       | False
+False      | False      | False
+
+Exemplo:
+idade = 20 # armazena o valor 20 na variável idade
+possui_cnh = True # armazena True na variável possui_cnh
+
+if idade >= 18 and possui_cnh: # condição com operador and
+    print("Você pode dirigir.") # mensagem
+else: # se não
+    print("Você não pode dirigir.") # mensagem
+
+--------------------------------------------------------------------------------
+[Páginas 22 e 23] Operadores lógicos Python - 2. Operador or (OU)
+--------------------------------------------------------------------------------
+O operador or retorna True quando pelo menos uma das condições é verdadeira.
+
+Tabela-verdade do operador or:
+Condição A | Condição B | A or B
+True       | True       | True
+True       | False      | True
+False      | True       | True
+False      | False      | False
+
+Exemplo:
+temp = 70 # armazena em temp o valor 70
+corrente_el = 15 # armazena em corrente_el o valor 15
+
+if temp > 50 or corrente_el > 20: # verifica se uma das condições é verdadeira e exibe a mensagem
+    print('Verificar as condições do motor elétrico') # exibe a mensagem
+else: # se não
+    print('Motor em operação normal') # exibe a mensagem
+
+--------------------------------------------------------------------------------
+[Páginas 24 e 25] Operadores lógicos Python - 3. Operador not (NÃO)
+--------------------------------------------------------------------------------
+O operador not inverte o estado lógico da variável / valor lógico de uma condição.
+
+Tabela-verdade do operador not:
+Condição | Resultado
+True     | False
+False    | True
+
+Exemplo:
+sistema_ativo = False # inicia a variável
+print(sistema_ativo) # imprime o valor dela
+print(not sistema_ativo) # imprime o valor com a negação
+
+if not sistema_ativo:
+    print("O sistema está desligado.")
+else:
+    print("O sistema está funcionando.")
+
+--------------------------------------------------------------------------------
+[Páginas 26 a 34] Exercícios - Estruturas Condicionais e Operadores Lógicos
+--------------------------------------------------------------------------------
+1) Escreva um programa que peça à pessoa usuária para fornecer dois números e exibir o número maior.
+
+2) Escreva um programa que solicite o percentual de crescimento de produção de uma empresa e informe se houve um crescimento (porcentagem positiva) ou um decrescimento (porcentagem negativa).
+
+3) Escreva um programa que leia valores médios de preços de um modelo de carro por 3 anos consecutivos e exiba o valor mais alto e mais baixo entre esses três anos.
+
+4) Escreva um programa que pergunte o preço de três produtos e indique qual o produto com menor preço.
+
+5) Um estabelecimento está vendendo combustíveis com descontos variados. Para o etanol, se a quantidade comprada for maior ou igual 15 litros, o desconto será de 4% por litro. Caso contrário, será de 3% por litro. Para o diesel, se a quantidade comprada for maior ou igual a 15 litros, o desconto será de 5% por litro. Caso contrário, será de 3% por litro. O preço do litro de diesel é R$ 2,00, o preço do litro de etanol é R$ 1,70, o preço da gasolina é R$ 4,50. Para gasolina maior ou igual a 20 L, 3% de desconto. Se não, sem desconto. Escreva um programa que leia a quantidade de litros vendidos e o tipo de combustível (E para etanol, D para diesel, G - Gasolina) e calcule o valor a ser pago pelo cliente. 
+Tenha em mente algumas dicas:
+- O valor do desconto será a multiplicação entre preço do litro, quantidade de litros e o valor do desconto.
+- O valor a ser pago por um cliente será o resultado da multiplicação do preço do litro pela quantidade de litros menos o valor de desconto resultante do cálculo.
+
+6) Em uma empresa de venda de imóveis você precisa criar um código que analise os dados de vendas anuais para ajudar a diretoria na tomada de decisão. O código precisa coletar os dados de quantidade de venda durante os anos de 2022 e 2023 e fazer um cálculo de variação percentual. A partir do valor da variação, deve ser enviada às seguintes sugestões:
+- Para variação acima de 20%: bonificação para o time de vendas.
+- Para variação entre 2% e 20%: pequena bonificação para time de vendas.
+- Para variação entre 2% e -10%: planejamento de políticas de incentivo às vendas.
+- Para variações abaixo de -10%: corte de gastos.
+
+7) Desenvolva um programa que solicite dois números e uma operação matemática (+, -, * ou /). Utilize estruturas condicionais para identificar a operação e apresentar o resultado. Caso o usuário escolha uma divisão por zero, exiba uma mensagem de erro.
+
+8) Uma loja oferece descontos de acordo com o valor total da compra. Solicite o nome do cliente e o valor da compra.
+- Abaixo de R$ 100: 0% de desconto
+- De R$ 100 até menos de R$ 500: 5% de desconto
+- De R$ 500 até menos de R$ 1.000: 10% de desconto
+- R$ 1.000 ou mais: 15% de desconto
+
+9) Uma empresa deseja identificar o nível de consumo energético de suas máquinas. Solicite o nome da máquina, sua potência em kW e a quantidade de horas de funcionamento.
+Calcule o consumo: Consumo (kWh) = Potência (kW) x Horas
+Classifique o resultado conforme faixas didáticas:
+- Menos de 100 kWh: Baixo consumo.
+- De 100 até menos de 300 kWh: Consumo moderado.
+- 300 kWh ou mais: Alto consumo.
+
+10) Uma empresa deseja analisar o desempenho mensal de seus vendedores. Desenvolva um programa que solicite o nome de um vendedor, sua meta mensal e o valor total vendido. O programa deverá calcular o percentual de atingimento da meta e classificar o desempenho:
+- Abaixo de 80%: Abaixo da meta
+- 80% até menos de 100%: Próximo da meta
+- 100% até menos de 120%: Meta atingida
+- 120% ou mais: Meta superada
+Valide se a meta é maior que zero e se as vendas não são negativas.
+
+11) Uma indústria utiliza sensores para monitorar a temperatura de suas máquinas. Desenvolva um programa que solicite o nome da máquina e sua temperatura atual em graus Celsius. Utilize estruturas condicionais para determinar o estado operacional:
+- Abaixo de 40°C: Operação normal
+- De 40°C até menos de 60°C: Atenção
+- De 60°C até 80°C: Alerta de aquecimento
+- Acima de 80°C: Temperatura crítica
+Caso a temperatura seja crítica, apresente a mensagem: ALERTA: verificar imediatamente a máquina!
+
+12) Um sistema monitora a temperatura e a vibração de uma máquina industrial. Criar um programa para permitir que o usuário digite a temperatura e a vibração, e o sistema emita um alerta quando a temperatura ultrapassar 80°C ou a vibração ultrapassar 15 mm/s.
+
+13) Solicite o nome de usuário e a senha. Permita o acesso apenas quando o usuário for "admin" e a senha for "1234".
+
+14) Solicite o valor de uma compra e informe se o cliente é VIP. O cliente receberá 10% de desconto quando a compra for superior a R$ 500 ou ele for VIP.
+
+15) Solicite a temperatura e a umidade de um ambiente industrial. Exiba um alerta quando a temperatura ultrapassar 35°C e a umidade estiver abaixo de 30%.
+
+--------------------------------------------------------------------------------
+[Página 35] Estruturas de repetição
+--------------------------------------------------------------------------------
+As estruturas de repetição, também chamadas de laços ou loops, permitem executar um bloco de código várias vezes, sem precisar reescrever as mesmas instruções.
+
+- while: Repete um bloco enquanto uma condição for verdadeira.
+- for: Percorre elementos de uma sequência ou outro objeto iterável.
+
+--------------------------------------------------------------------------------
+[Página 36] Estruturas de repetição - Estrutura while
+--------------------------------------------------------------------------------
+O while executa um bloco de código enquanto a condição estabelecida for verdadeira.
+
+Exemplo:
+contador = 1 # inicia a variável contador com o valor 1
+
+while contador <= 5: # loop while que continua enquanto contador for menor ou igual a 5
+    print(f"Contador: {contador}") # exibe o valor atual do contador usando f-string para formatação da saída.
+    contador += 1 # incrementa o valor do contador em 1 a cada iteração do loop
+
+--------------------------------------------------------------------------------
+[Página 37] Estruturas de repetição - Estrutura for
+--------------------------------------------------------------------------------
+O for permite percorrer uma sequência de valores.
+
+Exemplo:
+for numero in range(1, 6): # loop for que itera de 1 a 5 (inclusive)
+    print(numero) # exibe o valor atual de 'numero' a cada iteração do loop
+
+--------------------------------------------------------------------------------
+[Página 38] Estruturas de repetição - Exemplo: Média de 5 temperaturas
+--------------------------------------------------------------------------------
+Exemplo: Digitar 5 valores de temperatura para calcular a média
+
+soma = 0 # Inicializa a variável 'soma' com o valor 0 para armazenar a soma das temperaturas
+
+for i in range(5): # loop for que itera 5 vezes (de 0 a 4) para solicitar a entrada de 5 temperaturas
+    temperatura = float(input(f"Temperatura {i + 1}: ")) # Solicita ao usuário que digite a temperatura e converte a entrada para float
+    soma += temperatura # Adiciona a temperatura digitada à variável 'soma' para calcular a soma total das temperaturas
+
+# Calcula a média das temperaturas dividindo a soma total por 5 (número de temperaturas)
+media = soma / 5
+
+# Exibe a temperatura média formatada com duas casas decimais usando f-string para formatação da saída.
+print(f"Temperatura média: {media:.2f} °C")
+
+--------------------------------------------------------------------------------
+[Página 39] Estruturas de repetição - Exemplo: Validação de senha
+--------------------------------------------------------------------------------
+Exemplo: Digitar a senha e se for correta exibe acesso permitido
+
+while True: # loop infinito que continua até que a senha correta seja digitada
+    senha = input("Digite a senha: ") # Solicita ao usuário que digite a senha e armazena na variável 'senha'
+
+    if senha == "1234": # Verifica se a senha digitada é igual a "1234"
+        print("Acesso permitido!") # Exibe mensagem de acesso permitido se a senha estiver correta
+        break # Encerra o loop se a senha estiver correta
+
+    print("Senha incorreta!") # Exibe mensagem de senha incorreta se a senha digitada não for igual a "1234"
+
+--------------------------------------------------------------------------------
+[Páginas 40 e 41] Estruturas de repetição - Exemplo: Monitoramento de máquinas (ex16.py)
+--------------------------------------------------------------------------------
+Exemplo: Digitar a quantidade de máquinas para digitar o valor de temperatura
+
+# Solicita ao usuário que digite a quantidade de máquinas a serem analisadas e converte a entrada para um número inteiro
+quantidade = int(input("Quantas máquinas deseja analisar? "))
+alertas = 0 # Inicializa a variável 'alertas' com o valor 0 para contar a quantidade de alertas de temperatura elevada
+soma = 0 # Inicializa a variável 'soma' com o valor 0 para armazenar a soma das temperaturas
+
+# Loop que itera de 0 até a quantidade de máquinas digitada pelo usuário
+for i in range(quantidade):
+    temperatura = float(
+        input(f"Temperatura da máquina {i + 1}: ") # Solicita ao usuário que digite a temperatura da máquina e converte a entrada para float
+    )
+
+    soma += temperatura # Adiciona a temperatura digitada à variável 'soma' para calcular a soma total das temperaturas
+
+    if temperatura > 80: # Verifica se a temperatura digitada é maior que 80
+        alertas += 1 # Incrementa a variável 'alertas' em 1 para contar a quantidade de alertas de temperatura elevada
+        print("ALERTA: temperatura elevada!") # Exibe mensagem de alerta se a temperatura digitada for maior que 80
+    else: # Se a temperatura digitada for menor ou igual a 80, exibe mensagem de temperatura normal
+        print("Temperatura normal.") # Exibe mensagem de temperatura normal se a temperatura digitada for menor ou igual a 80
+
+if quantidade > 0: # Verifica se a quantidade de máquinas digitada pelo usuário é maior que 0
+    media = soma / quantidade # Calcula a média das temperaturas dividindo a soma total pela quantidade de máquinas digitada pelo usuário
+    # Exibe a temperatura média formatada com duas casas decimais usando f-string para formatação da saída.
+    print(f"Temperatura média: {media:.2f} °C")
+    # Exibe a quantidade de alertas de temperatura elevada usando f-string para formatação da saída.
+    print(f"Quantidade de alertas: {alertas}")
+else: # Se a quantidade de máquinas digitada pelo usuário for menor ou igual a 0, exibe mensagem informando que nenhuma máquina foi analisada
+    # Exibe mensagem informando que nenhuma máquina foi analisada se a quantidade de máquinas digitada pelo usuário for menor ou igual a 0
+    print("Nenhuma máquina analisada.")
+
+--------------------------------------------------------------------------------
+[Página 42] Exercícios - Estrutura de repetição
+--------------------------------------------------------------------------------
+1) Mostrar os números de 1 a 100 utilizando while.
+2) Solicitar um número e apresentar sua tabuada de 1 a 10 utilizando for.
+3) Solicitar 10 números e calcular a soma total.
+4) Solicitar as notas de 5 alunos e calcular a média da turma.
+5) Solicitar a temperatura de 10 máquinas, contar quantas ultrapassaram 80°C e calcular a temperatura média.
+
+--------------------------------------------------------------------------------
+[Página 43] Contato
+--------------------------------------------------------------------------------
+Obrigado!
+Prof. Me Daniel Vieira
+Email: danielvieira2006@gmail.com
+LinkedIn: Daniel Vieira
+Instagram: Prof daniel.vieira95
+UNISENAI - Inovação no Ensino Superior para a Indústria

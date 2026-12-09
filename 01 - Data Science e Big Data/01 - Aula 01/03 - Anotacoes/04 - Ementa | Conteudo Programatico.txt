@@ -1,0 +1,136 @@
+'04 - Ementa | Conteudo Programatico.txt"
+
+--------------------------------------------------------------------------------
+4. EMENTA / CONTEÚDO PROGRAMÁTICO
+--------------------------------------------------------------------------------
+1. Big Data e Data Science no contexto da indústria.
+
+2. Dados estruturados e não estruturados: geração, armazenamento e recuperação.
+
+3. Softwares e ecossistemas (Spark, Hadoop, Python, Jupyter, SQL, NoSQL).
+
+4. Mineração de Dados (Data Mining) industrial.
+
+5. Descoberta de Conhecimento em Bases de Dados (KDD - Knowledge Discovery in Databases).
+
+6. Aprendizagem de Máquina (Machine Learning): técnicas e aplicações industriais.
+
+---------------------------------------------------------------------------------
+
+Abaixo a descricao com um pouco mais de detalhes sobre as ementas | conteudos programaticos.
+
+----------------------------------------------------------------------------------------------------
+1. Big Data e Data Science no contexto da Industria :
+----------------------------------------------------------------------------------------------------
+
+Big Data e Data Science sao os pilares da Industria 4.0, transformando fabricas tradicionais em ambientes  inteligentes, conectados e orientados a dados.
+
+Abaixo estao os principais contextos e aplicacoes dessas tecnologias no cenario industrial:
+
+1 - Manutencao Preditiva.
+
+. Como funciona: Sensores sao instalados no maquinario (IoT) coletam dados de temperatura, vibracao e ruido em tempo real.
+
+. Impacto: Algoritmos de Machine Learning analisam esses dados para prever exatamente quando uma peca vai falhar, agendando o reparo antes que ocorra uma quebra e evitando paradas nao planejadas na producao.
+
+2 - Otimizacao de Processos e Eficiencia Operacional.
+
+. Como funciona: Analise do fluxo completo da linha de montagem atraves do cruzamento de dados de diferentes etapas.
+
+. Impacto: Identificacao de gargalos na producao, reducao do desperdicio de materia-prima e otimizacao do consumo de energia eletrica.
+
+3 - Controle de Qualidade Automatizado.
+
+. Como funciona: Cameras de alta resolucao integradas a modelos de Visao Computacional inspecionam os produtos na esteira.
+
+. Impacto: Deteccao instantanea de microfissuras ou defeitos esteticos que passariam despercebidos pelo olho humano, garantindo padronizacao sem desacelerar a linha.
+
+4 - Gestao inteligente da Cadeia de Suprimentos (Supply Chain).
+
+. Como funciona: Cruzamento de dados internos de inventario 
+
+. Impacto: Previsao assertiva de demanda, permitindo produzir a quantidade correta, reduzir custos com estoque parado e evitar a falta de produtos no mercado.
+
+5 - Seguranca do Trabalho.
+
+. Como funciona: Monitoramento de dados ambientais e wearables (dispositivos vestiveis) usados pelos operarios.
+
+. Impacto: Alertas em tempo real sobre vazamentos e gases, temperaturas extremas ou comportamento de risco, prevenindo acidentes graves no chao de fabrica.
+
+----------------------------------------------------------------------------------------------------
+2. Dados estruturados e nao estruturados: geracao, armazenamento e recuperacao.
+----------------------------------------------------------------------------------------------------
+
+Aqui esta um resumo objetivo e estruturado sobre dados estruturados e nao estruturados.
+
+1 - Dados estruturados versus Dados Nao Estruturados.
+
+. Dados estruturados: Sao altamente organizados e seguem um modelo ou esquema predefinido (linhas e colunas), tipicos de bancos de dados relacionais (SQL) e tabelas (como arquivos CSV ou DataFrames do Pandas). Exemplos na industria: Metricas de producao poor turno, leituras continuas de sensores de temperatura, contadores de pecas e registros de horarios de funcionamento de maquinas.
+
+. Dados Nao Estruturados: Nao possuem um formato tabular ou esquema pre-definido, o que torna a sua organizacao e analise mais complexa.  Exemplos na industria: Relatorios de manutencao em texto livre, imagens de cameras de inspecao de qualidade, gravacoes de audio de paineis de controle e arquivos de log de erros de sistemas.
+
+2 - Geracao de Dados na Industria.
+
+A geracao ocorre de forma continua no ambiente industrial moderno (Industria 4.0):
+
+. Sensores IoT: Dispositivos fisicos geram milhares de pontos de dados por segundo (vibracao, corrente eletrica, consumo de energia).
+
+. Sistemas Corporativos: ERPs E MES registram ordens de fabricacao, paradas de linha e dados de inventario.
+
+. Inspecao Visual: Cameras geram fluxos massivos de imagens e videos para deteccao de defeitos superficiais.
+
+3 - Armazenamento.
+
+O armazenamento varia conforme a natureza do dado:
+
+. Para Dados Estruturados: Banco de Dados relacionais (PostgreSQL, MySQL) e arquivos tabulares estruturados otimizados para consultas rapidas.
+
+. Para Dados Nao Estruturados: Data Lakes (Um data lake é um repositório centralizado que permite armazenar todos os seus dados estruturados e não estruturados em qualquer escala. Você pode armazenar seus dados como estão, sem precisar primeiro estruturá-los e executar diferentes tipos de análise, desde painéis e visualizações até processamento de big data, análise em tempo real e machine learning para orientar melhores decisões.), sistemas de arquivos distribuidos ou banco de dados NoSQL, capazes de armazenar grandes volumes de documentos em texto, imagens e videos sem uma estrutura rigida previa. Data Warehouse (Um data warehouse é um banco de dados otimizado para analisar dados relacionais provenientes de sistemas transacionais e aplicações de linha de negócios.),dependendo dos requisitos, uma organização típica exigirá um data warehouse e um data lake, pois atendem a diferentes necessidades e casos de uso. A estrutura de dados e o esquema são definidos antecipadamente para otimizar consultas SQL rápidas, em que os resultados são normalmente usados para relatórios e análises operacionais. Os dados são limpos, enriquecidos e transformados para que possam atuar como a “fonte única da verdade” em que os usuários podem confiar. Portanto, à medida que as organizações com data warehouses veem os benefícios dos data lakes, elas evoluem seu warehouse para incluir data lakes e habilitar diversos recursos de consulta, casos de uso de ciência de dados e recursos avançados para descobrir novos modelos de informações. 
+
+4 - Recuperacao e Processamento.
+
+A recuperacao consiste em extrair valor e preparar esses dados para o consumo de algoritmos ou analistas:
+
+. Filtragem e Limpeza: Tratamento de valores ausentes (com media ou mediana) e remocao de duplicatas.
+
+. Transformacao: Conversao de variaveis categoricas em numeros (como one-Hot Encoding) e normalizacao de escalas (como o StandardScaler em modelos de Machine Learning).
+
+. Consultas e Modelagem: Uso de ferramentas como Pandas em Python para consultar bases estruturadas, ou pipelines de Machine Learning (como Arvores de Decisao e K-Means) para extrair padroes e agrupar comportamentos operacionais automaticamente.
+
+---------------------------------------------------------------------------------------------------
+3. Softwares e ecossitemas (Spark, Hadoop, Python, Jupyter, SQL, NoSQL).
+---------------------------------------------------------------------------------------------------
+
+No contexto de Big Data e Analise de Dados na Industria, a escolha do ecossistema tecnologico depende diretamente do volume, da velocidade e da variedade dos dados gerados no chao de fabrica. Abaixo estao as principais ferramentas e ecossistemas que estruturam essa arquitetura:
+
+1 - Hadoop (Armazenamento e Processamento Distribuido).
+
+. HDF (Hadoop Distributed File System): Atua como a infraestrutura central de armazenamento distribuido, permitindo guardar grandes volumes de dados estruturados e nao estruturados em clusters de computadores.
+
+. MapReduce & YARN: Gerenciam o processamento em lote e a alocacao de recursos computacionais  atraves do cluter. Embora altamente escalavel, costuma ser mais lento devido as operacoes constantes de leitura e escrita em disco.
+
+2 - Apache Spark (Computacao em Memoria).
+
+. Processamento In-Memory: Eh uma evolucao do MapReduce tradicional que executa operacoes diretamente na memoria RAM, tornando o processamento de grandes massas de dados ate 100 vezes mais rapido.
+
+. Ecosistema Integrado: O Spark possui modulos especializados como Spark SQL (para consultas interativas), Spark Streaming (para analise de dados em tempo real) e MLlib (para algoritmos de Machine Learning em escala). Atraves do PySpark, integra-se nativamente com a linguagem Python.
+
+3 - Python e Jupyter (Ambiente Interativo e Analise).
+
+. Python: Tornou-se a linguagem padrao em Data Science devido a sua versatilidade e bibliotecas poderosas para manipulacao e modelagem matematica (pandas, numpy, scikit-learn, matplotlib).
+
+. Jupyter / Google Colab: Proporcionam um fluxo de trabalho iterativo e modular atraves de notebooks ou terminais interativos, permitindo testar hipoteses, visualizar graficos e documentar o codigo lado a lado com explicacoes textuais.
+
+4 - Bancos de Dados: SQL versus NoSQL. 
+
+. SQL (Estruturado): Bancos relacionais tradicionais ideais para dados tabulares bem definidos, como ordens de fabricacao, turnos e metricas consolidadas de producao.
+
+. NoSQL (Nao estruturados / Semi-estruturados): Solucoes flexiveis projetadas para lidar com grandes volumes de dados sem esquema rigido, como arquivos de log de erros de maquinas, imagens de inspecao de qualidade e telemetria complexa de IoT.
+
+---------------------------------------------------------------------------------------------------
+4. Mineracao de Dados (Data Mining) industrial.
+---------------------------------------------------------------------------------------------------
+
+A Mineracao de Dados(ou Data Mining) consiste no processo de extrair padroes ocultos, correlacoes, tendencias e informacoes uteis a partir de grandes volumes de dados brutos. No contexto industrial, ela atua como a ponte entre a coleta massiva de dados (sensores IoT, ERPs, registros de turno) e a tomada de decisao estrategica ou automatizada
+
+

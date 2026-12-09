@@ -1,0 +1,37 @@
+'03 - Tipos de arquivos utilizados em Data Science - 1. JSON.txt'
+
+JSON - JavaScript Object Notation
+O JSON é um formato textual de armazenamento e intercâmbio de dados que utiliza uma estrutura de chaves e valores. Permite representar objetos, listas e estruturas hierárquicas.
+É muito utilizado na comunicação entre aplicações, APIs REST e sistemas web.
+
+Exemplo: vendas.json
+[
+    {
+        "produto": "Motor",
+        "quantidade": 10,
+        "faturamento": 5000.00
+    },
+    {
+        "produto": "Sensor",
+        "quantidade": 20,
+        "faturamento": 2000.00
+    },
+    {
+        "produto": "Inversor",
+        "quantidade": 5,
+        "faturamento": 7500.00
+    }
+]
+
+Leitura utilizando Python e Pandas:
+import pandas as pd # importa a biblioteca
+df = pd.read_json("vendas.json") # armazena o json lido em df
+print(df) # imprime o json lido no terminal
+
+Características:
+- Formato textual e legível por humanos.
+- Permite estruturas aninhadas.
+- Suporta diferentes tipos de dados.
+- Muito utilizado em APIs e integração de sistemas.
+- Pode ocupar mais espaço devido à repetição das chaves.
+

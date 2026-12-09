@@ -1,0 +1,47 @@
+'10 - Gerenciador de pacotes (Pip) e Ambiente Virtual (Venv).txt'
+
+--- GERENCIADOR DE PACOTES (PIP) E AMBIENTE VIRTUAL (VENV) ---
+
+O PIP (Package Installer for Python) busca os pacotes no PyPI (Python Package Index), baixa os arquivos necessários e realiza a instalação.
+
+Comandos úteis do PIP:
+- pip --version                 : Verificar a versão do PIP
+- pip install pandas            : Instalar uma biblioteca
+- pip list                      : Listar pacotes instalados
+- pip show pandas               : Consultar informações do pacote
+- pip install --upgrade pandas  : Atualizar uma biblioteca
+- pip uninstall pandas          : Remover uma biblioteca
+- pip freeze > requirements.txt : Registrar dependências
+- pip install -r requirements.txt : Instalar dependências de um projeto
+
+Exemplo de instalação de bibliotecas para análise de dados:
+python -m pip install pandas numpy matplotlib
+
+Importação no código:
+import pandas as pd
+import numpy asnp
+import matplotlib.pyplot as plt
+
+Diferenças fundamentais:
+- Python : Interpretar e executar programas
+- PIP    : Instalar e gerenciar bibliotecas
+- VENV   : Criar ambientes virtuais isolados
+- requirements.txt : Registrar as dependências do projeto
+
+Passo a passo para usar venv no VS Code:
+1. Criar o ambiente:
+   python -m venv venv (ou .venv)
+2. Ativar o ambiente:
+   - Windows (PowerShell): venv\Scripts\Activate.ps1
+   - Windows (CMD): venv\Scripts\activate.bat
+   - Linux / macOS: source .venv/bin/activate
+3. Instalar as bibliotecas no ambiente ativado:
+   python -m pip install pandas numpy matplotlib scikit-learn
+4. Verificar instalados:
+   python -m pip list
+5. Registrar dependências:
+   python -m pip freeze > requirements.txt
+6. Desativar o ambiente:
+   deactivate
+
+

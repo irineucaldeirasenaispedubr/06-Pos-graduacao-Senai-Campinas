@@ -1,0 +1,125 @@
+================================================================================
+GUIA PRÁTICO E COMPLETO: CIÊNCIA DE DADOS E BIG DATA NO GOOGLE CLOUD SHELL
+Padrão de Mercado para Desenvolvimento e Entrega
+================================================================================
+
+01. VISÃO GERAL DO AMBIENTE
+--------------------------------------------------------------------------------
+O desenvolvimento é realizado diretamente via terminal Linux (Debian) no Google 
+Cloud Shell. A metodologia consiste em desenvolver e testar em scripts Python 
+(.py) leves usando o editor `vi`, com execução direta pelo terminal ou IPython, 
+e conversão final para Jupyter Notebook (.ipynb) via `jupytext`.
+
+
+02. ESTRUTURAÇÃO DE DIRETÓRIOS E PROJETO
+--------------------------------------------------------------------------------
+Crie uma estrutura de diretórios organizada e padronizada no seu ambiente:
+
+$ cd ~
+$ mkdir -p "06 - Pos-graduacao Senai Campinas/03 - Aula 03/01 - Arquivos"
+$ mkdir -p "06 - Pos-graduacao Senai Campinas/03 - Aula 03/02 - Codigos"
+$ mkdir -p "06 - Pos-graduacao Senai Campinas/03 - Aula 03/03 - Notebooks"
+$ mkdir -p "06 - Pos-graduacao Senai Campinas/03 - Aula 03/04 - Exemplos"
+
+Posicione os dados de entrada (ex: `manutencao_preditiva_alunos.csv`) na pasta:
+`03 - Aula 03/01 - Arquivos/`
+
+
+03. AMBIENTE VIRTUAL E DEPENDÊNCIAS
+--------------------------------------------------------------------------------
+Sempre utilize um ambiente virtual (virtualenv) para isolar as dependências do 
+projeto e evitar conflitos no sistema base.
+
+1. Ativar o ambiente virtual:
+   $ source ~/env/bin/activate
+   (O prefixo `(env)` surgirá na linha de comando)
+
+2. Instalar dependências necessárias sem manter cache (evita disco cheio):
+   $ pip install pandas scikit-learn pyspark jupytext --no-cache-dir
+
+3. Instalar o Java Runtime (requisito do PySpark Engine):
+   $ sudo apt-get update && sudo apt-get install -y openjdk-17-jre-headless
+
+4. Em caso de erro de cota de disco ("No space left on device"):
+   $ pip cache purge
+   $ rm -rf ~/.cache/pip /tmp/*
+
+
+04. COMANDOS ESSENCIAIS DO EDITOR VI
+--------------------------------------------------------------------------------
+Para criar e editar arquivos diretamente no terminal:
+
+$ vi "02 - 02_projeto_sm_industry_manutencao_preditiva.py"
+
+Atalhos indispensáveis do `vi`:
+- `i`       : Entrar no modo de inserção (editar/escrever/colar).
+- `Esc`     : Sair do modo de inserção e voltar ao modo de comando.
+- `:%d`     : Limpar todo o conteúdo do arquivo (no modo de comando).
+- `:wq`     : Salvar as alterações e sair.
+- `:q!`     : Sair sem salvar nenhuma alteração.
+
+
+05. PIPELINE DE DESENVOLVIMENTO (AS 5 ETAPAS NO SCRIPT)
+--------------------------------------------------------------------------------
+O código Python deve ser estruturado em 5 blocos sequenciais bem definidos:
+
+--- ETAPA 1: ANÁLISE EXPLORATÓRIA ---
+- Carregar os dados usando `pandas.read_csv()`.
+- Verificar dimensões (`df.shape`), tipos de dados (`df.dtypes`) e valores nulos.
+- Avaliar o balanceamento da variável alvo/target (`df['falha'].value_counts()`).
+
+--- ETAPA 2: TRATAMENTO E PREPARAÇÃO DOS DADOS ---
+- Remover registros duplicados (`df.drop_duplicates()`).
+- Preencher valores ausentes/nulos (`df.fillna()`) utilizando a mediana ou média.
+- Selecionar e isolar as variáveis numéricas relevantes (features).
+
+--- ETAPA 3: MACHINE LEARNING SUPERVISIONADO (SCIKIT-LEARN) ---
+- Divisão dos dados em conjunto de treino e teste (`train_test_split`).
+- Padronização/Escalonamento numérico (`StandardScaler`).
+- Treinamento do modelo de classificação (ex: `RandomForestClassifier`).
+- Avaliação do desempenho com `classification_report` e matriz de confusão.
+
+--- ETAPA 4: MACHINE LEARNING NÃO SUPERVISIONADO (K-MEANS) ---
+- Normalização global das variáveis operacionais.
+- Treinamento do agrupamento com K-Means (`KMeans(n_clusters=3)`).
+- Cálculo do Coeficiente de Silhueta (`silhouette_score`) para validar K.
+- Análise de perfil médio por cluster para identificar cenários funcionais 
+  (ex: Operação Normal, Desgaste Severo e Anomalia Térmica).
+
+--- ETAPA 5: PROCESSAMENTO DISTRIBUÍDO EM BIG DATA (PYSPARK) ---
+- Inicialização do ambiente distribuído via `SparkSession`.
+- Leitura distribuída do CSV e remoção de nulos (`dropna()`).
+- Vetorização das variáveis com `VectorAssembler(..., handleInvalid="skip")`.
+- Divisão de treino/teste distribuída (`randomSplit`).
+- Treinamento do modelo distribuído `pyspark.ml.classification.RandomForestClassifier`.
+- Avaliação da acurácia e F1-Score com `MulticlassClassificationEvaluator`.
+- Encerramento explícito da sessão com `spark.stop()`.
+
+
+06. EXECUÇÃO, TESTE E DEPURAÇÃO VIA TERMINAL
+--------------------------------------------------------------------------------
+Para rodar o script no terminal com o ambiente virtual ativo:
+
+1. Execução direta via Python 3:
+   $ python3 "02 - 02_projeto_sm_industry_manutencao_preditiva.py"
+
+2. Execução interativa via IPython (ideal para debug e inspeção de variáveis):
+   $ ipython
+   In [1]: %run "02 - 02_projeto_sm_industry_manutencao_preditiva.py"
+   In [2]: df.head()
+
+
+07. CONVERSÃO E SYNCHRONIZATION FINAL PARA JUPYTER NOTEBOOK (.IPYNB)
+--------------------------------------------------------------------------------
+Para gerar o arquivo de entrega no formato Jupyter Notebook preservando o 
+código fonte limpo do script:
+
+1. Garanta que está no diretório correto onde está o script `.py`:
+   $ cd ~/"06 - Pos-graduacao Senai Campinas/03 - Aula 03/04 - Exemplos"
+
+2. Execute o jupytext para conversão:
+   $ jupytext --to notebook "02 - 02_projeto_sm_industry_manutencao_preditiva.py" -o "02 - 02_projeto_sm_industry_manutencao_preditiva.ipynb"
+
+O arquivo `.ipynb` gerado estará pronto para visualização acadêmica e envio ao 
+professor.
+================================================================================

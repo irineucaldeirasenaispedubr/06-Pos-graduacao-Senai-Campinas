@@ -1,0 +1,10 @@
+'42 - Como decidir qual estrutura utilizar?.txt'
+
+Fluxograma de decisão:
+[Preciso armazenar vários dados] -> <Preciso modificar os elementos?>
+  - Se SIM -> Lista []
+  - Se NÃO -> Tupla ()
+
+Resumo:
+Listas representam coleções de dados que podem mudar. Tuplas representam sequências de dados que devem permanecer fixas.
+No contexto de Data Science, as listas serão utilizadas com maior frequência no armazenamento e processamento de conjuntos de dados, enquanto as tuplas são úteis para representar registros fixos, coordenadas, dimensões e até retornar múltiplos valores de uma função.

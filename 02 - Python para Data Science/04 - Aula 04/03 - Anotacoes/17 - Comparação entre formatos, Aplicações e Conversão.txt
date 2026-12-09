@@ -1,0 +1,38 @@
+'17 - Comparação entre formatos, Aplicações e Conversão.txt'
+
+Comparação entre os formatos de arquivos:
+Característica         | JSON         | CSV              | Parquet        | HDF5
+-----------------------|--------------|------------------|----------------|----------------------
+Extensão               | .json        | .csv             | .parquet       | .h5
+Formato                | Textual      | Textual          | Binário        | Binário
+Legível por humanos    | Sim          | Sim              | Não            | Não
+Organização            | Chave-valor  | Tabular          | Colunar        | Hierárquica
+Preserva tipos         | Sim*         | Não              | Sim            | Sim
+Compressão integrada   | Não          | Não              | Sim            | Sim
+Estruturas hierárquicas| Sim          | Não              | Sim            | Sim
+Aplicação principal    | APIs         | Análise de dados | Big Data       | Ciência e engenharia
+Leitura com Pandas     | read_json()  | read_csv()       | read_parquet() | read_hdf()
+
+*Nota: O JSON suporta tipos básicos, mas não preserva necessariamente todos os tipos específicos de um DataFrame.
+
+Exemplos de aplicação na indústria:
+- JSON    : Recebimento de dados de sensores IoT por meio de uma API REST.
+- CSV     : Relatório mensal de vendas ou produção industrial.
+- Parquet : Armazenamento de milhões de registros de produção em um Data Lake.
+- HDF5    : Armazenamento de sinais de vibração, temperatura, corrente e imagens industriais.
+
+Código para conversão entre tipos diferentes de arquivos:
+# Carregar a base de dados
+df = pd.read_csv("vendas.csv")
+
+# Exportar para JSON (orient="records" e indent=4 para deixar o json organizado)
+df.to_json("vendas.json", orient="records", indent=4)
+
+# Exportar para Parquet
+df.to_parquet("vendas.parquet", index=False)
+
+# Exportar para HDF5
+df.to_hdf("vendas.h5", key="vendas", mode="w")
+
+Fluxo unificado:
+Independentemente do formato utilizado (JSON, CSV, Parquet, HDF5), após a leitura todos são carregados em um Pandas DataFrame para alimentar Plotly (Visualização), Scikit-learn (Machine Learning) e Streamlit (Dashboard) para Tomada de decisão.

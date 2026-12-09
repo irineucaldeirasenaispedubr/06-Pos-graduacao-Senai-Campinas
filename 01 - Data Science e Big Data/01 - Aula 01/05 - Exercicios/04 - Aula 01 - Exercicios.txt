@@ -1,0 +1,50 @@
+--------------------------------------------------------------------------------
+10. EXERCÍCIO GUIADO 1 (RELAÇÃO ENTRE DEFEITOS E TEMPERATURA)
+--------------------------------------------------------------------------------
+Tabela de Dados:
+produto   | producao | defeitos | temperatura
+----------+----------+----------+------------
+Motor A   | 100      | 5        | 70
+Motor B   | 120      | 12       | 82
+Motor A   | 110      | 6        | 73
+Motor C   | 90       | 3        | 68
+Motor B   | 130      | 15       | 85
+
+Código Python de Exemplo:
+-------------------------
+import pandas as pd
+
+dados = {
+    "produto": ["Motor A", "Motor B", "Motor A", "Motor C", "Motor B"],
+    "producao": [100, 120, 110, 90, 130],
+    "defeitos": [5, 12, 6, 3, 15],
+    "temperatura": [70, 82, 73, 68, 85]
+}
+
+df = pd.DataFrame(dados)
+
+# Cálculo de Taxa de Defeitos (%) e Correlação
+df["taxa_defeitos"] = (df["defeitos"] / df["producao"]) * 100
+matriz_corr = df[["producao", "defeitos", "temperatura"]].corr()
+
+--------------------------------------------------------------------------------
+11. EXERCÍCIO PROPOSTO 2 (PRODUÇÃO X ENERGIA POR MÁQUINA)
+--------------------------------------------------------------------------------
+Tabela de Dados:
+Máquina   | Produção (peças/turno) | Energia (kWh/turno)
+----------+------------------------+--------------------
+Máquina A | 1250                   | 420
+Máquina B | 1380                   | 465
+Máquina C | 1190                   | 390
+Máquina D | 1450                   | 510
+Máquina E | 1320                   | 405
+
+Questões do Exercício 2:
+a) Qual máquina produziu mais?
+b) Qual máquina consome menos energia?
+c) Qual foi a produção média das máquinas?
+d) Qual foi o consumo médio de energia?
+e) Ordene as máquinas da maior para a menor produção.
+f) Crie uma nova coluna chamada eficiencia (producao / energia).
+g) Qual máquina apresentou a melhor relação entre produção e consumo de energia?
+================================================================================

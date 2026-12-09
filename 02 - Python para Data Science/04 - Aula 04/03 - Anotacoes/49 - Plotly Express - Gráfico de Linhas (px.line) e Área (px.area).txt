@@ -1,0 +1,43 @@
+'42 - Plotly Express - Gráfico de Linhas (px.line) e Área (px.area).txt'
+
+1. Gráfico de linhas - px.line()
+Objetivo: acompanhar a evolução do faturamento ao longo do tempo.
+O parâmetro markers=True permite exibir os pontos de cada observação na linha.
+
+dados = df.groupby("mes", as_index=False)["faturamento_rs"].sum()
+dados = dados.sort_values("mes")
+
+fig = px.line(
+    dados,
+    x="mes",
+    y="faturamento_rs",
+    markers=True,
+    title="Evolução mensal do faturamento"
+)
+fig.show()
+
+2. Gráfico de linhas múltiplas:
+dados = df.sort_values("mes")
+
+fig = px.line(
+    dados,
+    x="mes",
+    y="faturamento_rs",
+    color="produto",
+    markers=True,
+    title="Evolução do faturamento por produto"
+)
+fig.show()
+
+3. Gráfico de área - px.area()
+Objetivo: Visualizar a contribuição de cada produto para o faturamento ao longo do tempo.
+
+fig = px.area(
+    dados,
+    x="mes",
+    y="faturamento_rs",
+    color="produto",
+    title="Composição do faturamento mensal"
+)
+fig.show()
+

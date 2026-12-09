@@ -1,0 +1,15 @@
+'09 - Como utilizar o Python e Recursos.txt'
+
+--- COMO UTILIZAR O PYTHON E RECURSOS ---
+
+Site oficial: https://www.python.org/
+Editor recomendado: Visual Studio Code (VS Code) + Extensão oficial do Python.
+
+Principais bibliotecas para Data Science:
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Plotly
+- Scikit-learn
+- Streamlit

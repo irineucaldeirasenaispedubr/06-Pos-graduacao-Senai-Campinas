@@ -1,0 +1,74 @@
+'11 - Resultado da execucao da Etapa 4.txt'
+
+# python3 '10 - Etapa 4.py' 
+
+============================================================
+ ETAPA 4: MACHINE LEARNING NÃO SUPERVISIONADO (K-MEANS) 
+============================================================
+Pressione [Enter] para carregar o dataset tratado...
+
+[Info] Dataset tratado carregado e limpo. Dimensões: (5050, 8)
+Pressione [Enter] para normalizar as variáveis operacionais para o K-Means...
+-> Variáveis operacionais normalizadas com StandardScaler.
+Pressione [Enter] para calcular a inércia (Método do Cotovelo) para diferentes valores de K...
+
+--- Método do Cotovelo (Inércia por K) ---
+K = 1 | Inércia: 25250.00
+K = 2 | Inércia: 19699.54
+K = 3 | Inércia: 17467.09
+K = 4 | Inércia: 15825.03
+K = 5 | Inércia: 14452.29
+K = 6 | Inércia: 13292.69
+K = 7 | Inércia: 12437.25
+K = 8 | Inércia: 11777.40
+
+Pressione [Enter] para aplicar o K-Means com K=3 (agrupamento de perfis operacionais)...
+
+[Sucesso] K-Means aplicado com K = 3!
+Pressione [Enter] para analisar as características operacionais e a taxa de falhas de cada cluster...
+
+--- Características Médias e Taxa de Falhas por Cluster ---
+ cluster  temperatura_c  vibracao_mm_s  pressao_bar  corrente_a  horas_operacao    falha  total_registos  taxa_falha_pct
+       0      61.452703       3.313262     6.437828   24.050480     8012.587814 0.189247            1395       18.924731
+       1      71.516826       3.550354     6.584094   27.790372     8434.869148 0.348139            1666       34.813926
+       2      65.619277       2.467154     6.475787   25.044882     2783.561086 0.031171            1989        3.117144
+
+============================================================
+ FIM DA ETAPA 4 - K-Means e Agrupamentos Concluídos com Sucesso! 
+============================================================
+
+-------------------------------------------------------------------------------------------
+
+Os resultados da Etapa 4 foram gerados com sucesso e trazem insights muito valiosos sobre os perfis operacionais das máquinas da S&M Industry.
+
+Análise dos Resultados do K-Means ($K = 3$)
+
+Com base na execução apresentada no terminal, conseguimos distinguir claramente três perfis operacionais distintos associados a diferentes níveis de risco de falha:
+
+Cluster 2 (Baixo Risco / Equipamentos Recém-Operados):
+
+Características: Apresenta a menor média de horas de operação ($\approx 2.783$ horas) e vibração reduzida ($2.47\text{ mm/s}$).
+
+Taxa de Falhas: É o grupo mais seguro, registando uma taxa de falhas de apenas 3,12%. Corresponde tipicamente a equipamentos em início de ciclo ou recentemente mantidos.
+
+Cluster 0 (Risco Moderado / Operação Padrão):
+
+Características: Apresenta um patamar intermédio de horas de operação ($\approx 8.012$ horas) com temperatura moderada ($\approx 61,45\,^\circ\text{C}$) e vibração de $3,31\text{ mm/s}$.
+
+Taxa de Falhas: Regista uma taxa de falhas de 18,92%, representando o funcionamento regular da fábrica com desgaste normal.
+
+Cluster 1 (Alto Risco / Sobrecarga ou Desgaste Avançado):
+
+Características: Destaca-se pelos valores mais elevados de temperatura ($\approx 71,52\,^\circ\text{C}$), vibração ($3,55\text{ mm/s}$), corrente elétrica ($27,79\text{ A}$) e maior acumulação de horas de funcionamento ($\approx 8.434$ horas).
+
+Taxa de Falhas: É o agrupamento mais crítico, concentrando uma taxa de falhas de 34,81% (quase um terço dos registos deste cluster resultam em falha).
+
+Como estes agrupamentos auxiliam o monitoramento:
+
+Manutenção Baseada em Condição: A equipa técnica pode utilizar estes clusters para monitorizar em tempo real se um equipamento se desloca do Cluster 2 (seguro) para o Cluster 1 (zona de alto risco térmico e vibratório).
+
+Alertas Antecipados: O perfil do Cluster 1 serve como um claro indicador de alerta precoce para intervenções preventivas antes que ocorra uma paragem não planejada.
+
+Vamos avançar para a Etapa 5 (Big Data e Tomada de Decisão com PySpark) para concluirmos o ciclo do projeto.
+
+

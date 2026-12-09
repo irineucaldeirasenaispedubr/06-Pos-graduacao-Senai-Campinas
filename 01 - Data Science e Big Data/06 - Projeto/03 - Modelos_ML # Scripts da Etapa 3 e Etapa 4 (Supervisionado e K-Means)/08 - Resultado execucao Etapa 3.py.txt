@@ -1,0 +1,60 @@
+'08 - Resultado execucao Etapa 3.py.txt'
+
+python3 '07 - Etapa 3.py'
+
+============================================================
+ ETAPA 3: MODELOS DE MACHINE LEARNING SUPERVISIONADO 
+============================================================
+Pressione [Enter] para carregar o dataset tratado...
+
+[Info] Dataset tratado carregado com sucesso. Dimensões: (5050, 8)
+Pressione [Enter] para definir as variáveis preditoras (features) e a variável alvo (target)...
+-> Variáveis preditoras selecionadas: ['temperatura_c', 'vibracao_mm_s', 'pressao_bar', 'corrente_a', 'horas_operacao']
+-> Variável alvo: 'falha'
+Pressione [Enter] para dividir os dados em conjuntos de treino e teste (80/20)...
+-> Registos para Treino: 4040
+-> Registos para Teste: 1010
+Pressione e segure/pressione [Enter] para treinar o modelo Random Forest...
+
+[Sucesso] Modelo Random Forest treinado com sucesso!
+Pressione [Enter] para avaliar a performance do modelo no conjunto de teste...
+
+--- Métricas de Avaliação ---
+Acurácia Global: 81.88%
+
+Matriz de Confusão:
+[[788  41]
+ [142  39]]
+
+Relatório de Classificação:
+              precision    recall  f1-score   support
+
+           0       0.85      0.95      0.90       829
+           1       0.49      0.22      0.30       181
+
+    accuracy                           0.82      1010
+   macro avg       0.67      0.58      0.60      1010
+weighted avg       0.78      0.82      0.79      1010
+
+
+============================================================
+ FIM DA ETAPA 3 - Machine Learning Supervisionado concluído com sucesso! 
+============================================================
+
+Os resultados foram gerados com sucesso no terminal. Uma breve análise crítica do desempenho do modelo com base nas métricas apresentadas:
+
+Acurácia Global (81.88%): 
+
+À primeira vista, o modelo apresenta uma acurácia elevada. No entanto, em problemas de manutenção preditiva, a acurácia global pode ser enganosa devido ao desbalanceamento das classes (já que a maioria dos registos corresponde a funcionamento normal).
+
+Matriz de Confusão e Relatório de Classificação:
+
+Classe 0 (Sem falha): O modelo comporta-se muito bem, com um recall de 0.95, identificando com precisão os momentos em que as máquinas operam normalmente.
+
+Classe 1 (Com falha): Este é o ponto de atenção. O recall ficou em 0.22, o que significa que o modelo não conseguiu detetar uma parcela significativa das falhas reais (142 falsos negativos), embora a precisão das previsões de falha tenha ficado em 0.49.
+
+Próximos Passos Sugeridos:
+
+Para melhorar a capacidade do modelo de detetar falhas (aumentando o recall da classe 1), podemos ajustar o algoritmo utilizando o parâmetro de balanceamento de classes (class_weight='balanced') ou testar técnicas de balanceamento de dados.
+
+Como teste podemos ajustar o modelo atual para penalizar mais os erros em falhas. 

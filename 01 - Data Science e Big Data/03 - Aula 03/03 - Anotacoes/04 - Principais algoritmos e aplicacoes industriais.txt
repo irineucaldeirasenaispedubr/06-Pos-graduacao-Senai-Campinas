@@ -1,0 +1,12 @@
+'04 - Principais algoritmos e aplicacoes industriais.txt'
+
+--------------------------------------------------------------------------------
+4. PRINCIPAIS ALGORITMOS E APLICAÇÕES INDUSTRIAIS
+--------------------------------------------------------------------------------
+- Regressão Linear          : Prever consumo de energia (kWh).
+- Regressão Logística       : Classificar operação eficiente ou ineficiente.
+- Árvore de Decisão / Forest : Identificar máquinas com risco de falha.
+- Support Vector Machine    : Classificar manutenção preditiva com múltiplos atributos.
+- K-Means                   : Agrupar máquinas por comportamento operacional.
+- Redes Neurais Artificiais  : Identificar peças defeituosas por Visão Computacional.
+

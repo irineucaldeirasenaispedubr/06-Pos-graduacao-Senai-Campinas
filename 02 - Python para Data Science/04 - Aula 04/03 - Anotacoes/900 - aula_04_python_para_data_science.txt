@@ -1,0 +1,635 @@
+================================================================================
+Pós-Graduação: Data Science e Big Data na Indústria
+Disciplina: Python para Data Science
+Aula 04
+Prof. Me Daniel Vieira
+Instituição: UNISENAI - Inovação no Ensino Superior para a Indústria
+================================================================================
+
+--------------------------------------------------------------------------------
+[Página 2] Fluxo de trabalho de Data Science
+--------------------------------------------------------------------------------
+1. Arquivos CSV e JSON -> Fontes de dados
+2. Python + Pandas -> Leitura e tratamento dos dados
+3. Plotly -> Visualização interativa
+4. Scikit-learn + K-Means -> Agrupamento inteligente
+5. Streamlit -> Dashboard interativo
+
+--------------------------------------------------------------------------------
+[Páginas 3 e 4] Tipos de arquivos utilizados em Data Science - 1. JSON
+--------------------------------------------------------------------------------
+JSON - JavaScript Object Notation
+O JSON é um formato textual de armazenamento e intercâmbio de dados que utiliza uma estrutura de chaves e valores. Permite representar objetos, listas e estruturas hierárquicas.
+É muito utilizado na comunicação entre aplicações, APIs REST e sistemas web.
+
+Exemplo: vendas.json
+[
+    {
+        "produto": "Motor",
+        "quantidade": 10,
+        "faturamento": 5000.00
+    },
+    {
+        "produto": "Sensor",
+        "quantidade": 20,
+        "faturamento": 2000.00
+    },
+    {
+        "produto": "Inversor",
+        "quantidade": 5,
+        "faturamento": 7500.00
+    }
+]
+
+Leitura utilizando Python e Pandas:
+import pandas as pd # importa a biblioteca
+df = pd.read_json("vendas.json") # armazena o json lido em df
+print(df) # imprime o json lido no terminal
+
+Características:
+- Formato textual e legível por humanos.
+- Permite estruturas aninhadas.
+- Suporta diferentes tipos de dados.
+- Muito utilizado em APIs e integração de sistemas.
+- Pode ocupar mais espaço devido à repetição das chaves.
+
+--------------------------------------------------------------------------------
+[Páginas 5 e 6] Tipos de arquivos utilizados em Data Science - 2. CSV
+--------------------------------------------------------------------------------
+CSV — Comma-Separated Values
+O CSV é um formato textual utilizado para armazenar dados tabulares, organizados em linhas e colunas, em que os valores são separados por um delimitador, normalmente vírgula ou ponto e vírgula.
+É muito utilizado em planilhas eletrônicas, análise de dados e treinamento de modelos de Machine Learning.
+
+Exemplo: vendas.csv
+produto,quantidade,faturamento
+Motor,10,5000.00
+Sensor,20,2000.00
+Inversor,5,7500.00
+
+Representação tabular:
+produto  | quantidade | faturamento
+---------|------------|------------
+Motor    | 10         | 5000.00
+Sensor   | 20         | 2000.00
+Inversor | 5          | 7500.00
+
+Leitura utilizando Python e Pandas:
+import pandas as pd # importa a biblioteca
+df = pd.read_csv("vendas.csv") # armazena em df o csv
+print(df) # imprime no terminal o df
+
+Características:
+- Formato simples e legível por humanos.
+- Fácil integração com Excel e Pandas.
+- Não armazena explicitamente os tipos de dados.
+- Não possui suporte nativo a estruturas hierárquicas.
+- Muito utilizado em datasets.
+
+--------------------------------------------------------------------------------
+[Páginas 7 a 11] Tipos de arquivos utilizados em Data Science - 3. Apache Parquet
+--------------------------------------------------------------------------------
+Parquet - Apache Parquet
+O Parquet é um formato de armazenamento binário orientado a colunas, desenvolvido para otimizar o armazenamento e o processamento de grandes volumes de dados.
+É amplamente utilizado em aplicações de Big Data, Data Lakes, Apache Spark e computação em nuvem.
+
+Armazenamento por linhas x Armazenamento por colunas:
+- Organização lógica por linhas (CSV):
+  Produto | Quantidade | Faturamento
+  Motor   | 10         | 5000
+  Sensor  | 20         | 2000
+  Inversor| 5          | 7500
+
+- Armazenamento por colunas (Parquet):
+  [Produto: Motor, Sensor, Inversor]
+  [Quantidade: 10, 20, 5]
+  [Faturamento: 5000, 2000, 7500]
+
+O Parquet permite realizar a leitura apenas das colunas necessárias, reduzindo o volume de dados processados.
+Diferentemente do JSON e do CSV, o Parquet não pode ser interpretado diretamente em um editor de texto, pois utiliza uma representação binária.
+
+Instalação da biblioteca:
+pip install pandas pyarrow
+
+Criação de arquivo .parquet:
+import pandas as pd # importa a biblioteca
+df = pd.read_csv("vendas.csv") # armazena em df o csv
+df.to_parquet("vendas.parquet", index=False) # converte de csv para parquet
+
+Leitura de arquivo .parquet:
+import pandas as pd # importa a biblioteca
+df = pd.read_parquet("vendas.parquet") # armazena em df o parquet
+print(df) # exibe o df no formato parquet
+
+Leitura de apenas uma coluna:
+import pandas as pd # importa a biblioteca
+df = pd.read_parquet(
+    "vendas.parquet",
+    columns=["faturamento"] # leitura do arquivo vendas.parquet e seleção da coluna faturamento
+)
+
+Características:
+- Formato binário orientado a colunas.
+- Suporta compressão de dados.
+- Preserva os tipos de dados.
+- Permite leitura seletiva de colunas.
+- Indicado para grandes volumes de dados e consultas analíticas.
+
+--------------------------------------------------------------------------------
+[Páginas 12 a 16] Tipos de arquivos utilizados em Data Science - 4. HDF5
+--------------------------------------------------------------------------------
+HDF5 - Hierarchical Data Format Version 5
+O HDF5 é um formato binário que permite armazenar grandes volumes de dados em uma estrutura hierárquica, semelhante à organização de pastas e arquivos de um sistema operacional.
+É muito utilizado em pesquisas científicas, engenharia, processamento de imagens, dados de sensores e armazenamento de matrizes multidimensionais.
+
+Exemplo de estrutura hierárquica (industria.h5):
+- Arquivo: industria.h5
+  - Grupo: Máquina M01 -> Datasets: Temperatura, Vibração, Corrente
+  - Grupo: Máquina M02 -> Datasets: Temperatura, Vibração, Corrente
+
+Instalação da biblioteca para ler arquivo HDF5:
+pip install pandas tables
+
+Criação de um arquivo vendas.h5:
+import pandas as pd # importa a biblioteca
+df = pd.read_csv("vendas.csv") # leitura do arquivo no formato csv
+df.to_hdf("vendas.h5", key="vendas", mode="w") # exportação para hdf
+
+Leitura do arquivo vendas.h5:
+import pandas as pd # importa a biblioteca
+df = pd.read_hdf("vendas.h5", key="vendas") # armazena em df o arquivo vendas.h5
+print(df) # exibe o df
+
+Características do arquivo do tipo HDF5:
+- Formato binário e hierárquico.
+- Permite armazenar múltiplos conjuntos de dados em um único arquivo.
+- Suporta dados multidimensionais.
+- Suporta compressão.
+- Permite acesso parcial aos dados.
+- Indicado para aplicações científicas e industriais.
+
+--------------------------------------------------------------------------------
+[Páginas 17 a 20] Comparação entre formatos, Aplicações e Conversão
+--------------------------------------------------------------------------------
+Comparação entre os formatos de arquivos:
+Característica         | JSON         | CSV              | Parquet        | HDF5
+-----------------------|--------------|------------------|----------------|----------------------
+Extensão               | .json        | .csv             | .parquet       | .h5
+Formato                | Textual      | Textual          | Binário        | Binário
+Legível por humanos    | Sim          | Sim              | Não            | Não
+Organização            | Chave-valor  | Tabular          | Colunar        | Hierárquica
+Preserva tipos         | Sim*         | Não              | Sim            | Sim
+Compressão integrada   | Não          | Não              | Sim            | Sim
+Estruturas hierárquicas| Sim          | Não              | Sim            | Sim
+Aplicação principal    | APIs         | Análise de dados | Big Data       | Ciência e engenharia
+Leitura com Pandas     | read_json()  | read_csv()       | read_parquet() | read_hdf()
+
+*Nota: O JSON suporta tipos básicos, mas não preserva necessariamente todos os tipos específicos de um DataFrame.
+
+Exemplos de aplicação na indústria:
+- JSON    : Recebimento de dados de sensores IoT por meio de uma API REST.
+- CSV     : Relatório mensal de vendas ou produção industrial.
+- Parquet : Armazenamento de milhões de registros de produção em um Data Lake.
+- HDF5    : Armazenamento de sinais de vibração, temperatura, corrente e imagens industriais.
+
+Código para conversão entre tipos diferentes de arquivos:
+# Carregar a base de dados
+df = pd.read_csv("vendas.csv")
+
+# Exportar para JSON (orient="records" e indent=4 para deixar o json organizado)
+df.to_json("vendas.json", orient="records", indent=4)
+
+# Exportar para Parquet
+df.to_parquet("vendas.parquet", index=False)
+
+# Exportar para HDF5
+df.to_hdf("vendas.h5", key="vendas", mode="w")
+
+Fluxo unificado:
+Independentemente do formato utilizado (JSON, CSV, Parquet, HDF5), após a leitura todos são carregados em um Pandas DataFrame para alimentar Plotly (Visualização), Scikit-learn (Machine Learning) e Streamlit (Dashboard) para Tomada de decisão.
+
+--------------------------------------------------------------------------------
+[Páginas 21 a 23] Estrutura do projeto e Ambiente Virtual (.venv)
+--------------------------------------------------------------------------------
+Estrutura de pastas do projeto:
+aula04prep/
+├── basededados/
+│   └── vendas_industriais_500.csv
+├── ex.py
+└── requirements.txt
+
+Objetivo: Realizar a análise de uma base de dados de vendas de equipamentos industriais.
+
+Comandos para ambiente virtual e dependências:
+1. Criar ambiente virtual: python -m venv .venv
+2. Ativar no Windows (PowerShell): .venv\Scripts\Activate.ps1
+3. Instalar bibliotecas: pip install pandas plotly
+4. Exportar dependências instaladas: pip freeze > requirements.txt
+5. Instalar dependências em outra máquina: pip install -r requirements.txt
+
+Exemplo de requirements.txt:
+narwhals==2.30.0
+numpy==2.5.5
+packaging==26.4
+pandas==3.1.2
+plotly==7.2.0
+python-dateutil==4.0.0
+tzdata==2026.6
+
+--------------------------------------------------------------------------------
+[Páginas 24 e 25] Plotly Express - Introdução e Estrutura
+--------------------------------------------------------------------------------
+O Plotly Express é um módulo de alto nível da biblioteca Plotly que permite criar gráficos interativos com poucas linhas de código.
+Diferentemente dos gráficos estáticos, ele permite realizar zoom, selecionar regiões, visualizar informações ao passar o mouse e ocultar categorias pela legenda.
+
+Importando as bibliotecas e carregando a base de dados:
+import pandas as pd # importa a biblioteca pandas
+import plotly.express as px # importa a plotly
+
+df = pd.read_csv("basededados/vendas_industriais_500.csv") # importa a base de dados
+print(df.head())
+
+Estrutura básica de código:
+fig = px.tipo_do_grafico(
+    df,
+    x="coluna_x",
+    y="coluna_y",
+    title="Título do gráfico"
+)
+fig.show()
+# O objeto fig representa a figura criada pelo Plotly, enquanto fig.show() permite exibir o gráfico.
+
+--------------------------------------------------------------------------------
+[Páginas 26 a 34] Plotly Express - Gráfico de Barras (Vertical e Horizontal)
+--------------------------------------------------------------------------------
+1. Gráfico de barras vertical - px.bar()
+Objetivo: identificar quais produtos geram maior faturamento para a empresa.
+
+dados = df.groupby("produto", as_index=False)["faturamento_rs"].sum()
+
+fig = px.bar(
+    dados,
+    x="produto",
+    y="faturamento_rs",
+    color="produto",
+    title="Faturamento total por produto",
+    text_auto=True
+)
+fig.show()
+
+Explicação dos parâmetros:
+- dados     : DataFrame utilizado
+- x         : Coluna do eixo horizontal
+- y         : Coluna do eixo vertical
+- color     : Diferencia as categorias por cores
+- title     : Título do gráfico
+- text_auto : Exibe os valores nas barras
+
+2. Gráfico de barras horizontal (orientation="h")
+Objetivo: Comparar a quantidade total de unidades vendidas por produto.
+
+fig = px.bar(
+    dados,
+    x="unidades_vendidas",
+    y="produto",
+    color="produto",
+    orientation="h",
+    title="Quantidade vendida por produto",
+    text_auto=True
+)
+fig.show()
+
+3. Personalização de cores (color_discrete_sequence e color_discrete_map):
+# Usando sequência única:
+fig = px.bar(
+    dados,
+    x="unidades_vendidas",
+    y="produto",
+    orientation="h",
+    title="Quantidade vendida por produto",
+    color_discrete_sequence=["blue"],
+    text_auto=True
+)
+fig.show()
+
+# Criando um dicionário de cores:
+cores_produtos = {
+    "CLP": "#2563EB",
+    "Inversor de frequência": "#14B8A6",
+    "Motor elétrico": "#F59E0B",
+    "Produto A": "#8B5CF6",
+    "Sensor indutivo": "#EF4444"
+}
+
+fig = px.bar(
+    dados,
+    x="unidades_vendidas",
+    y="produto",
+    color="produto",
+    orientation="h",
+    title="Quantidade vendida por produto",
+    color_discrete_map=cores_produtos,
+    text_auto=True
+)
+fig.show()
+
+--------------------------------------------------------------------------------
+[Páginas 35 a 41] Plotly Express - Gráfico de Setores (px.pie) e Rosca (Donut)
+--------------------------------------------------------------------------------
+1. Gráfico de setores - px.pie()
+Objetivo: identificar a participação percentual de cada produto no faturamento da empresa.
+
+dados = df.groupby("produto", as_index=False)["faturamento_rs"].sum()
+
+fig = px.pie(
+    dados,
+    names="produto",
+    values="faturamento_rs",
+    title="Participação no faturamento"
+)
+fig.show()
+
+Parâmetros principais:
+- names  : Categorias do gráfico
+- values : Valores utilizados no cálculo das proporções
+- title  : Título
+
+2. Gráfico de rosca - Donut Chart (parâmetro hole)
+É uma variação do gráfico de setores, muito utilizada em dashboards empresariais. O parâmetro hole define o tamanho da abertura central do gráfico.
+
+dados = df.groupby("produto", as_index=False)["unidades_vendidas"].sum()
+
+fig = px.pie(
+    dados,
+    names="produto",
+    values="unidades_vendidas",
+    hole=0.5,
+    title="Distribuição das unidades vendidas"
+)
+fig.show()
+
+--------------------------------------------------------------------------------
+[Páginas 42 a 49] Plotly Express - Gráfico de Linhas (px.line) e Área (px.area)
+--------------------------------------------------------------------------------
+1. Gráfico de linhas - px.line()
+Objetivo: acompanhar a evolução do faturamento ao longo do tempo.
+O parâmetro markers=True permite exibir os pontos de cada observação na linha.
+
+dados = df.groupby("mes", as_index=False)["faturamento_rs"].sum()
+dados = dados.sort_values("mes")
+
+fig = px.line(
+    dados,
+    x="mes",
+    y="faturamento_rs",
+    markers=True,
+    title="Evolução mensal do faturamento"
+)
+fig.show()
+
+2. Gráfico de linhas múltiplas:
+dados = df.sort_values("mes")
+
+fig = px.line(
+    dados,
+    x="mes",
+    y="faturamento_rs",
+    color="produto",
+    markers=True,
+    title="Evolução do faturamento por produto"
+)
+fig.show()
+
+3. Gráfico de área - px.area()
+Objetivo: Visualizar a contribuição de cada produto para o faturamento ao longo do tempo.
+
+fig = px.area(
+    dados,
+    x="mes",
+    y="faturamento_rs",
+    color="produto",
+    title="Composição do faturamento mensal"
+)
+fig.show()
+
+--------------------------------------------------------------------------------
+[Páginas 50 a 54] Plotly Express - Histograma (px.histogram)
+--------------------------------------------------------------------------------
+Objetivo: Analisar a distribuição de frequência de vendas dos produtos.
+
+# Histograma simples:
+fig = px.histogram(
+    df,
+    x="unidades_vendidas",
+    nbins=20,
+    title="Distribuição das quantidades vendidas"
+)
+fig.show()
+
+# Histograma agrupado por produto:
+fig = px.histogram(
+    df,
+    x="unidades_vendidas",
+    color="produto",
+    nbins=20,
+    barmode="overlay",
+    opacity=0.7,
+    title="Distribuição das vendas por produto"
+)
+fig.show()
+
+Parâmetros:
+- nbins   : Quantidade desejada de intervalos
+- barmode : Forma de organização das barras (ex: "overlay")
+- opacity : Transparência
+
+--------------------------------------------------------------------------------
+[Páginas 55 a 57] Plotly Express - Boxplot (px.box)
+--------------------------------------------------------------------------------
+Objetivo: analisar a dispersão do faturamento de cada produto e identificar possíveis outliers.
+
+fig = px.box(
+    df,
+    x="produto",
+    y="faturamento_rs",
+    color="produto",
+    points="outliers",
+    title="Distribuição do faturamento por produto"
+)
+fig.show()
+
+Como interpretar um Boxplot (de cima para baixo):
+- Outlier (pontos fora dos limites)
+- Limite superior
+- 3º quartil (75%)
+- Mediana (50%)
+- 1º quartil (25%)
+- Limite inferior
+
+--------------------------------------------------------------------------------
+[Páginas 58 a 60] Plotly Express - Gráfico de Dispersão (px.scatter)
+--------------------------------------------------------------------------------
+Objetivo: analisar a relação entre a quantidade vendida e o faturamento.
+Este será o gráfico mais importante para introduzir o K-Means.
+
+fig = px.scatter(
+    df,
+    x="unidades_vendidas",
+    y="faturamento_rs",
+    color="produto",
+    title="Quantidade vendida x Faturamento"
+)
+fig.show()
+
+--------------------------------------------------------------------------------
+[Páginas 61 a 72] Streamlit - Criação de Aplicações Web e Dashboards
+--------------------------------------------------------------------------------
+O Streamlit é um framework de código aberto da linguagem Python que permite desenvolver aplicações web interativas, dashboards e interfaces para projetos de Data Science, Inteligência Artificial e Machine Learning.
+Sua principal característica é permitir a criação de interfaces gráficas utilizando apenas Python, sem a necessidade de conhecimentos em HTML, CSS e JavaScript.
+
+Principais aplicações:
+- Desenvolvimento de dashboards interativos.
+- Visualização e análise de dados.
+- Criação de interfaces para modelos de Machine Learning.
+- Monitoramento de processos industriais.
+- Desenvolvimento de aplicações de Inteligência Artificial.
+- Prototipagem rápida de aplicações web.
+
+Arquitetura de execução:
+Código Python (app.py) -> Streamlit (Servidor web) -> Navegador web (Gráficos, tabelas e componentes interativos)
+
+Instalação e execução:
+- Instalação: pip install streamlit pandas plotly
+- Exemplo mínimo (app.py):
+  import streamlit as st
+  st.title("Minha primeira aplicação")
+  st.write("Olá, mundo!")
+- Comando para executar: streamlit run app.py (ou python -m streamlit run app.py)
+- Endereço padrão: http://localhost:8501
+
+Comandos básicos de exibição:
+- st.title()     : Título principal
+- st.header()    : Cabeçalho
+- st.subheader() : Subtítulo
+- st.text()      : Texto simples
+- st.write()     : Exibição de textos, variáveis e objetos
+- st.markdown()  : Texto com formatação Markdown
+- st.caption()   : Legenda
+- st.divider()   : Linha divisória
+- st.code()      : Exibição de código-fonte
+- st.latex()     : Exibição de fórmulas matemáticas
+
+Exemplo de uso de textos:
+import streamlit as st
+st.title("S&M Business Analytics")
+st.header("Análise de dados")
+st.subheader("Relatório de vendas")
+st.write("Dashboard de monitoramento de vendas.")
+st.markdown("**Faturamento mensal da empresa**")
+st.caption("Fonte: Departamento Comercial")
+st.divider()
+
+Comandos de entrada e interação (Widgets):
+- st.text_input()    : Entrada de texto
+- st.number_input()  : Entrada de números
+- st.text_area()     : Entrada de textos longos
+- st.button()        : Botão
+- st.checkbox()      : Caixa de seleção
+- st.radio()         : Seleção de uma opção
+- st.selectbox()     : Lista suspensa
+- st.multiselect()   : Seleção de múltiplas opções
+- st.slider()        : Controle deslizante
+- st.date_input()    : Seleção de data
+- st.time_input()    : Seleção de horário
+- st.file_uploader() : Carregamento de arquivos
+- st.toggle()        : Controle de ativação
+
+--------------------------------------------------------------------------------
+[Páginas 73 a 78] Dashboard e Protótipo do Projeto Final
+--------------------------------------------------------------------------------
+Bibliotecas utilizadas no dashboard:
+- pandas
+- plotly
+- streamlit
+- scikit-learn
+
+Exemplo de configuração inicial do código (app.py):
+import streamlit as st
+import pandas as pd
+import plotly.express as px
+from sklearn.cluster import KMeans
+from sklearn.preprocessing import StandardScaler
+
+st.set_page_config(
+    page_title="S&M Business Analytics",
+    page_icon="📊",
+    layout="wide"
+)
+
+Funcionalidades exibidas nos exemplos de Dashboard:
+1. S&M Business Analytics (Vendas):
+   - Upload de arquivo (ex: vendas_industriais_500.csv - 500 registros, 5 colunas).
+   - Filtros de mês (ex: 2018-06) e slider para número de clusters (K = 2).
+   - KPIs: Faturamento mensal (R$ 244180.52), Unidades vendidas (604), Produtos diferentes (5).
+   - Gráficos de barras (unidades vendidas por produto), pizza (participação no faturamento), Método do Cotovelo (Inércia vs. Número de clusters) e Dispersão com K-Means (faturamento_rs vs. unidades_vendidas).
+
+2. S&M Industry Analytics (Protótipo do Projeto Final - Monitoramento de máquinas):
+   - Base de dados: maquinas.csv, filtros de Turno (Todos, Manhã, Tarde, Noite) e Clusters (3).
+   - KPIs: Máquinas (100), Defeituosas (25), Não defeituosas (75), Taxa de falhas (25%).
+   - Gráficos: Produção por turno, Condição das máquinas (Donut chart: 75 normais / 25 falhas) e Dispersão K-Means (Temperatura °C vs. Vibração mm/s, dividido em Cluster 0, Cluster 1 e Cluster 2).
+
+--------------------------------------------------------------------------------
+[Páginas 79 a 85] Exercícios Práticos (Base: usinagem)
+--------------------------------------------------------------------------------
+Exercício 1 – Importação e exploração dos dados
+Desenvolva um programa em Python capaz de:
+- Importar o arquivo usinagem utilizando Pandas.
+- Exibir os dez primeiros registros.
+- Exibir a quantidade de linhas e colunas.
+- Identificar os tipos de dados.
+- Verificar a existência de valores nulos.
+- Apresentar um resumo estatístico.
+Conceitos: read_csv(), head(), shape, info(), isnull() e describe()
+
+Exercício 2 – Indicadores de produção da base de dados usinagem
+Calcule e apresente os seguintes indicadores industriais:
+- Temperatura média de operação.
+- Velocidade média de rotação.
+- Tempo médio de ciclo.
+- Temperatura máxima registrada.
+- Quantidade total de peças produzidas.
+- Quantidade total de peças defeituosas.
+- Quantidade total de peças aprovadas.
+- Percentual geral de peças defeituosas.
+Fórmula da taxa de defeitos:
+Taxa de defeitos = (Total de peças defeituosas / Total de peças produzidas) * 100
+
+Exercício 3 – Produtividade por máquina
+Agrupe os dados por máquina CNC e calcule a quantidade total de peças produzidas por cada equipamento.
+Construa um gráfico de barras utilizando Plotly.
+O gráfico deverá apresentar título, valores nas barras e uma cor diferente para cada máquina.
+Questão para análise: qual máquina apresentou a maior produção total?
+Conceitos: groupby(), sum() e px.bar().
+
+Exercício 4 – Análise da produção por turno
+Calcule a quantidade total de peças produzidas e defeituosas em cada turno de trabalho.
+Construa um gráfico de setores para representar a distribuição da produção por turno.
+Calcule também o percentual de peças defeituosas de cada turno.
+Questão para análise: qual turno apresentou a menor taxa de defeitos?
+Conceitos: groupby(), sum(), criação de colunas e px.pie().
+
+Exercício 5 – Análise dos parâmetros de usinagem
+Construa um gráfico de dispersão que permita analisar a relação entre a velocidade de rotação e a temperatura de operação das máquinas CNC.
+Questão para análise: existe uma relação aparente entre o aumento da velocidade de rotação e a temperatura de operação?
+Conceito: px.scatter().
+
+Entrega: Link do código no GitHub via Teams.
+
+--------------------------------------------------------------------------------
+[Página 86] Contato
+--------------------------------------------------------------------------------
+Obrigado!
+Prof. Me Daniel Vieira
+Email: danielvieira2006@gmail.com
+LinkedIn: Daniel Vieira
+Instagram: Prof daniel.vieira95
+UNISENAI - Inovação no Ensino Superior para a Indústria

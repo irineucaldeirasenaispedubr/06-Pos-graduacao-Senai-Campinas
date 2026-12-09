@@ -1,0 +1,114 @@
+================================================================================
+          PÓS-GRADUAÇÃO DATA SCIENCE E BIG DATA NA INDÚSTRIA - UNISENAI
+================================================================================
+Disciplina : Data Science e Big Data na Indústria
+Aula       : 02
+Professor  : Me. Daniel Vieira
+E-mail     : danielvieira2006@gmail.com
+LinkedIn   : Daniel Vieira
+Instagram  : @prof.daniel.vieira95
+================================================================================
+
+--------------------------------------------------------------------------------
+1. ETAPAS DE UM PROJETO DE DATA SCIENCE
+--------------------------------------------------------------------------------
+1. DEFINIÇÃO DO PROBLEMA : Objetivo, contexto, questões de pesquisa, entregas.
+
+2. PREPARAÇÃO           : Coleta, levantamento, tratamento, limpeza,
+                          transformação, integração e carga de dados.
+3. ESCOLHA DO ALGORITMO : Classificação, regressão, agrupamento, associação
+                          e redução de dimensionalidade.
+4. TESTE / AVALIAÇÃO    : Métricas, validação, comparação e ajuste de
+                          hiperparâmetros.
+5. VISUALIZAÇÃO / INTERP: Gráficos, relatórios, painéis, interpretação dos
+                          resultados e recomendações de negócio.
+
+--------------------------------------------------------------------------------
+2. EXEMPLOS DE PROBLEMAS INDUSTRIAIS E COMERCIAIS
+--------------------------------------------------------------------------------
+- Regressão     : Relação entre tempo de empresa e salário; valor do imóvel
+                  por área/atributos; gastos em P&D/Mkt vs. retorno.
+- Classificação : Identificação de vinhos por acidez/açúcar; classificação
+                  binária de máquinas (defeituosa/eficiente por vibração/corrente).
+- Agrupamento   : Clusterização de equipamentos com padrão de vibração/corrente/
+                  temperatura semelhantes.
+
+--------------------------------------------------------------------------------
+3. EXERCÍCIOS DE REVISÃO DA AULA 02
+--------------------------------------------------------------------------------
+[EXERCÍCIO 1 - PRODUÇÃO X CONSUMO DE MÁQUINAS]
+Máquina   | Produção (peças/turno) | Energia (kWh/turno)
+----------+------------------------+--------------------
+Máquina A | 1250                   | 420
+Máquina B | 1380                   | 465
+Máquina C | 1190                   | 390
+Máquina D | 1450                   | 510
+Máquina E | 1320                   | 405
+
+Perguntas:
+a) Qual máquina produziu mais? (Máquina D - 1450)
+b) Qual máquina consome menos energia? (Máquina C - 390 kWh)
+c) Qual foi a produção média das máquinas? (1318 peças)
+d) Qual foi o consumo médio de energia? (438 kWh)
+e) Ordene as máquinas da maior para a menor produção. (D, B, E, A, C)
+f) Crie a coluna eficiencia = producao / energia.
+g) Melhor eficiência: Máquina E (~3.26 peças/kWh) ou C (~3.05)? (Máquina E: 1320/405 = 3.259)
+h) Existe relação entre quantidade produzida e quantidade de peças defeituosas?
+
+[EXERCÍCIO 2 - LOGÍSTICA DE VIAGENS]
+Base `viagens_por_dia_100.csv` (Campos: data, dia_semana, quantidade_viagens, distancia_total_km)
+a) Total de viagens no período?
+b) Qual dia apresentou a maior quantidade de viagens?
+c) Qual a média diária de viagens realizadas?
+d) Em qual mês foi registrada a maior quantidade total de viagens?
+e) Existe correlação entre quantidade de viagens e distância total percorrida?
+
+[EXERCÍCIO 3 - DESEMPENHO COMERCIAL]
+Base `vendas_mensais_100.csv` (Campos: mes, produto, unidades_vendidas, preco_unitario_rs, faturamento_rs)
+a) Total de unidades vendidas no período?
+b) Qual mês apresentou o maior faturamento?
+c) Qual foi o faturamento total do Produto A?
+d) Qual ano apresentou a maior quantidade de unidades vendidas?
+e) Existe relação entre o preço unitário do produto e as unidades vendidas?
+
+--------------------------------------------------------------------------------
+4. PROJETO INTEGRADOR - S&M INDUSTRY TECH
+--------------------------------------------------------------------------------
+CENÁRIO:
+Empresa de manufatura industrial enfrenta paradas não planejadas em 5 máquinas.
+Decisão atual é corretiva. Objetivo é migrar para manutenção preditiva/data-driven.
+
+DATASET (`Dados de Manutenção`):
+Campos: timestamp, maquina_id (M01-M05), temperatura_c, vibracao_mm_s,
+        pressao_bar, corrente_a, horas_operacao, falha (0 = sem falha, 1 = falha).
+
+ETAPAS DE DESENVOLVIMENTO NO GOOGLE COLAB / TERMINAL:
+--------------------------------------------------------------------------------
+Etapa 1 - Análise Exploratória (Pandas)
+  - Quantidade de registros/atributos, tipos de dados e estatísticas.
+  - Frequência de falhas global e taxa de falha por equipamento (M01 a M05).
+
+Etapa 2 - Preparação e Mineração de Dados
+  - Limpeza (nulos, duplicatas, outliers) e justificativa do tratamento.
+  - Análise de correlação (Temperatura, Vibração, Corrente, Horas) x Falha.
+
+Etapa 3 - Machine Learning Supervisionado
+  - Algoritmos: Árvore de Decisão, Random Forest, Regressão Logística.
+  - Métricas: Acurácia, Precisão, Recall, F1-Score, Matriz de Confusão.
+  - Avaliação do impacto financeiro/operacional de Falsos Positivos vs. Falsos Negativos.
+
+Etapa 4 - Machine Learning Não Supervisionado
+  - Algoritmo K-Means para agrupamento de perfis operacionais.
+  - Definição de K (método Elbow), análise de centroides e identificação dos clusters com alta taxa de falha.
+
+Etapa 5 - Big Data com PySpark & Tomada de Decisão
+  - Processamento distribuído no PySpark (filtros, seleção, agregações).
+  - Comparativo entre Pandas x PySpark em grande escala.
+  - Recomendações técnicas finais para a equipe de manutenção.
+
+CRITÉRIOS DE AVALIAÇÃO (TOTAL: 100 PTS):
+--------------------------------------------------------------------------------
+- Exploratória: 15 pts | Preparação: 15 pts | Mineração: 15 pts
+- ML Supervisionado: 25 pts | ML Não Supervisionado: 10 pts
+- PySpark: 10 pts | Recomendações: 10 pts
+================================================================================

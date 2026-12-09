@@ -1,0 +1,81 @@
+'01 - Abrindo seu apetite.txt'
+
+Se voce trabalha bastante com computadores, eventualmente percebera que ha alguma tarefa que gostaria de automatizar. Por exemplo, pode querer realizar uma busca e substituicao em um grande numero de arquivos de texto ou renomear e rerorganizar um conjunto de fotos de maneira complexa. Talvez deseje criar um pequeno banco de dados personalizado, uma aplicacao GUI especializada ou um jogo simples.
+
+Se voce eh um desenvolvedor de software profissional, pode ter que trabalhar com varias bibliotecas C/C++/Java, mas o tradicional ciclo escrever/compilar/testar/recompilar eh muito lento. Talvez voce esteja escrevendo um conjunto de testes para uma biblioteca e esta achando tedioso codificar os testes. Ou talvez voce esteja escrevendo um conjunto de testes para uma biblioteca e esta achando tedioso codificar os testes. Ou talvez voce tenha escrito um programa que poderia utilizar uma linguagem de extensao, e voce nao quer conceber e implementar toda uma nova linguagem para a sua aplicacao.
+
+Python eh a linguagem para voce.
+
+Voce pode escrever um script shell do Unix ou arquivos batch do Windows para algumas dessas tarefas, mas os scripts shell sao melhores para mover arquivos e alterar dados de texto, nao sao adequados para aplicacoes GUI ou jogos. Voce pode escrever um programa C/C++/Java, mas pode levar muito tempo de desenvolvimento para obter ate mesmo um primeiro rascunho de programa. O Python eh mais simples de usar, esta disponivel nos sistemas operacionais Windows, macOS e Unixe ajudara voce a terminar o trabalho mais rapidamente. 
+
+Python eh facil de usar, sem deixar de ser uma linguagem de programacao de verdade, oderecendo muito mais estruturacao e suporte para programas extensos do que shell scripts ou arquivos em lote oferecem. Por outro lado, Python tambem oferece melhor verificacao de erros do que C, e por ser uma linguagem de muito alto nivel, ela possui tipos nativos de alto nivel, tais como dicionarios e vetores (arrays) flexiveis. Devido ao suporte nativo a uma variedade de tippos de dados, Python eh aplicavel a um dominio de problemas muito mais vasto do que Awk ou ate mesmo Perl, ainda assim muitas tarefas sao pelo menos tao faceis em Python quanto nessas linguagens.
+
+Python permite que voce organize seu programaem modulos que podem ser reutilizados em outros programas escritos em Python. A linguagem prove uma vasta colecao de modulos que podem ser utilizados como base para a sua aplicacao - ou como exemplos para estudo e aprofundamento. Alguns desses modulos implementam manipulacao de arquivos, chamadas do sistema, sockets, e ate mesmo acesso a bibliotecas de construcao de interfaces graficas, como Tk.
+
+Python eh uma linguagem interpretada, por isso voce pode economizar um tempo consideravel durante o desenvolvimento, uma vez que nao ha necessidade de compilacao e ligacao (linking). O interpretador pode ser usado interativamente, o que torna facil experimentar diversas caracteristicas da linguagem, escrever programas "descartaveis", ou testar funcoes em um desenvolvimento debaixo para cima (bottom-up). Eh tambem uma util calculadora de mesa.
+
+
+Python permite a escrita de programa compactos e legiveis. Programas escritos em Python sao tipicamente mais curtos do que seus equivalentes em C, C++ ou Java, por diversas razoes:
+
+. os tipos de alto nivel permitem que voce expresse operacoes complexas em um unico comando;
+
+. a definicao de bloco eh feita por indentacao ao inves de marcadores de inicio e fim de bloco;
+
+. nao ha necessidade de declaracao de variaveis ou parametros formais;
+
+
+Python eh extensivel: se voce sabe como programar em C, eh facil adicioonar modulos ou funcoes embutidas diretamente no interpretador, seja para desempenhar operacoes criticasem maxima velocidade, ou para vincular programas Python a bibliotecas que so estejam disponiveis em formato binario (como uma biblioteca grafica de terceiros). Uma vez que voce tenha sido fisgado, voce pode vincular o interpretador Python a uma aplicacao escrita em C e utiliza-la como linguagem de comandos ou extensao para esta aplicacao.
+
+A proposito, a linguagem foi batizada a partir do famoso programa da BBC "Monty Python's Flying Circus" e nao tem nada a ver com repteis. Fazer referencias a citacoes do programa na documentacao nao eh so permitido, como tambem eh encorajado !
+
+Agora que voce se entusiasmou com o Python, vai querer conhece-lo com mais detalhes. Partindo do principio que a melhor maneira de aprender uma linguagem eh usando-a, este tutorial lhe convida para faze-lo com o interpretador do Python enquanto voce o le.
+
+No proximo capitulo, a mecanica de utilizacao do interpretador eh explicada. Essa informacao, ainda que mundana, eh essencial para a experimentacao dos exemplos apresentados mais tarde.
+
+O resto do tutorial introduz diversos aspectos do sistema e linguagem Python por intermedio de exemplos. Serao abordados expressoes simples, instrucoes, tipos, funcoes e modulos. Finalmente, serao explicados alguns conceitos avancados como excessoes e classes definidas pelo usuario.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
