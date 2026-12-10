@@ -1,0 +1,63 @@
+00 - Introducao.txt'
+
+O termo **"01 - Data Science e Big Data"** eh o título de um módulo, aula ou tópico de estudo. O título, resume os conceitos fundamentais e a relação entre essas duas áreas.
+
+---
+
+### 1. O que é Big Data?
+
+**Big Data** refere-se ao armazenamento, processamento e gerenciamento de volumes massivos de dados que são grandes e complexos demais para serem tratados por ferramentas tradicionais (como planilhas comuns ou bancos de dados relacionais simples).
+
+Ele é tradicionalmente definido pelos **5 Vs**:
+
+* **Volume:** A quantidade gigantesca de dados gerados a cada segundo (terabytes, petabytes).
+
+* **Velocidade:** A rapidez com que os dados são criados, transmitidos e precisam ser processados (ex.: dados em tempo real de sensores ou transações financeiras).
+
+* **Variedade:** Os diferentes formatos de dados — **estruturados** (tabelas SQL), **semiestruturados** (JSON, XML) e **não estruturados** (vídeos, áudios, textos de redes sociais, imagens).
+
+* **Veracidade:** A confiabilidade, qualidade e precisão dos dados coletados.
+
+* **Valor:** A capacidade de transformar essa montanha de dados em informações úteis e retorno financeiro ou estratégico para o negócio.
+
+---
+
+### 2. O que é Data Science (Ciência de Dados)?
+
+**Data Science** é uma área multidisciplinar que combina **estatística, matemática, programação e conhecimento de negócio** para extrair *insights*, identificar padrões e fazer previsões a partir dos dados.
+
+Enquanto o foco da engenharia de Big Data costuma ser a **infraestrutura e o fluxo** dos dados, o foco de Data Science é a **análise, modelagem e tomada de decisão**.
+
+#### Principais etapas de um projeto de Data Science (Ciclo de Vida):
+
+1. **Entendimento do Negócio:** Definir qual problema precisa ser resolvido.
+
+2. **Coleta de Dados:** Buscar os dados em bancos, APIs, arquivos ou *data lakes*.
+
+3. **Limpeza e Preparação (Data Wrangling):** Tratar valores ausentes, corrigir erros e padronizar formatos (geralmente consome a maior parte do tempo).
+
+4. **Análise Exploratória (EDA):** Usar estatística e gráficos para entender o comportamento dos dados.
+
+5. **Modelagem (Machine Learning):** Criar algoritmos preditivos ou de classificação.
+
+6. **Avaliação e Implantação (Deploy):** Validar se o modelo funciona bem e colocá-lo em produção.
+
+---
+
+### 3. Como eles se relacionam?
+
+* **Big Data é a matéria-prima e a infraestrutura** (o oceano de dados e os sistemas distribuídos como Apache Spark e Hadoop usados para armazená-los e processá-los).
+
+* **Data Science é a inteligência aplicada** sobre essa matéria-prima (os métodos científicos e algoritmos usados para "pescar" respostas e prever o futuro).
+
+> *Nota: É possível fazer Data Science com conjuntos de dados pequenos (Small Data), mas o Big Data potencializa a Ciência de Dados ao fornecer muito mais exemplos para treinar modelos complexos, como redes neurais.*
+
+---
+
+### Como posso te ajudar com esse tema?
+
+Como essa parece ser a primeira aula ou tópico de um material, me diga o que você precisa:
+
+1. **Aprofundar em algum tópico específico** (ex.: ferramentas como Python, SQL, Hadoop, Spark; profissões como Engenheiro de Dados vs. Cientista de Dados vs. Analista de Dados).
+2. **Gerar material de estudo** (resumo expandido, mapa mental em texto, questões de fixação ou flashcards).
+3. **Analisar um conteúdo** (se você tiver o texto ou PDF da aula, pode colar aqui para eu resumir ou explicar).
