@@ -1,10 +1,16 @@
-'14 - Exemplo Pratico 1.txt'
+# '14 - Exemplo Pratico 1.py'
+
+'''
 
 Criar a pasta: '15 - Aula01-ExemploPython'
 
+Enunciado:
+
 Criar o ambiente venv (python -m venv venv), o arquivo '16 - Exemplo01.py', ativar o venv (source <venv>/bin/activat) e instalar pandas e matplotlib (python -m pip install -r ~/06\ -\ Pos-graduacao\ Senai\ Campinas/requirements.txt).
 
-Código:
+'''
+
+# Código:
 
 import pandas as pd
 import matplotlib.pyplot as plt
