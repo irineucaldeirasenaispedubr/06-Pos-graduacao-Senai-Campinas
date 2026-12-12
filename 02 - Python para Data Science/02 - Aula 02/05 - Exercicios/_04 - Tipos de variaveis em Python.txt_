@@ -1,0 +1,126 @@
+'04 - Tipos de variaveis em Python.txt'
+
+Para melhorar o meu entendimento, vamos contextualizar, com a empresa voltada para a indústria, a empresa Tractian. Esta empresa eh referencia no mercado no trato dos dados para a indústria brasileira.
+
+A Tractian é uma referência conhecida no mercado industrial justamente por unir sensores IoT (como vibração e temperatura), coleta contínua de dados de ativos e software/IA para monitoramento e manutenção preditiva.
+
+Usar esse cenário é ótimo porque dá sentido prático a cada assunto que você vai anotar, a partir deste arquivo.txt:
+
+Em vez de mexer com números soltos, você imagina o dado vindo de um sensor instalado em um motor, bomba, compressor ou rolamento de fábrica.
+
+Na prática do dia a dia de dados industriais, cada assunto de Python entra em um momento do fluxo:
+
+Variáveis, tipos e operadores: guardar leituras pontuais de um sensor (temperatura em °C, vibração em mm/s, limite seguro) e comparar se passou do aceitável.
+
+Condicionais e laços: criar regras de alerta ou percorrer uma lista de máquinas/leituras para verificar quais precisam de atenção.
+
+Estruturas de dados (listas, dicionários): organizar medições de vários ativos ou agrupar características de uma mesma máquina.
+
+Pandas e gráficos: carregar planilhas/CSVs de sensores e enxergar tendências ou picos antes de uma parada não planejada.
+
+------------------------------------------------------------------------------------------------------------------
+
+Vamos comecar.
+
+'04 - Tipos de variaveis em Python.txt'
+
+A partir de agora, todo exemplo vai começar com um enunciado de demanda/contexto (como uma solicitação da empresa, da engenharia ou da operação — por exemplo, o que a Tractian ou uma planta industrial precisa resolver), seguido do código e da explicação.
+
+Vamos começar com **Tipos de variáveis em Python** (`04 - Tipos de variaveis em Python.txt`).
+
+Em Python, você não precisa declarar o tipo da variável antes de usar: o próprio Python identifica o tipo de acordo com o valor guardado nela. Os tipos mais usados no dia a dia são:
+
+* **`str` (string / texto):** palavras, códigos ou nomes entre aspas simples `'...'` ou duplas `"..."` (ex.: `"MTR-01"`, `"Bomba Centrífuga"`).
+* **`int` (inteiro):** números sem casas decimais, positivos ou negativos (ex.: `1500` RPM, `-5` °C).
+* **`float` (ponto flutuante / decimal):** números com casas decimais usando ponto `.` (ex.: `78.5` °C, `4.25` mm/s).
+* **`bool` (booleano / lógico):** assume apenas `True` (verdadeiro) ou `False` (falso), muito útil para estados ou alertas.
+
+---
+
+### Exemplo — Enunciado de demanda (Tractian)
+
+**Enunciado:** A equipe de engenharia da **Tractian** precisa registrar no sistema os dados básicos de um sensor IoT instalado em um motor elétrico de esteira para conferência rápida na operação. É necessário guardar: o código do ativo (`"MTR-ESTEIRA-01"`), a rotação nominal em RPM (`1780`), a temperatura atual em °C (`82.4`) e a informação se o sensor está online (`True`), além de exibir cada valor e o seu respectivo tipo no terminal.
+
+#### Código
+
+```python
+codigo_ativo = "MTR-ESTEIRA-01"
+rotacao_rpm = 1780
+temperatura_c = 82.4
+sensor_online = True
+
+print("Ativo:", codigo_ativo, "| Tipo:", type(codigo_ativo))
+print("Rotação (RPM):", rotacao_rpm, "| Tipo:", type(rotacao_rpm))
+print("Temperatura (°C):", temperatura_c, "| Tipo:", type(temperatura_c))
+print("Sensor online:", sensor_online, "| Tipo:", type(sensor_online))
+
+```
+
+#### Explicação
+
+* `codigo_ativo = "MTR-ESTEIRA-01"` cria uma variável do tipo **`str`** porque o valor está entre aspas.
+* `rotacao_rpm = 1780` cria uma variável do tipo **`int`** porque não há ponto decimal.
+* `temperatura_c = 82.4` cria uma variável do tipo **`float`** porque há casa decimal com ponto (`.` e não vírgula).
+* `sensor_online = True` cria uma variável do tipo **`bool`** (sem aspas; se colocasse `"True"` entre aspas, viraria `str`).
+* A função `type(...)` mostra qual tipo de dado está guardado dentro da variável — ótimo para conferir se um número não virou texto por engano.
+
+---
+
+### Exercícios para praticar
+
+Monte seus scripts (por exemplo, `ex01_tipos.py`, `ex02_tipos.py`, `ex03_tipos.py`) e teste no terminal:
+
+#### Exercício 1 — Leitura de vibração em compressor
+
+A operação de uma fábrica monitora um compressor de ar com um sensor da Tractian. Crie variáveis para:
+
+* o nome do equipamento (`"Compressor Parafuso 02"`),
+* o número de horas de operação (`340`),
+* a vibração RMS medida em mm/s (`3.85`),
+* se há alerta ativo (`False`).
+
+Ao final, imprima uma linha resumo com esses valores e mostre o `type()` de cada variável.
+
+#### Exercício 2 — Atenção com texto vs. número (`str` vs. `float`/`int`)
+
+Um técnico digitou dados de uma bomba hidráulica, mas colocou a temperatura e a pressão entre aspas por engano:
+
+* `temp_texto = "76.5"`
+* `ciclos_texto = "120"`
+
+1. Mostre o `type()` dessas duas variáveis antes de converter.
+2. Converta `temp_texto` para `float` e `ciclos_texto` para `int` (usando `float(...)` e `int(...)`), guardando em novas variáveis e conferindo os novos tipos com `type()`.
+
+#### Exercício 3 — Ficha de ativo industrial
+
+Crie um pequeno programa que represente um rolamento monitorado em uma planta industrial, escolhendo o tipo mais adequado (`str`, `int`, `float` ou `bool`) para cada informação:
+
+* código do rolamento,
+* limite máximo de temperatura em °C,
+* quantidade de sensores instalados no conjunto,
+* indicador se o ativo está em manutenção preventiva.
+
+Imprima todas as informações organizadas na tela e exiba os tipos de cada uma.
+
+---
+
+Quando você testar os exercícios ou tiver dúvida em alguma linha, me mostre como ficou ou qual ponto travou que a gente ajusta juntos!
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
