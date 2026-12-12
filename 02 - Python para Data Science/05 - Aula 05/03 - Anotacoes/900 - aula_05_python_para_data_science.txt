@@ -1,0 +1,220 @@
+================================================================================
+Pós-Graduação: Data Science e Big Data na Indústria
+Disciplina: Python para Data Science
+Aula 05
+Prof. Me Daniel Vieira
+Instituição: UNISENAI - Inovação no Ensino Superior para a Indústria
+================================================================================
+
+--------------------------------------------------------------------------------
+[Páginas 2 e 3] Streamlit - Visão Geral e Arquitetura
+--------------------------------------------------------------------------------
+Exemplos de aplicações com Streamlit:
+- Dashboard de análise de dados (ex: Superstore Sales Dashboard).
+- Interface para Machine Learning (ex: Clustering Segmentation Explorer com KMeans e PCA 2D).
+
+Arquitetura de execução:
+Código Python (app.py) -> Streamlit (Servidor web) -> Navegador web (Gráficos, tabelas e componentes interativos)
+
+--------------------------------------------------------------------------------
+[Páginas 4 a 6] Streamlit - Instalação e Execução
+--------------------------------------------------------------------------------
+Instalação das bibliotecas:
+pip install streamlit pandas plotly
+
+Exemplo mínimo (app.py):
+import streamlit as st
+
+st.title("Minha primeira aplicação")
+st.write("Olá, mundo!")
+
+Execução da aplicação:
+streamlit run app.py
+ou
+python -m streamlit run app.py
+
+Endereço padrão no navegador:
+http://localhost:8501
+
+--------------------------------------------------------------------------------
+[Páginas 7 a 10] Streamlit - Comandos Básicos e Componentes Interativos
+--------------------------------------------------------------------------------
+Comandos básicos de exibição:
+- st.title()     : Título principal
+- st.header()    : Cabeçalho
+- st.subheader() : Subtítulo
+- st.text()      : Texto simples
+- st.write()     : Exibição de textos, variáveis e objetos
+- st.markdown()  : Texto com formatação Markdown
+- st.caption()   : Legenda
+- st.divider()   : Linha divisória
+- st.code()      : Exibição de código-fonte
+- st.latex()     : Exibição de fórmulas matemáticas
+
+Exemplo de uso de textos:
+import streamlit as st
+
+st.title("S&M Business Analytics")
+st.header("Análise de dados")
+st.subheader("Relatório de vendas")
+st.write("Dashboard de monitoramento de vendas.")
+st.markdown("**Faturamento mensal da empresa**")
+st.caption("Fonte: Departamento Comercial")
+st.divider()
+
+Comandos de entrada e interação (Widgets):
+- st.text_input()    : Entrada de texto
+- st.number_input()  : Entrada de números
+- st.text_area()     : Entrada de textos longos
+- st.button()        : Botão
+- st.checkbox()      : Caixa de seleção
+- st.radio()         : Seleção de uma opção
+- st.selectbox()     : Lista suspensa
+- st.multiselect()   : Seleção de múltiplas opções
+- st.slider()        : Controle deslizante
+- st.date_input()    : Seleção de data
+- st.time_input()    : Seleção de horário
+- st.file_uploader() : Carregamento de arquivos
+- st.toggle()        : Controle de ativação
+
+--------------------------------------------------------------------------------
+[Páginas 11 a 16] Ambiente, Bibliotecas e Exemplo de Dashboard
+--------------------------------------------------------------------------------
+Configuração do ambiente no terminal do VS Code:
+Criar o ambiente virtual (venv) e instalar a biblioteca:
+pip install streamlit
+
+Bibliotecas utilizadas para criar o dashboard:
+- pandas
+- plotly
+- streamlit
+- scikit-learn
+
+Exemplo de configuração inicial do código (app.py):
+import streamlit as st
+import pandas as pd
+import plotly.express as px
+from sklearn.cluster import KMeans
+from sklearn.preprocessing import StandardScaler
+
+st.set_page_config(
+    page_title="S&M Business Analytics",
+    page_icon="📊",
+    layout="wide"
+)
+
+Funcionalidades exibidas no exemplo "S&M Business Analytics":
+- Upload de arquivo CSV (ex: vendas_industriais_500.csv - 500 registros, 5 colunas).
+- Filtros interativos: Seleção de mês (ex: 2018-06) e controle deslizante para número de clusters (ex: K = 2).
+- KPIs do mês selecionado: Faturamento mensal (R$ 244180.52), Unidades vendidas (604), Produtos diferentes (5).
+- Visualizações de vendas: Gráfico de barras (Quantidade vendida por produto) e gráfico de pizza (Participação no faturamento).
+- Agrupamento com K-Means (considerando toda a base): Gráfico do Método do Cotovelo (Inércia vs. Número de clusters) e Gráfico de Dispersão (faturamento_rs vs. unidades_vendidas colorido por cluster).
+
+--------------------------------------------------------------------------------
+[Página 17] Projeto Final - Contexto e Objetivo
+--------------------------------------------------------------------------------
+Empresa: S&M Analytics
+Aplicação: S&M Industry Analytics - Monitoramento inteligente de máquinas industriais
+
+Contexto:
+Vocês foram contratados pela empresa S&M Analytics para desenvolver uma interface interativa utilizando Streamlit, destinada à visualização e análise de uma base de dados de máquinas industriais (maquinas.csv), com a aplicação do algoritmo de Machine Learning K-Means para o agrupamento de máquinas com características operacionais semelhantes.
+
+Objetivo:
+Identificar padrões de funcionamento dos equipamentos, analisar as diferenças entre máquinas defeituosas e não defeituosas e utilizar essas informações para auxiliar a equipe de manutenção na tomada de decisão.
+
+--------------------------------------------------------------------------------
+[Página 18] Projeto Final - 1. Requisitos Funcionais
+--------------------------------------------------------------------------------
+A aplicação deverá permitir:
+- Carregar a base de dados no formato CSV.
+- Visualizar os registros da base de dados.
+- Apresentar indicadores de desempenho.
+- Exibir gráficos interativos utilizando a biblioteca Plotly.
+- Aplicar o algoritmo K-Means para agrupamento das máquinas.
+- Selecionar dinamicamente a quantidade de clusters, entre 2 e 6.
+- Visualizar e analisar os agrupamentos obtidos.
+
+--------------------------------------------------------------------------------
+[Página 19] Projeto Final - 2. Indicadores de Desempenho (KPIs)
+--------------------------------------------------------------------------------
+A dashboard deverá apresentar os seguintes indicadores:
+- Quantidade total de máquinas.
+- Quantidade de máquinas defeituosas.
+- Percentual de máquinas defeituosas.
+- Temperatura média.
+- Corrente elétrica média.
+- Vibração média.
+
+--------------------------------------------------------------------------------
+[Página 20] Projeto Final - 3. Visualização dos Dados
+--------------------------------------------------------------------------------
+Desenvolver os seguintes gráficos utilizando a biblioteca Plotly:
+
+Gráfico                                                                  | Tipo
+-------------------------------------------------------------------------|-----------------
+Distribuição das máquinas por status                                     | Pizza
+Produção total por turno                                                 | Barras
+Quantidade de máquinas por turno e status                                | Barras agrupadas
+Relação entre vibração e temperatura, diferenciando as máquinas por status| Dispersão
+Relação entre vibração e temperatura, diferenciando as máquinas por cluster| Dispersão
+Quantidade de máquinas defeituosas e não defeituosas por cluster         | Barras agrupadas
+
+--------------------------------------------------------------------------------
+[Página 21] Projeto Final - 4. Aplicação de Machine Learning – K-Means
+--------------------------------------------------------------------------------
+Variáveis utilizadas no treinamento do algoritmo K-Means:
+- Produção de unidades;
+- Vibração;
+- Corrente elétrica;
+- Temperatura.
+
+Regras de modelagem:
+- Os dados deverão ser padronizados utilizando o StandardScaler antes da aplicação do algoritmo.
+- A coluna "status" NÃO deverá ser utilizada no treinamento do modelo, sendo utilizada posteriormente para analisar os agrupamentos obtidos.
+- Apresentar também uma tabela contendo as características operacionais médias de cada cluster.
+
+--------------------------------------------------------------------------------
+[Página 22] Projeto Final - 5. Análise e Interpretação dos Resultados
+--------------------------------------------------------------------------------
+Com base nos resultados apresentados na dashboard, respondam às seguintes perguntas:
+1. Qual cluster apresenta a maior concentração de máquinas defeituosas?
+2. Quais características operacionais são predominantes nesse grupo?
+3. Existem máquinas não defeituosas com comportamento semelhante ao das máquinas defeituosas? Justifiquem.
+4. Alterar o número de clusters melhora a interpretação dos dados? Comparem os resultados para K=2, K=3 e K=4.
+5. Como os agrupamentos obtidos podem auxiliar a empresa na elaboração de uma estratégia de manutenção preditiva?
+
+--------------------------------------------------------------------------------
+[Página 23] Projeto Final - 6. Critérios de Avaliação
+--------------------------------------------------------------------------------
+Critério                                       | Nota
+-----------------------------------------------|------
+Interface Streamlit e carregamento do CSV      | 1,5
+Manipulação dos dados e indicadores            | 1,5
+Gráficos de análise exploratória               | 2,0
+Implementação do K-Means                       | 2,0
+Visualização dos clusters                      | 1,0
+Respostas às cinco perguntas                   | 1,5
+Organização e entrega no GitHub                | 0,5
+-----------------------------------------------|------
+Total                                          | 10,0
+
+--------------------------------------------------------------------------------
+[Página 24] Projeto Final - 7. Entrega da Atividade
+--------------------------------------------------------------------------------
+O projeto deverá ser disponibilizado em um repositório no GitHub, contendo:
+- Código-fonte da aplicação;
+- Base de dados utilizada;
+- Arquivo requirements.txt;
+- Arquivo README.md contendo a descrição do projeto e as respostas às cinco perguntas.
+
+Prazo: A atividade deverá ser concluída e entregue até o término da aula.
+
+--------------------------------------------------------------------------------
+[Página 25] Contato
+--------------------------------------------------------------------------------
+Obrigado!
+Prof. Me Daniel Vieira
+Email: danielvieira2006@gmail.com
+LinkedIn: Daniel Vieira
+Instagram: Prof daniel.vieira95
+UNISENAI - Inovação no Ensino Superior para a Indústria
